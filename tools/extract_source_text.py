@@ -74,9 +74,45 @@ def spellmkr(d):
     return out
 
 
+INLINE = re.compile(r"^#[0-9]{4}[a-z]?\s+", re.I)  # ProjectQuestEntry strips this marker
+
+
+def template(d):
+    # Mirrors ParseTemplate: '#NNNN' section headers, entries split on '&', normalized.
+    t = read(d, "TEMPLATE.DAT")
+    heads = list(re.finditer(r"^#([0-9]{4})\s*$", t, re.M))
+    out, seen = [], set()
+
+    def add(key, chunk):
+        c = INLINE.sub("", norm(chunk), 1).strip()
+        if c and re.search(r"[A-Za-z]{2}", c) and c not in seen:
+            seen.add(c); out.append((key, c))
+
+    for n, c in enumerate(t[:heads[0].start()].split("&")):
+        add(f"t0pre_{n:02d}", c)
+    for i, h in enumerate(heads):
+        end = heads[i + 1].start() if i + 1 < len(heads) else len(t)
+        for n, c in enumerate(t[h.end():end].split("&")):
+            add(f"t{h.group(1)}_{n:02d}", c)
+    return out
+
+
+def artifacts(d, name, tag):
+    # Mirrors ParseNullStrings: drop CR bytes, split on NUL, normalize.
+    raw = open(os.path.join(d, name), "rb").read().replace(b"\r", b"")
+    out, seen = [], set()
+    for n, b in enumerate(raw.split(b"\0")):
+        c = norm(b.decode("cp437"))
+        if c and re.search(r"[A-Za-z]{2}", c) and c not in seen:
+            seen.add(c); out.append((f"{tag}_{n:03d}", c))
+    return out
+
+
 def main(d, o):
     os.makedirs(o, exist_ok=True)
-    for name, rows in (("question", questions(d)), ("dungeon", dungeons(d)), ("spellmkr", spellmkr(d))):
+    for name, rows in (("question", questions(d)), ("dungeon", dungeons(d)), ("spellmkr", spellmkr(d)),
+                       ("artfact1", artifacts(d, "ARTFACT1.DAT", "a1")), ("artfact2", artifacts(d, "ARTFACT2.DAT", "a2")),
+                       ("template", template(d))):
         with open(os.path.join(o, f"src_{name}.tsv"), "w", encoding="utf-8", newline="\n") as f:
             for k, v in rows:
                 f.write(f"{k}\t{esc(v)}\n")
