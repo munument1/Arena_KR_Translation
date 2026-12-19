@@ -88,6 +88,36 @@ namespace ArenaKR
                 harmony.Patch(m, prefix: translate);
                 count++;
             }
+            // Renderer helpers that split a whole message into lines before handing each line to the canvas:
+            // the translation key is the whole message, so translate it here, before the split.
+            Type renderer = typeof(ArenaClassicGameStartRendererV01);
+            string[] splitters = { "DrawCenteredLines", "ComposeStatusPopUp", "SourceSizedMessageBounds",
+                                   "CinematicSubtitleFits", "DrawServiceDetail", "DrawCenteredInRectangle" };
+            foreach (MethodInfo m in renderer.GetMethods(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance
+                                                         | BindingFlags.Static | BindingFlags.DeclaredOnly))
+            {
+                if (Array.IndexOf(splitters, m.Name) < 0)
+                {
+                    continue;
+                }
+                ParameterInfo p = m.GetParameters().FirstOrDefault(x => (x.Name == "text" || x.Name == "detail")
+                                                                         && x.ParameterType == typeof(string));
+                if (p == null)
+                {
+                    continue;
+                }
+                textArgIndex[m] = p.Position;
+                harmony.Patch(m, prefix: translate);
+                count++;
+            }
+            // Cinematic subtitles (Ria's vision, quest scenes, death text) are paged 60 characters x 3 lines from
+            // the whole speech; page the Korean text by pixel width instead.
+            MethodInfo pages = AccessTools.Method(renderer, "SourceCinematicSubtitlePages");
+            if (pages != null)
+            {
+                harmony.Patch(pages, prefix: new HarmonyMethod(typeof(KoreanPatches), nameof(SubtitlePagesPrefix)));
+                count++;
+            }
             // The launcher shell also draws Unity IMGUI labels (GUI.Label / GUILayout.Label / GUI.Button with a
             // string); every such overload wraps the text with the internal GUIContent.Temp(string).
             Type guiContent = AccessTools.TypeByName("UnityEngine.GUIContent");
@@ -130,7 +160,7 @@ namespace ArenaKR
             if (result == null)
             {
                 result = text;
-                if (!producedTranslations.Contains(text))
+                if (!producedTranslations.Contains(text) && !HasHangul(text))
                 {
                     Untranslated.Record(text);
                 }
@@ -151,6 +181,71 @@ namespace ArenaKR
         {
             string ko = ArenaModRuntimeHostV01.Active.GetUiString(TranslationPrefix + text, null);
             return string.IsNullOrEmpty(ko) ? null : ko;
+        }
+
+        private static bool SubtitlePagesPrefix(ArenaClassicGameStartRendererV01 __instance, ref string text,
+                                                ref IReadOnlyList<string> __result)
+        {
+            if (string.IsNullOrWhiteSpace(text))
+            {
+                return true;
+            }
+            string flat = string.Join(" ", text.Replace("\r", " ").Replace("\n", " ")
+                .Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries));
+            string ko = Translate(flat);
+            if (ko == flat)
+            {
+                ko = Translate(text);
+            }
+            if (!HasHangul(ko))
+            {
+                return true;
+            }
+            ArenaClassicBitmapFontV01 font = __instance.Compositor.Font("ARENAFNT");
+            int width = ArenaClassicGameStartRendererV01.CinematicSubtitleRectangle.width - 8;
+            var lines = new List<string>();
+            string line = "";
+            foreach (string word in ko.Replace("\r", " ").Replace("\n", " ")
+                         .Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries))
+            {
+                string cand = line.Length == 0 ? word : line + " " + word;
+                if (line.Length > 0 && font.MeasureSourceDraw(cand) > width)
+                {
+                    lines.Add(line);
+                    line = word;
+                }
+                else
+                {
+                    line = cand;
+                }
+            }
+            if (line.Length > 0)
+            {
+                lines.Add(line);
+            }
+            var result = new List<string>();
+            for (int i = 0; i < lines.Count; i += 3)
+            {
+                result.Add(string.Join("\n", lines.Skip(i).Take(3)));
+            }
+            __result = result;
+            return false;
+        }
+
+        internal static bool HasHangul(string s)
+        {
+            if (s == null)
+            {
+                return false;
+            }
+            foreach (char c in s)
+            {
+                if (c >= '\uAC00' && c <= '\uD7A3')
+                {
+                    return true;
+                }
+            }
+            return false;
         }
 
         private static void TranslatePrefix(MethodBase __originalMethod, object[] __args)
