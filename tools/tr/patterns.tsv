@@ -130,3 +130,29 @@ Lock	자물쇠
 Switch	스위치
 Trap	함정
 Hazard	위험물
+# Status window (location, time, date, weight, condition)
+You are in {0}.	그대는 {0}에 있다.
+It is {0}:{1} {2}.	지금은 {2} {0}시 {1}분이다.
+The date is {0}, {1}st of {2} in the year 3E {3}	오늘은 제3시대 {3}년 {2} {1}일 {0}이다.
+{0}:{1} {2}  {3}, {4}st of {5} in the year 3E {6}	제3시대 {6}년 {5} {4}일 {3}, {2} {0}시 {1}분
+The date is {0}, {1}nd of {2} in the year 3E {3}	오늘은 제3시대 {3}년 {2} {1}일 {0}이다.
+{0}:{1} {2}  {3}, {4}nd of {5} in the year 3E {6}	제3시대 {6}년 {5} {4}일 {3}, {2} {0}시 {1}분
+The date is {0}, {1}rd of {2} in the year 3E {3}	오늘은 제3시대 {3}년 {2} {1}일 {0}이다.
+{0}:{1} {2}  {3}, {4}rd of {5} in the year 3E {6}	제3시대 {6}년 {5} {4}일 {3}, {2} {0}시 {1}분
+The date is {0}, {1}th of {2} in the year 3E {3}	오늘은 제3시대 {3}년 {2} {1}일 {0}이다.
+{0}:{1} {2}  {3}, {4}th of {5} in the year 3E {6}	제3시대 {6}년 {5} {4}일 {3}, {2} {0}시 {1}분
+You are currently carrying {0} kg out of {1} kg.	지금 {1}kg 중 {0}kg을 지니고 있다.
+You are healthy.	그대는 건강하다.
+You are diseased.	그대는 병에 걸렸다.
+You are poisoned.	그대는 중독되었다.
+You are in critical condition.	그대는 위독하다.
+You are drunk.	그대는 취했다.
+You are paralyzed.	그대는 마비되었다.
+You are cursed.	그대는 저주받았다.
+midnight	자정
+at night	밤
+early morning	이른 아침
+in the morning	오전
+noon	정오
+in the afternoon	오후
+in the evening	저녁
