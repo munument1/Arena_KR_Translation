@@ -1,0 +1,256 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Reflection;
+using HarmonyLib;
+using TesArenaRemake.Foundation.Modding;
+using TesArenaRemake.UnityPrototype.GameStart;
+using UnityEngine;
+
+namespace ArenaKR
+{
+    internal static class KoreanPatches
+    {
+        private const string HarmonyId = "kr.arena-rebuilt.korean";
+        private const string TranslationPrefix = "ko:";
+
+        private static Harmony harmony;
+        private static HangulFont hangul;
+        private static Action<ArenaClassicLogicalCanvasV01, int, int, Color32> setLogicalPixel;
+        private static readonly Dictionary<MethodBase, int> textArgIndex = new Dictionary<MethodBase, int>();
+        private static readonly Dictionary<string, string> translationCache = new Dictionary<string, string>(StringComparer.Ordinal);
+        private static readonly HashSet<string> loggedFonts = new HashSet<string>();
+        private static readonly HashSet<string> producedTranslations = new HashSet<string>(StringComparer.Ordinal);
+        private static readonly HashSet<string> loggedImages = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        private static readonly Dictionary<string, Texture2D> imageCache = new Dictionary<string, Texture2D>(StringComparer.OrdinalIgnoreCase);
+
+        public static void Apply()
+        {
+            hangul = new HangulFont(ModEntry.ReadResource("ArenaKR.hangul.krfn"));
+            translationCache.Clear();
+            textArgIndex.Clear();
+            imageCache.Clear();
+            producedTranslations.Clear();
+            Patterns.Load();
+            Untranslated.Open();
+
+            harmony = new Harmony(HarmonyId);
+            harmony.UnpatchAll(HarmonyId); // a reload creates a fresh assembly; drop the previous instance's patches
+
+            setLogicalPixel = AccessTools.MethodDelegate<Action<ArenaClassicLogicalCanvasV01, int, int, Color32>>(
+                AccessTools.Method(typeof(ArenaClassicLogicalCanvasV01), "SetLogicalPixel"));
+
+            Type font = typeof(ArenaClassicBitmapFontV01);
+            harmony.Patch(AccessTools.Method(font, nameof(ArenaClassicBitmapFontV01.RasterWidth)),
+                prefix: new HarmonyMethod(typeof(KoreanPatches), nameof(RasterWidthPrefix)));
+            harmony.Patch(AccessTools.Method(font, nameof(ArenaClassicBitmapFontV01.Pixel)),
+                prefix: new HarmonyMethod(typeof(KoreanPatches), nameof(PixelPrefix)));
+            harmony.Patch(AccessTools.Method(typeof(ArenaClassicLogicalCanvasV01), "DrawGlyph"),
+                prefix: new HarmonyMethod(typeof(KoreanPatches), nameof(DrawGlyphPrefix)));
+
+            harmony.Patch(AccessTools.Method(typeof(ArenaHydratedGameStartAssetsV01), "LoadPngLocked"),
+                prefix: new HarmonyMethod(typeof(KoreanPatches), nameof(LoadPngPrefix)));
+
+            // Translate every public canvas text entry point and the font measure helpers,
+            // so layout code that measures before drawing sees the Korean width.
+            var translate = new HarmonyMethod(typeof(KoreanPatches), nameof(TranslatePrefix));
+            IEnumerable<MethodInfo> targets = typeof(ArenaClassicLogicalCanvasV01)
+                .GetMethods(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly)
+                .Concat(new[]
+                {
+                    AccessTools.Method(font, nameof(ArenaClassicBitmapFontV01.Measure)),
+                    AccessTools.Method(font, nameof(ArenaClassicBitmapFontV01.MeasureSourceDraw)),
+                    AccessTools.Method(font, nameof(ArenaClassicBitmapFontV01.MeasurePacked)),
+                });
+            int count = 0;
+            foreach (MethodInfo m in targets)
+            {
+                ParameterInfo p = m.GetParameters().FirstOrDefault(x => x.Name == "text" && x.ParameterType == typeof(string));
+                if (p == null)
+                {
+                    continue;
+                }
+                textArgIndex[m] = p.Position;
+                harmony.Patch(m, prefix: translate);
+                count++;
+            }
+            // The launcher shell also draws Unity IMGUI labels (GUI.Label / GUILayout.Label / GUI.Button with a
+            // string); every such overload wraps the text with the internal GUIContent.Temp(string).
+            Type guiContent = AccessTools.TypeByName("UnityEngine.GUIContent");
+            MethodInfo temp = guiContent == null ? null : AccessTools.Method(guiContent, "Temp", new[] { typeof(string) });
+            if (temp != null)
+            {
+                harmony.Patch(temp, prefix: new HarmonyMethod(typeof(KoreanPatches), nameof(FirstArgPrefix)));
+                count++;
+            }
+            else
+            {
+                ModEntry.Log("GUIContent.Temp(string) not found; IMGUI labels stay English");
+            }
+            ConstructorInfo ctor = guiContent == null ? null : AccessTools.Constructor(guiContent, new[] { typeof(string) });
+            if (ctor != null)
+            {
+                harmony.Patch(ctor, prefix: new HarmonyMethod(typeof(KoreanPatches), nameof(FirstArgPrefix)));
+                count++;
+            }
+            ModEntry.Log($"patched font + {count} text entry points; Hangul tiers loaded");
+        }
+
+        public static void Remove()
+        {
+            harmony?.UnpatchAll(HarmonyId);
+            harmony = null;
+        }
+
+        private static string Translate(string text)
+        {
+            if (string.IsNullOrEmpty(text))
+            {
+                return text;
+            }
+            if (translationCache.TryGetValue(text, out string cached))
+            {
+                return cached;
+            }
+            string result = LookupLiteral(text) ?? Patterns.TryTranslate(text, s => LookupLiteral(s) ?? s);
+            if (result == null)
+            {
+                result = text;
+                if (!producedTranslations.Contains(text))
+                {
+                    Untranslated.Record(text);
+                }
+            }
+            else
+            {
+                producedTranslations.Add(result);
+            }
+            if (translationCache.Count > 50000)
+            {
+                translationCache.Clear(); // dynamic strings (counters, timers) would otherwise grow without bound
+            }
+            translationCache[text] = result;
+            return result;
+        }
+
+        private static string LookupLiteral(string text)
+        {
+            string ko = ArenaModRuntimeHostV01.Active.GetUiString(TranslationPrefix + text, null);
+            return string.IsNullOrEmpty(ko) ? null : ko;
+        }
+
+        private static void TranslatePrefix(MethodBase __originalMethod, object[] __args)
+        {
+            if (textArgIndex.TryGetValue(__originalMethod, out int i) && __args[i] is string s)
+            {
+                __args[i] = Translate(s);
+            }
+        }
+
+        private static void FirstArgPrefix(object[] __args)
+        {
+            if (__args.Length > 0 && __args[0] is string s)
+            {
+                __args[0] = Translate(s);
+            }
+        }
+
+        private static bool RasterWidthPrefix(ArenaClassicBitmapFontV01 __instance, char character, ref int __result)
+        {
+            if (loggedFonts.Add(__instance.SourceId))
+            {
+                ModEntry.Log($"font {__instance.SourceId} height={__instance.Height}");
+            }
+            if (!HangulFont.IsKorean(character) || !hangul.TryGet(__instance.Height, character, out _, out HangulFont.Glyph g))
+            {
+                return true;
+            }
+            __result = g.Width;
+            return false;
+        }
+
+        /// <summary>Other callers sample Pixel() inside the Arena font's own height: bottom-align the Hangul cell.</summary>
+        private static bool PixelPrefix(ArenaClassicBitmapFontV01 __instance, char character, int x, int y, ref bool __result)
+        {
+            if (!HangulFont.IsKorean(character) || !hangul.TryGet(__instance.Height, character, out HangulFont.Tier t, out HangulFont.Glyph g))
+            {
+                return true;
+            }
+            int row = y - VerticalOffset(__instance.Height, t.CellHeight);
+            __result = x >= 0 && x < g.Width && row >= 0 && row < t.CellHeight && (g.Rows[row] & (0x8000 >> x)) != 0;
+            return false;
+        }
+
+        /// <summary>The canvas draws Hangul at its full cell height, which may extend above a small Arena font.</summary>
+        private static bool DrawGlyphPrefix(ArenaClassicLogicalCanvasV01 __instance, ArenaClassicBitmapFontV01 font, char character, int x, int y, Color32 color)
+        {
+            if (!HangulFont.IsKorean(character) || !hangul.TryGet(font.Height, character, out HangulFont.Tier t, out HangulFont.Glyph g))
+            {
+                return true;
+            }
+            int top = y + VerticalOffset(font.Height, t.CellHeight);
+            for (int row = 0; row < t.CellHeight; row++)
+            {
+                ushort bits = g.Rows[row];
+                if (bits == 0)
+                {
+                    continue;
+                }
+                for (int col = 0; col < g.Width; col++)
+                {
+                    if ((bits & (0x8000 >> col)) != 0)
+                    {
+                        setLogicalPixel(__instance, x + col, top + row, color);
+                    }
+                }
+            }
+            return false;
+        }
+
+        /// <summary>
+        /// Every classic UI PNG passes through LoadPngLocked(path). Swap in assets/textures/&lt;same name&gt;.png
+        /// from the mod package (host keeps any texture key, not only HUD_PORTRAIT) and log each name once
+        /// so translators know which images exist.
+        /// </summary>
+        private static bool LoadPngPrefix(string path, ref Texture2D __result)
+        {
+            string name = System.IO.Path.GetFileNameWithoutExtension(path);
+            if (loggedImages.Add(name))
+            {
+                ModEntry.Log($"ui image {name} <- {path}");
+            }
+            if (imageCache.TryGetValue(name, out Texture2D cached) && cached != null)
+            {
+                __result = cached;
+                return false;
+            }
+            if (!ArenaModRuntimeHostV01.Active.TryGetAssetOverrideBytes(ArenaModDomainV01.Textures, name, out byte[] bytes, out _))
+            {
+                return true;
+            }
+            var tex = new Texture2D(2, 2, TextureFormat.RGBA32, mipChain: false)
+            {
+                name = name,
+                filterMode = FilterMode.Point,
+                wrapMode = TextureWrapMode.Clamp,
+                anisoLevel = 0,
+                hideFlags = HideFlags.DontSave
+            };
+            if (!tex.LoadImage(bytes, markNonReadable: false))
+            {
+                ModEntry.Log($"override PNG decode failed: {name}");
+                return true;
+            }
+            ModEntry.Log($"ui image {name} replaced ({tex.width}x{tex.height})");
+            imageCache[name] = tex;
+            __result = tex;
+            return false;
+        }
+
+        /// <summary>Centre the Hangul cell on the Arena font box (rounding down, so taller glyphs grow upward).</summary>
+        private static int VerticalOffset(int fontHeight, int cellHeight)
+        {
+            return (int)Math.Floor((fontHeight - cellHeight) / 2.0);
+        }
+    }
+}

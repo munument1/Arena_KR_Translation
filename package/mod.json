@@ -1,0 +1,16 @@
+{
+  "schemaId": "ARENA_REBUILT_MOD_MANIFEST_V1",
+  "schemaVersion": 1,
+  "id": "kr.korean-language",
+  "version": "0.2.0",
+  "name": "Korean Language (prototype)",
+  "author": "ArenaKR",
+  "description": "Hangul bitmap font (Galmuri 7/9/11 by Lee Minseo; SIL OFL 1.1, see LICENSE-Galmuri-OFL.txt) and Korean UI strings. Prototype.",
+  "license": "MIT; bundled fonts SIL OFL 1.1",
+  "provenance": "independent",
+  "minGameVersion": "1.0.0",
+  "capabilities": ["UiOverride", "AssetOverride", "GameplayEvents"],
+  "domains": ["Ui", "Textures", "Scripts"],
+  "entryAssembly": "ArenaKR.dll",
+  "entryType": "ArenaKR.ModEntry"
+}

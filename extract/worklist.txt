@@ -1,0 +1,2010 @@
+0	l	(tm)	ArenaAndroidGraphicsPresetV01:226
+1	p	Legacy/budget GPU or RAM ({0}, {1}MB)	ArenaAndroidGraphicsPresetV01:229
+2	p	Modern high-performance mobile GPU ({0}, {1}MB)	ArenaAndroidGraphicsPresetV01:234
+3	p	Mid-range mobile GPU ({0}, {1}MB)	ArenaAndroidGraphicsPresetV01:237
+4	l	NATIVE	ArenaAndroidGraphicsPresetV01:63
+5	l	NATIVE HZ	ArenaAndroidGraphicsPresetV01:72
+6	l	Performance (Legacy / Tablet)	ArenaAndroidGraphicsPresetV01:79
+7	l	Balanced (Mid-Range)	ArenaAndroidGraphicsPresetV01:80
+8	l	Ultra / Native PC	ArenaAndroidGraphicsPresetV01:81
+9	l	Select your original PC Elder Scrolls: Arena (v1.07 CD / Steam / GOG) ARENA folder or ZIP archive to begin.	ArenaAndroidSetupScreenV01:10
+10	l	Opening Android ZIP picker...	ArenaAndroidSetupScreenV01:104
+11	l	ARENA REBUILT 1.0  •  ANDROID	ArenaAndroidSetupScreenV01:167
+12	l	Clean-room native engine by TrainDontStop (arenarebuilt.com).\nNo Bethesda game data is bundled. Supply your own free legal PC copy of The Elder Scrolls: Arena (Steam / GOG / Bethesda v1.07).	ArenaAndroidSetupScreenV01:169
+13	l	Select Arena Folder	ArenaAndroidSetupScreenV01:181
+14	l	TrainDontStop™ C-2020-2026  •  Supports Touch, Bluetooth/USB Controllers, and Native PC Saves	ArenaAndroidSetupScreenV01:196
+15	l	ArenaAndroidSetupScreenV01	ArenaAndroidSetupScreenV01:30
+16	l	OK	ArenaAndroidSetupScreenV01:42
+17	l	Selection cancelled. Choose your Arena folder or ZIP archive when ready.	ArenaAndroidSetupScreenV01:66
+18	l	Could not import Arena files. Please try again.	ArenaAndroidSetupScreenV01:73
+19	l	Validating imported Arena files...	ArenaAndroidSetupScreenV01:79
+20	l	Verified! Launching Arena Rebuilt 1.0...	ArenaAndroidSetupScreenV01:82
+21	l	Imported files did not pass v1.07 verification.	ArenaAndroidSetupScreenV01:89
+22	l	Opening Android folder picker...	ArenaAndroidSetupScreenV01:97
+23	l	EAST	ArenaAndroidTouchOverlayV01:1326
+24	l	WEST	ArenaAndroidTouchOverlayV01:1331
+25	l	NORTH	ArenaAndroidTouchOverlayV01:1336
+26	l	LEFTSHOULDER	ArenaAndroidTouchOverlayV01:1361
+27	l	RIGHTSHOULDER	ArenaAndroidTouchOverlayV01:1366
+28	l	VIEW	ArenaAndroidTouchOverlayV01:1371
+29	l	MENU	ArenaAndroidTouchOverlayV01:1376
+30	l	LEFTSTICKBUTTON	ArenaAndroidTouchOverlayV01:1381
+31	l	RIGHTSTICKBUTTON	ArenaAndroidTouchOverlayV01:1386
+32	l	Cancelled.	ArenaAndroidTouchOverlayV01:1461
+33	l	Saves exported to ZIP successfully!	ArenaAndroidTouchOverlayV01:1474
+34	l	Saves imported (	ArenaAndroidTouchOverlayV01:1479
+35	l	 files).	ArenaAndroidTouchOverlayV01:1479
+36	l	Arena source updated! Reloading...	ArenaAndroidTouchOverlayV01:1483
+37	l	Validation failed: 	ArenaAndroidTouchOverlayV01:1489
+38	l	Touch	ArenaAndroidTouchOverlayV01:1534
+39	l	CLOSE	ArenaAndroidTouchOverlayV01:1540
+40	l	GFX / OPT	ArenaAndroidTouchOverlayV01:1540
+41	l	SKIP  >>	ArenaAndroidTouchOverlayV01:1567
+42	l	CAST	ArenaAndroidTouchOverlayV01:1603
+43	l	ATK	ArenaAndroidTouchOverlayV01:1603
+44	l	FOCUS MODE  •  A: Use  B: Exit	ArenaAndroidTouchOverlayV01:1625
+45	l	ANDROID GRAPHICS & CONTROLS	ArenaAndroidTouchOverlayV01:1708
+46	p	Graphics Preset: {0}  ({1} lights)	ArenaAndroidTouchOverlayV01:1710
+47	l	Balanced\n(Mid-Range)	ArenaAndroidTouchOverlayV01:1715
+48	l	Ultra\n(Native PC)	ArenaAndroidTouchOverlayV01:1716
+49	p	3D resolution: {0}   HUD: {1}x{2}	ArenaAndroidTouchOverlayV01:1718
+50	l	30 FPS	ArenaAndroidTouchOverlayV01:1730
+51	l	60 FPS	ArenaAndroidTouchOverlayV01:1731
+52	p	Native ({0}Hz)	ArenaAndroidTouchOverlayV01:1732
+53	l	FPS: ON	ArenaAndroidTouchOverlayV01:1733
+54	l	FPS: OFF	ArenaAndroidTouchOverlayV01:1733
+55	p	Pad Opacity: {0}%	ArenaAndroidTouchOverlayV01:1739
+56	p	Pad Scale: {0}%	ArenaAndroidTouchOverlayV01:1740
+57	p	Look sensitivity  {0}×	ArenaAndroidTouchOverlayV01:1753
+58	l	Change Arena Folder	ArenaAndroidTouchOverlayV01:1766
+59	p	GPU: {0}  •  RAM: {1} MB  •  Auto-Hides on Physical Gamepad	ArenaAndroidTouchOverlayV01:1782
+60	l	DONE	ArenaAndroidTouchOverlayV01:1783
+61	l	Applied 	ArenaAndroidTouchOverlayV01:1797
+62	l	SAF picker only runs on Android.	ArenaAndroidTouchOverlayV01:1815
+63	l	Horizontal	ArenaAndroidTouchOverlayV01:225
+64	l	Vertical	ArenaAndroidTouchOverlayV01:225
+65	l	Axis 4	ArenaAndroidTouchOverlayV01:225
+66	l	Axis 5	ArenaAndroidTouchOverlayV01:225
+67	l	Axis 6	ArenaAndroidTouchOverlayV01:225
+68	l	Axis 7	ArenaAndroidTouchOverlayV01:225
+69	l	RIGHTSTICK	ArenaAndroidTouchOverlayV01:325
+70	l	RIGHT	ArenaAndroidTouchOverlayV01:326
+71	l	LEFT	ArenaAndroidTouchOverlayV01:327
+72	l	LEFTTRIGGER	ArenaAndroidTouchOverlayV01:330
+73	l	RIGHTTRIGGER	ArenaAndroidTouchOverlayV01:331
+74	l	LEFTSTICKUP	ArenaAndroidTouchOverlayV01:47
+75	l	LEFTSTICKDOWN	ArenaAndroidTouchOverlayV01:47
+76	l	LEFTSTICKLEFT	ArenaAndroidTouchOverlayV01:47
+77	l	LEFTSTICKRIGHT	ArenaAndroidTouchOverlayV01:47
+78	l	DPADUP	ArenaAndroidTouchOverlayV01:47
+79	l	DPADDOWN	ArenaAndroidTouchOverlayV01:47
+80	l	DPADLEFT	ArenaAndroidTouchOverlayV01:47
+81	l	DPADRIGHT	ArenaAndroidTouchOverlayV01:47
+82	l	SOUTH	ArenaAndroidTouchOverlayV01:479
+83	l	Bag	ArenaAndroidTouchOverlayV01:556
+84	l	Map	ArenaAndroidTouchOverlayV01:557
+85	l	Close	ArenaAndroidTouchOverlayV01:558
+86	l	More	ArenaAndroidTouchOverlayV01:558
+87	l	Pause	ArenaAndroidTouchOverlayV01:559
+88	l	Jump	ArenaAndroidTouchOverlayV01:562
+89	l	Use	ArenaAndroidTouchOverlayV01:563
+90	l	Spell	ArenaAndroidTouchOverlayV01:564
+91	l	Draw	ArenaAndroidTouchOverlayV01:565
+92	l	Attack	ArenaAndroidTouchOverlayV01:568
+93	l	Character	ArenaAndroidTouchOverlayV01:574
+94	l	Journal	ArenaAndroidTouchOverlayV01:575
+95	l	World map	ArenaAndroidTouchOverlayV01:576
+96	l	Spellbook	ArenaAndroidTouchOverlayV01:577
+97	l	Rest	ArenaAndroidTouchOverlayV01:578
+98	l	Status	ArenaAndroidTouchOverlayV01:579
+99	l	Steal	ArenaAndroidTouchOverlayV01:580
+100	l	Inspect	ArenaAndroidTouchOverlayV01:581
+101	l	Weapon	ArenaAndroidTouchOverlayV01:582
+102	l	Layout: Classic gamepad	ArenaAndroidTouchOverlayV01:827
+103	l	Layout: Touch	ArenaAndroidTouchOverlayV01:827
+104	l	Move with right thumb	ArenaAndroidTouchOverlayV01:831
+105	l	Move with left thumb	ArenaAndroidTouchOverlayV01:831
+106	l	Attack button: On	ArenaAndroidTouchOverlayV01:835
+107	l	Attack button: Off	ArenaAndroidTouchOverlayV01:835
+108	l	Drag to look   /   Tap to attack   /   Hold Spell for spellbook	ArenaAndroidTouchOverlayV01:839
+109	l	Look sensitivity  	ArenaAndroidTouchOverlayV01:844
+110	l	Done	ArenaAndroidTouchOverlayV01:850
+111	l	ArenaAndroidTouchOverlayV01	ArenaAndroidTouchOverlayV01:910
+112	l	FONT4	ArenaClassicCompositorV01:64
+113	l	ARENAFNT	ArenaClassicCompositorV01:64
+114	l	CHARFNT	ArenaClassicCompositorV01:64
+115	l	TEENYFNT	ArenaClassicCompositorV01:64
+116	l	Cancel	ArenaClassicGameStartRendererV01:1088
+117	l	LOADSAVE	ArenaClassicGameStartRendererV01:1090
+118	l	Type DELETE exactly:	ArenaClassicGameStartRendererV01:1101
+119	l	Type DELETE to remove save:	ArenaClassicGameStartRendererV01:1101
+120	l	EQUIP	ArenaClassicGameStartRendererV01:1131
+121	l	Gold 	ArenaClassicGameStartRendererV01:1149
+122	l	Nothing available	ArenaClassicGameStartRendererV01:1163
+123	l	SERVICE	ArenaClassicGameStartRendererV01:1163
+124	l	Nothing here	ArenaClassicGameStartRendererV01:1164
+125	l	CONTAINER	ArenaClassicGameStartRendererV01:1164
+126	l	No spells known	ArenaClassicGameStartRendererV01:1165
+127	l	SPELLBOOK	ArenaClassicGameStartRendererV01:1165
+128	l	Nothing carried	ArenaClassicGameStartRendererV01:1166
+129	l	CAMP OPTIONS	ArenaClassicGameStartRendererV01:118
+130	l	Camp for a while...	ArenaClassicGameStartRendererV01:120
+131	l	Until fully healed	ArenaClassicGameStartRendererV01:122
+132	l	CHARSPEL	ArenaClassicGameStartRendererV01:1277
+133	l	Caster	ArenaClassicGameStartRendererV01:1290
+134	l	1 Target at Range	ArenaClassicGameStartRendererV01:1292
+135	l	Area around Caster	ArenaClassicGameStartRendererV01:1293
+136	l	Area at Range	ArenaClassicGameStartRendererV01:1294
+137	l	Terrain	ArenaClassicGameStartRendererV01:1295
+138	p	ALL ({0})	ArenaClassicGameStartRendererV01:1325
+139	p	EFFECT {0}/{1}	ArenaClassicGameStartRendererV01:1333
+140	l	Delete Spell	ArenaClassicGameStartRendererV01:1341
+141	l	Details	ArenaClassicGameStartRendererV01:1348
+142	l	SPELLMKR	ArenaClassicGameStartRendererV01:1380
+143	l	Choose Effects to add an effect.	ArenaClassicGameStartRendererV01:1394
+144	l	EDIT EFFECTS	ArenaClassicGameStartRendererV01:1429
+145	l	STATUS	ArenaClassicGameStartRendererV01:1519
+146	l	LOGBOOK	ArenaClassicGameStartRendererV01:1942
+147	l	Your logbook is empty.	ArenaClassicGameStartRendererV01:1947
+148	l	Save	ArenaClassicGameStartRendererV01:2332
+149	l	CHARSTAT	ArenaClassicGameStartRendererV01:2341
+150	l	Intelligence	ArenaClassicGameStartRendererV01:2371
+151	l	Luck	ArenaClassicGameStartRendererV01:2371
+152	l	Strength	ArenaClassicGameStartRendererV01:2371
+153	l	Willpower	ArenaClassicGameStartRendererV01:2371
+154	l	Agility	ArenaClassicGameStartRendererV01:2371
+155	l	Endurance	ArenaClassicGameStartRendererV01:2371
+156	l	Personality	ArenaClassicGameStartRendererV01:2371
+157	l	Speed	ArenaClassicGameStartRendererV01:2371
+158	l	AUTOMAP	ArenaClassicGameStartRendererV01:2427
+159	l	 - Level 	ArenaClassicGameStartRendererV01:2450
+160	l	Write a note:	ArenaClassicGameStartRendererV01:2540
+161	l	Enter save / Esc cancel	ArenaClassicGameStartRendererV01:2549
+162	l	Left drag to pan. Right click to write a note.	ArenaClassicGameStartRendererV01:2572
+163	l	Prev	ArenaClassicGameStartRendererV01:2576
+164	l	Next	ArenaClassicGameStartRendererV01:2577
+165	l	Fit	ArenaClassicGameStartRendererV01:2582
+166	l	Enter saves / Esc cancels	ArenaClassicGameStartRendererV01:2583
+167	l	+/- or wheel: zoom	ArenaClassicGameStartRendererV01:2583
+168	l	TAMRIEL	ArenaClassicGameStartRendererV01:2799
+169	l	Tamriel	ArenaClassicGameStartRendererV01:2891
+170	l	World Map	ArenaClassicGameStartRendererV01:2964
+171	l	STARTGAM	ArenaClassicGameStartRendererV01:3008
+172	l	How do you wish	ArenaClassicGameStartRendererV01:3012
+173	l	to select your class?	ArenaClassicGameStartRendererV01:3013
+174	l	Generate	ArenaClassicGameStartRendererV01:3014
+175	l	Select	ArenaClassicGameStartRendererV01:3015
+176	l	10 questions shall be asked that will\ndetermine the path of your destiny.\nThe scroll bars roll the parchment up\nor down. Use the 'A', 'B', or 'C' keys\nto answer the questions.	ArenaClassicGameStartRendererV01:3025
+177	l	Thou wouldst survive	ArenaClassicGameStartRendererV01:3226
+178	l	longest as a 	ArenaClassicGameStartRendererV01:3227
+179	l	Wilt thou accept this	ArenaClassicGameStartRendererV01:3228
+180	l	as thy destiny?	ArenaClassicGameStartRendererV01:3229
+181	l	POPUP2	ArenaClassicGameStartRendererV01:3239
+182	l	What will be thy name, 	ArenaClassicGameStartRendererV01:3262
+183	l	UPDOWN	ArenaClassicGameStartRendererV01:3350
+184	l	BONUS	ArenaClassicGameStartRendererV01:3352
+185	l	CHRBKF	ArenaClassicGameStartRendererV01:3387
+186	l	CHARBK	ArenaClassicGameStartRendererV01:3387
+187	l	OP	ArenaClassicGameStartRendererV01:3406
+188	l	FPANTS	ArenaClassicGameStartRendererV01:3429
+189	l	MPANTS	ArenaClassicGameStartRendererV01:3429
+190	l	FSSHIRT	ArenaClassicGameStartRendererV01:3430
+191	l	MSSHIRT	ArenaClassicGameStartRendererV01:3430
+192	l	FACESF1	ArenaClassicGameStartRendererV01:3431
+193	l	FACES1	ArenaClassicGameStartRendererV01:3431
+194	l	Which dost thou choose?	ArenaClassicGameStartRendererV01:3475
+195	l	Save stats	ArenaClassicGameStartRendererV01:3476
+196	l	Reroll stats	ArenaClassicGameStartRendererV01:3477
+197	l	Thou wilt now choose thy appearance.\nThy mien canst be altered by clicking thy face.\nWhen thou art finished, select 'Done' to enter\nthe world of Tamriel, home of the Arena...	ArenaClassicGameStartRendererV01:3487
+198	l	VISION	ArenaClassicGameStartRendererV01:3498
+199	l	No spells	ArenaClassicGameStartRendererV01:579
+200	l	No items	ArenaClassicGameStartRendererV01:580
+201	l	No favorites	ArenaClassicGameStartRendererV01:581
+202	l	Open	ArenaClassicGameStartRendererV01:606
+203	l	Fav+	ArenaClassicGameStartRendererV01:607
+204	l	No map	ArenaClassicGameStartRendererV01:676
+205	l	F: Unfavorite	ArenaClassicGameStartRendererV01:708
+206	l	F: Favorite	ArenaClassicGameStartRendererV01:708
+207	l	HIGHROCK	ArenaClassicUiResourcesV01:238
+208	l	HAMERFEL	ArenaClassicUiResourcesV01:238
+209	l	MOROWIND	ArenaClassicUiResourcesV01:238
+210	l	SUMERSET	ArenaClassicUiResourcesV01:238
+211	l	VALNWOOD	ArenaClassicUiResourcesV01:238
+212	l	BLAKMRSH	ArenaClassicUiResourcesV01:238
+213	l	IMPERIAL	ArenaClassicUiResourcesV01:238
+214	l	ELSWEYR	ArenaClassicUiResourcesV01:238
+215	l	SKYRIM	ArenaClassicUiResourcesV01:238
+216	l	MAPOUT	ArenaClassicUiResourcesV01:242
+217	l	MAPBLINK	ArenaClassicUiResourcesV01:242
+218	l	OUTPROV	ArenaClassicUiResourcesV01:242
+219	l	INTRO09	ArenaClassicUiResourcesV01:244
+220	l	NUJAGDTH	ArenaClassicUiResourcesV01:244
+221	l	TITLE	ArenaClassicUiResourcesV01:244
+222	l	INTRO	ArenaClassicUiResourcesV01:244
+223	l	SCROLL	ArenaClassicUiResourcesV01:244
+224	l	FRSHIRT	ArenaClassicUiResourcesV01:397
+225	l	QUOTE	ArenaClassicUiResourcesV01:468
+226	l	SCROLL01	ArenaClassicUiResourcesV01:480
+227	l	SCROLL02	ArenaClassicUiResourcesV01:483
+228	l	SCROLL03	ArenaClassicUiResourcesV01:486
+229	l	CITY	ArenaClassicUiResourcesV01:521
+230	l	TOWN	ArenaClassicUiResourcesV01:522
+231	l	VILLAGE	ArenaClassicUiResourcesV01:523
+232	l	DUNGEON	ArenaClassicUiResourcesV01:524
+233	l	FACESF0	ArenaClassicUiResourcesV01:587
+234	l	FACES0	ArenaClassicUiResourcesV01:587
+235	l	CANCEL	ArenaControllerTextEntryRuntimeV01:13
+236	l	SPACE	ArenaControllerTextEntryRuntimeV01:15
+237	l	ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789	ArenaControllerTextEntryRuntimeV01:17
+238	l	ArenaDevelopmentAttributeTraceV01	ArenaDevelopmentAttributeTraceV01:11
+239	l	ArenaDevelopmentLifecycleTraceV01	ArenaDevelopmentLifecycleTraceV01:13
+240	l	Arena Direct Cinematic V07	ArenaDirectCinematicFamilyRuntimeV07:364
+241	l	CINEMATIC	ArenaGameSessionTransientStateV01:61
+242	l	quest item	ArenaGameStartGameplayAdapterV06:1025
+243	l	You see 	ArenaGameStartGameplayAdapterV06:1046
+244	l	It is unlocked.	ArenaGameStartGameplayAdapterV06:1066
+245	l	noble house	ArenaGameStartGameplayAdapterV06:1149
+246	l	equipment store	ArenaGameStartGameplayAdapterV06:1151
+247	l	Mages Guild	ArenaGameStartGameplayAdapterV06:1153
+248	l	Water	ArenaGameStartGameplayAdapterV06:1227
+249	l	You see water...	ArenaGameStartGameplayAdapterV06:1229
+250	l	Object	ArenaGameStartGameplayAdapterV06:1241
+251	l	ACTOR	ArenaGameStartGameplayAdapterV06:1376
+252	l	CORPSE	ArenaGameStartGameplayAdapterV06:1376
+253	l	DOOR	ArenaGameStartGameplayAdapterV06:1395
+254	l	NONE	ArenaGameStartGameplayAdapterV06:145
+255	l	TRUE	ArenaGameStartGameplayAdapterV06:1734
+256	l	BOAT	ArenaGameStartGameplayAdapterV06:1739
+257	l	TRANSITION	ArenaGameStartGameplayAdapterV06:1797
+258	l	RIA AUDIO PREPARING:1400_00A	ArenaGameStartShellV01:10050
+259	l	Press Escape to skip	ArenaGameStartShellV01:10094
+260	l	CHAMPION	ArenaGameStartShellV01:10107
+261	l	CONTINUE	ArenaGameStartShellV01:10134
+262	l	WHAT IS THY NAME?	ArenaGameStartShellV01:10236
+263	l	RETURN	ArenaGameStartShellV01:10238
+264	l	ACCEPT	ArenaGameStartShellV01:10242
+265	l	ENTER A NAME	ArenaGameStartShellV01:10248
+266	l	HIGH ROCK	ArenaGameStartShellV01:10256
+267	l	SUMMURSET ISLE	ArenaGameStartShellV01:10256
+268	l	BLACK MARSH	ArenaGameStartShellV01:10256
+269	l	HAMMERFELL	ArenaGameStartShellV01:10256
+270	l	MORROWIND	ArenaGameStartShellV01:10256
+271	l	VALENWOOD	ArenaGameStartShellV01:10256
+272	l	THEN THOU WILT BE KNOWN AS 	ArenaGameStartShellV01:10277
+273	l	,\nTHE 	ArenaGameStartShellV01:10277
+274	l	 OF 	ArenaGameStartShellV01:10277
+275	l	,\nWHO WOULDST CALL 	ArenaGameStartShellV01:10277
+276	l	 HOME.	ArenaGameStartShellV01:10277
+277	l	CLICK TO CONTINUE	ArenaGameStartShellV01:10278
+278	l	THOU HAST CHOSEN 	ArenaGameStartShellV01:10290
+279	l	,\nLAND OF THE 	ArenaGameStartShellV01:10290
+280	l	.\nWOULDST THOU ACCEPT THIS AS THY HOME?	ArenaGameStartShellV01:10290
+281	l	YES	ArenaGameStartShellV01:10291
+282	l	NO	ArenaGameStartShellV01:10296
+283	l	\nCLICK THE HIGHLIGHTED PROVINCE	ArenaGameStartShellV01:10303
+284	l	FROM WHERE DOST THOU HAIL,\n	ArenaGameStartShellV01:10303
+285	l	 THE 	ArenaGameStartShellV01:10303
+286	l	CHOOSE THY SEX	ArenaGameStartShellV01:10314
+287	l	MALE	ArenaGameStartShellV01:10315
+288	l	FEMALE	ArenaGameStartShellV01:10319
+289	l	CLICK LEFT OR RIGHT\nSIDE OF THE FACE	ArenaGameStartShellV01:10354
+290	l	HOW SHALL THY CLASS\nBE DETERMINED?	ArenaGameStartShellV01:10368
+291	l	ANSWER QUESTIONS	ArenaGameStartShellV01:10369
+292	l	SELECT FROM THE CLASS LIST	ArenaGameStartShellV01:10376
+293	p	QUESTION {0} OF 10	ArenaGameStartShellV01:10391
+294	l	THY ANSWERS REVEAL:\n	ArenaGameStartShellV01:10426
+295	l	ANSWER AGAIN	ArenaGameStartShellV01:10427
+296	l	ACCEPT CLASS	ArenaGameStartShellV01:10433
+297	l	CHOOSE THY CLASS	ArenaGameStartShellV01:10447
+298	l	CHOOSE	ArenaGameStartShellV01:10469
+299	l	REROLL	ArenaGameStartShellV01:10495
+300	l	ART THOU SATISFIED\nWITH THESE ATTRIBUTES?	ArenaGameStartShellV01:10537
+301	l	\nLEVEL 1	ArenaGameStartShellV01:10564
+302	l	BEGIN	ArenaGameStartShellV01:10569
+303	l	THE ELDER SCROLLS: ARENA	ArenaGameStartShellV01:10729
+304	l	NEW GAME	ArenaGameStartShellV01:10744
+305	l	LOAD GAME	ArenaGameStartShellV01:10756
+306	l	QUIT	ArenaGameStartShellV01:10765
+307	l	Authority status: 	ArenaGameStartShellV01:10771
+308	l	Control profile	ArenaGameStartShellV01:10779
+309	l	HUD profile	ArenaGameStartShellV01:10781
+310	l	Skip intro after first viewing	ArenaGameStartShellV01:10785
+311	l	Fullscreen	ArenaGameStartShellV01:10786
+312	l	Original options	ArenaGameStartShellV01:10787
+313	l	N: Frame counter	ArenaGameStartShellV01:10788
+314	l	Persistent X/Y position (F2 reports once)	ArenaGameStartShellV01:10789
+315	l	F3: Damage notification	ArenaGameStartShellV01:10790
+316	l	NORMAL ROLL	ArenaGameStartShellV01:10791
+317	l	SEVERE ROLL	ArenaGameStartShellV01:10791
+318	l	CROSS HATCH	ArenaGameStartShellV01:10791
+319	l	F4: Text-box pixelation	ArenaGameStartShellV01:10792
+320	l	F8: Compass	ArenaGameStartShellV01:10793
+321	l	Health green / stamina red (off: health red / stamina green)	ArenaGameStartShellV01:10795
+322	p	UI scale {0}	ArenaGameStartShellV01:10800
+323	p	Text box scale {0}	ArenaGameStartShellV01:10802
+324	p	Mouse sensitivity {0}	ArenaGameStartShellV01:10808
+325	l	Invert mouse Y	ArenaGameStartShellV01:10810
+326	l	Invert movement-speed wheel direction	ArenaGameStartShellV01:10811
+327	l	Default movement speed	ArenaGameStartShellV01:10812
+328	l	MIN	ArenaGameStartShellV01:10813
+329	l	MAX	ArenaGameStartShellV01:10813
+330	p	Controller sensitivity {0}	ArenaGameStartShellV01:10818
+331	p	Master volume {0}	ArenaGameStartShellV01:10820
+332	p	Music volume {0}	ArenaGameStartShellV01:10822
+333	p	Effects volume {0}	ArenaGameStartShellV01:10824
+334	p	Footsteps volume {0}	ArenaGameStartShellV01:10826
+335	l	Bindings	ArenaGameStartShellV01:10828
+336	l	 is already assigned. Choose how to resolve it.	ArenaGameStartShellV01:10832
+337	l	RESET	ArenaGameStartShellV01:10869
+338	l	RESET ALL CONTROL DEFAULTS	ArenaGameStartShellV01:10876
+339	l	Resolution	ArenaGameStartShellV01:10885
+340	l	Vertical synchronization	ArenaGameStartShellV01:10892
+341	l	UNLIMITED	ArenaGameStartShellV01:10894
+342	l	CHARACTER CREATION	ArenaGameStartShellV01:10930
+343	l	What is your name?	ArenaGameStartShellV01:10935
+344	l	Choose your race	ArenaGameStartShellV01:10940
+345	l	Choose sex	ArenaGameStartShellV01:10959
+346	l	Choose portrait	ArenaGameStartShellV01:10971
+347	l	PORTRAIT 	ArenaGameStartShellV01:10974
+348	l	Choose how to determine your class	ArenaGameStartShellV01:10989
+349	l	SELECT CLASS	ArenaGameStartShellV01:10997
+350	l	Your answers indicate: 	ArenaGameStartShellV01:11008
+351	l	Choose your class	ArenaGameStartShellV01:11022
+352	p	Question {0} of 10	ArenaGameStartShellV01:11051
+353	l	SELECT A CLASS	ArenaGameStartShellV01:11085
+354	l	Distribute all bonus points	ArenaGameStartShellV01:11098
+355	l	Points remaining: 	ArenaGameStartShellV01:11099
+356	l	REROLL ATTRIBUTES	ArenaGameStartShellV01:11124
+357	p	Health {0}\nMagicka {1}\nFatigue {2}\nEncumbrance {3}\nDamage modifier {4}	ArenaGameStartShellV01:11136
+358	l	\nLevel 1\nPortrait 	ArenaGameStartShellV01:11151
+359	l	Preparing inventory...	ArenaGameStartShellV01:11238
+360	l	Preparing pause menu...	ArenaGameStartShellV01:11238
+361	l	Unable to prepare menu: 	ArenaGameStartShellV01:11246
+362	l	F1 HIDE GUIDE • WASD MOVE • RMB LOOK • LMB ATTACK • MMB CAST • E INTERACT • Q READY • I INVENTORY • K SPELLBOOK • C CHARACTER • TAB MAP • J JOURNAL • R REST • F5 SAVE • F9 LOAD	ArenaGameStartShellV01:11366
+363	l	INVENTORY	ArenaGameStartShellV01:11461
+364	l	 added to favorites.	ArenaGameStartShellV01:11645
+365	l	 removed from favorites.	ArenaGameStartShellV01:11645
+366	p	X {0}  Y {1}	ArenaGameStartShellV01:11704
+367	l	JOURNAL	ArenaGameStartShellV01:11762
+368	l	USEITEM	ArenaGameStartShellV01:11765
+369	l	Character Sheet	ArenaGameStartShellV01:11783
+370	l	Draw/Sheathe Weapon	ArenaGameStartShellV01:11784
+371	l	Automap	ArenaGameStartShellV01:11785
+372	l	Spells	ArenaGameStartShellV01:11788
+373	l	Logbook	ArenaGameStartShellV01:11789
+374	l	Use Item	ArenaGameStartShellV01:11790
+375	l	Camp	ArenaGameStartShellV01:11791
+376	l	Older messages	ArenaGameStartShellV01:11792
+377	l	Newer messages	ArenaGameStartShellV01:11793
+378	l	CHARACTER	ArenaGameStartShellV01:11802
+379	l	DROP	ArenaGameStartShellV01:11836
+380	l	DIALOGUE	ArenaGameStartShellV01:11864
+381	l	QUESTDIALOGUE	ArenaGameStartShellV01:11871
+382	l	ENTRYNOTICE	ArenaGameStartShellV01:11945
+383	l	HOLIDAY NOTICE — 	ArenaGameStartShellV01:12008
+384	p	CITIZEN|{0}|{1}|{2}	ArenaGameStartShellV01:12103
+385	p	RIDDLE|{0}|{1}|{2}	ArenaGameStartShellV01:12223
+386	p	QUEST|{0}|{1}|	ArenaGameStartShellV01:12422
+387	l	QUEST DIALOGUE — 	ArenaGameStartShellV01:12517
+388	l	Distribute every bonus point, then press A/Done to commit.	ArenaGameStartShellV01:12564
+389	l	All bonus points distributed. Select Done to commit.	ArenaGameStartShellV01:12617
+390	l	No level-up allocation is pending.	ArenaGameStartShellV01:12630
+391	l	LEVEL UP COMPLETE	ArenaGameStartShellV01:12648
+392	p	LEVEL {0} — ATTRIBUTES COMMITTED	ArenaGameStartShellV01:12648
+393	l	OGHMA INFINIUM — DISTRIBUTE EVERY POINT	ArenaGameStartShellV01:12660
+394	l	All Oghma points distributed. Select Done to commit.	ArenaGameStartShellV01:12755
+395	l	You must distribute all Oghma points.	ArenaGameStartShellV01:12767
+396	l	No Oghma allocation is pending.	ArenaGameStartShellV01:12767
+397	l	The Oghma Infinium has increased your attributes.	ArenaGameStartShellV01:12776
+398	l	Right-click or Details: spell effects	ArenaGameStartShellV01:12831
+399	l	Choose an item to drop	ArenaGameStartShellV01:12832
+400	l	Choose a magic item to use	ArenaGameStartShellV01:12833
+401	l	West	ArenaGameStartShellV01:12922
+402	l	North	ArenaGameStartShellV01:12935
+403	l	Delete spell\n	ArenaGameStartShellV01:13157
+404	l	\nfrom your spellbook?	ArenaGameStartShellV01:13157
+405	l	Spellbook full. Delete which created spell?	ArenaGameStartShellV01:13205
+406	l	HOW MANY DAYS ARE YOU STAYING?	ArenaGameStartShellV01:13430
+407	l	\nBargaining available.	ArenaGameStartShellV01:13445
+408	l	Buy weapons	ArenaGameStartShellV01:13493
+409	l	Buy armor	ArenaGameStartShellV01:13494
+410	l	Sell equipment	ArenaGameStartShellV01:13495
+411	l	Repairs	ArenaGameStartShellV01:13496
+412	l	Steal equipment	ArenaGameStartShellV01:13497
+413	l	Buy potions	ArenaGameStartShellV01:13498
+414	l	Buy magic items	ArenaGameStartShellV01:13499
+415	l	High Rock	ArenaGameStartShellV01:1350
+416	l	Hammerfell	ArenaGameStartShellV01:1350
+417	l	Skyrim	ArenaGameStartShellV01:1350
+418	l	Morrowind	ArenaGameStartShellV01:1350
+419	l	Summurset Isle	ArenaGameStartShellV01:1350
+420	l	Valenwood	ArenaGameStartShellV01:1350
+421	l	Elsweyr	ArenaGameStartShellV01:1350
+422	l	Black Marsh	ArenaGameStartShellV01:1350
+423	l	Buy spells	ArenaGameStartShellV01:13500
+424	l	Detect magic	ArenaGameStartShellV01:13501
+425	l	Steal magic items	ArenaGameStartShellV01:13502
+426	l	Rooms	ArenaGameStartShellV01:13503
+427	l	Drinks	ArenaGameStartShellV01:13504
+428	l	Equipment store	ArenaGameStartShellV01:13507
+429	l	Temple services	ArenaGameStartShellV01:13509
+430	l	Inn services	ArenaGameStartShellV01:13510
+431	l	Services	ArenaGameStartShellV01:13511
+432	l	Bretons	ArenaGameStartShellV01:1352
+433	l	Redguards	ArenaGameStartShellV01:1352
+434	l	Nords	ArenaGameStartShellV01:1352
+435	l	Dark Elves	ArenaGameStartShellV01:1352
+436	l	High Elves	ArenaGameStartShellV01:1352
+437	l	Wood Elves	ArenaGameStartShellV01:1352
+438	l	Khajiit	ArenaGameStartShellV01:1352
+439	l	Argonians	ArenaGameStartShellV01:1352
+440	l	BUY  OPTIONS	ArenaGameStartShellV01:13528
+441	l	MENU  OPTIONS	ArenaGameStartShellV01:13532
+442	l	Are you trying to sneak into a room?	ArenaGameStartShellV01:13553
+443	l	PICK  ITEM	ArenaGameStartShellV01:13557
+444	p	SERVICE|{0}|{1}	ArenaGameStartShellV01:13564
+445	l	Rumors are not available here.	ArenaGameStartShellV01:13702
+446	l	STEAL 	ArenaGameStartShellV01:13846
+447	l	BUY 	ArenaGameStartShellV01:13846
+448	l	SELL 	ArenaGameStartShellV01:13868
+449	l	REPAIR 	ArenaGameStartShellV01:13888
+450	p	 - {0} DAYS	ArenaGameStartShellV01:13888
+451	l	COLLECT 	ArenaGameStartShellV01:13902
+452	l	REPAIRING 	ArenaGameStartShellV01:13902
+453	l	HEAL	ArenaGameStartShellV01:13940
+454	l	DISEASE	ArenaGameStartShellV01:13947
+455	l	POISON	ArenaGameStartShellV01:13948
+456	l	CURSE	ArenaGameStartShellV01:13949
+457	l	CURE 	ArenaGameStartShellV01:13958
+458	l	BLESS: MIN DONATION	ArenaGameStartShellV01:13968
+459	l	IDENTIFY 	ArenaGameStartShellV01:13981
+460	l	LEARN 	ArenaGameStartShellV01:13995
+461	l	SNEAK INTO 	ArenaGameStartShellV01:14022
+462	l	 - {0} DAY{1}	ArenaGameStartShellV01:14022
+463	p	Offer: {0} gold.\n	ArenaGameStartShellV01:14166
+464	p	Offers remaining: {0}.	ArenaGameStartShellV01:14166
+465	p	OFFER {0} GOLD	ArenaGameStartShellV01:14170
+466	l	Enter counter offer :	ArenaGameStartShellV01:14205
+467	l	Enter an offer from 0 to 65535.	ArenaGameStartShellV01:14238
+468	p	Offer: {0} gold.\nOffers remaining: {1}.	ArenaGameStartShellV01:14247
+469	l	Your offer was refused.	ArenaGameStartShellV01:14261
+470	l	Bargaining cancelled.	ArenaGameStartShellV01:14319
+471	l	 does not need any repairing.	ArenaGameStartShellV01:14360
+472	l	Your 	ArenaGameStartShellV01:14360
+473	l	Visit a Mages Guild to create a spell.	ArenaGameStartShellV01:14567
+474	l	Your class cannot create spells.	ArenaGameStartShellV01:14572
+475	l	Choose Spell Name, Target, Save Vs. or Effects. Buy Spell adds it to your spellbook.	ArenaGameStartShellV01:14575
+476	l	Discard this spell and start a new one?	ArenaGameStartShellV01:14639
+477	l	Caster only	ArenaGameStartShellV01:14734
+478	l	1 Target, Touch	ArenaGameStartShellV01:14735
+479	l	Area - Centered on Caster	ArenaGameStartShellV01:14737
+480	l	Area - at Range, Explosion	ArenaGameStartShellV01:14738
+481	p	EFFECT {0}: {1}	ArenaGameStartShellV01:14884
+482	l	DEFAULT	ArenaGameStartShellV01:14890
+483	l	PROJECTILE	ArenaGameStartShellV01:14909
+484	l	FOLLOWS CASTER	ArenaGameStartShellV01:14909
+485	l	  BREAK ON HOSTILE HIT: 	ArenaGameStartShellV01:14918
+486	l	ADD EFFECT	ArenaGameStartShellV01:14928
+487	l	REMOVE LAST EFFECT	ArenaGameStartShellV01:14936
+488	l	DONE EDITING	ArenaGameStartShellV01:14942
+489	l	Projectile	ArenaGameStartShellV01:14960
+490	l	Min	ArenaGameStartShellV01:14983
+491	l	Max	ArenaGameStartShellV01:14984
+492	l	+Min	ArenaGameStartShellV01:14985
+493	l	+Max	ArenaGameStartShellV01:14986
+494	l	Dur	ArenaGameStartShellV01:14988
+495	l	Amt	ArenaGameStartShellV01:14989
+496	l	Walls	ArenaGameStartShellV01:14993
+497	l	Floors	ArenaGameStartShellV01:14996
+498	l	Light	ArenaGameStartShellV01:15004
+499	l	Pts	ArenaGameStartShellV01:15016
+500	l	Rec	ArenaGameStartShellV01:15017
+501	l	Base	ArenaGameStartShellV01:15025
+502	l	+Rnds	ArenaGameStartShellV01:15026
+503	l	HP	ArenaGameStartShellV01:15033
+504	l	+HP	ArenaGameStartShellV01:15034
+505	l	Res%	ArenaGameStartShellV01:15041
+506	l	Chance%	ArenaGameStartShellV01:15041
+507	l	Loss	ArenaGameStartShellV01:15057
+508	l	Int	ArenaGameStartShellV01:15063
+509	l	Rad	ArenaGameStartShellV01:15080
+510	l	Minimum amount	ArenaGameStartShellV01:15105
+511	l	Maximum amount	ArenaGameStartShellV01:15106
+512	l	Bonus minimum	ArenaGameStartShellV01:15107
+513	l	Bonus maximum	ArenaGameStartShellV01:15108
+514	l	Levels per bonus	ArenaGameStartShellV01:15109
+515	l	Duration (rounds)	ArenaGameStartShellV01:15110
+516	l	Amount	ArenaGameStartShellV01:15111
+517	l	Amount transferred	ArenaGameStartShellV01:15120
+518	l	Rounds per level	ArenaGameStartShellV01:15124
+519	l	Light intensity	ArenaGameStartShellV01:15126
+520	l	Health per pulse	ArenaGameStartShellV01:15130
+521	l	Rounds per pulse	ArenaGameStartShellV01:15131
+522	l	Attribute points	ArenaGameStartShellV01:15138
+523	l	Recovery per interval	ArenaGameStartShellV01:15139
+524	l	Recovery interval (rounds)	ArenaGameStartShellV01:15140
+525	l	Base rounds	ArenaGameStartShellV01:15147
+526	l	Bonus rounds	ArenaGameStartShellV01:15148
+527	l	Hit points	ArenaGameStartShellV01:15155
+528	l	Bonus hit points	ArenaGameStartShellV01:15156
+529	l	Resistance (%)	ArenaGameStartShellV01:15163
+530	l	Chance (%)	ArenaGameStartShellV01:15163
+531	l	Bonus (%)	ArenaGameStartShellV01:15165
+532	l	Levels per duration	ArenaGameStartShellV01:15172
+533	l	Damage per pulse	ArenaGameStartShellV01:15175
+534	l	Attribute loss	ArenaGameStartShellV01:15179
+535	l	Interval (rounds)	ArenaGameStartShellV01:15185
+536	l	Radius (meters)	ArenaGameStartShellV01:15202
+537	l	Preview	ArenaGameStartShellV01:15217
+538	l	SPELLMAKER UNAVAILABLE	ArenaGameStartShellV01:15234
+539	p	Price: {0}   Spell points: {1}   Gold: {2}	ArenaGameStartShellV01:15241
+540	l	NAME ACCEPTED	ArenaGameStartShellV01:15271
+541	l	NAME ENTRY CANCELLED	ArenaGameStartShellV01:15278
+542	l	Updated. Select an effect to edit, or Buy Spell when ready.	ArenaGameStartShellV01:15378
+543	l	You cannot carry that item.	ArenaGameStartShellV01:15577
+544	p	Bag of {0} gold pieces	ArenaGameStartShellV01:15600
+545	l	1 gold piece	ArenaGameStartShellV01:15602
+546	p	 Ch {0}	ArenaGameStartShellV01:15624
+547	l	Heavy Weapon	ArenaGameStartShellV01:15636
+548	l	Light Weapon	ArenaGameStartShellV01:15636
+549	l	Armor	ArenaGameStartShellV01:15638
+550	l	Shield	ArenaGameStartShellV01:15640
+551	l	Potion	ArenaGameStartShellV01:15642
+552	l	Key	ArenaGameStartShellV01:15644
+553	l	Artifact	ArenaGameStartShellV01:15646
+554	l	Magic Item	ArenaGameStartShellV01:15649
+555	l	Item	ArenaGameStartShellV01:15651
+556	l	 to AR	ArenaGameStartShellV01:15698
+557	l	1 use left	ArenaGameStartShellV01:15712
+558	l	 charge(s) left	ArenaGameStartShellV01:15712
+559	l	That item cannot be equipped.	ArenaGameStartShellV01:15744
+560	l	That magic item requires a target.	ArenaGameStartShellV01:15780
+561	l	That magic item has no charges remaining.	ArenaGameStartShellV01:15781
+562	l	That artifact has already been used today.	ArenaGameStartShellV01:15782
+563	l	 is exhausted.	ArenaGameStartShellV01:15784
+564	l	Finish the current attribute allocation first.	ArenaGameStartShellV01:15785
+565	l	That item cannot be used.	ArenaGameStartShellV01:15786
+566	l	Thy class may not use that item.	ArenaGameStartShellV01:15842
+567	l	Thy race may not use that item.	ArenaGameStartShellV01:15845
+568	l	That item is broken and cannot be equipped.	ArenaGameStartShellV01:15847
+569	l	That item cannot be equipped there.	ArenaGameStartShellV01:15849
+570	l	You cannot use a shield with a two-handed weapon.	ArenaGameStartShellV01:15851
+571	l	That item is not equipped.	ArenaGameStartShellV01:15855
+572	l	Your inventory is full.	ArenaGameStartShellV01:15857
+573	l	That item is no longer available.	ArenaGameStartShellV01:15860
+574	l	That item cannot be dropped here.	ArenaGameStartShellV01:15862
+575	l	That item cannot be dropped.	ArenaGameStartShellV01:15875
+576	l	an unknown place	ArenaGameStartShellV01:15893
+577	l	You are in 	ArenaGameStartShellV01:15931
+578	l	It is 	ArenaGameStartShellV01:15932
+579	l	The date is 	ArenaGameStartShellV01:15933
+580	p	You are currently carrying {0} kg out of {1} kg.	ArenaGameStartShellV01:15934
+581	l	in critical condition	ArenaGameStartShellV01:15947
+582	l	You are healthy.	ArenaGameStartShellV01:15963
+583	l	You are 	ArenaGameStartShellV01:15968
+584	l	No local map	ArenaGameStartShellV01:16272
+585	l	STORYINTRO	ArenaGameStartShellV01:16289
+586	l	Choose a province. Click or use movement and Confirm.	ArenaGameStartShellV01:16654
+587	l	Choose a location. The scroll button opens Search.	ArenaGameStartShellV01:16655
+588	l	No matching revealed location.	ArenaGameStartShellV01:16656
+589	l	Travel complete. Confirm returns to gameplay.	ArenaGameStartShellV01:16661
+590	l	WORLD MAP — CHOOSE A LOCATION BEFORE TRAVELING	ArenaGameStartShellV01:16701
+591	l	Choose a location before traveling.	ArenaGameStartShellV01:16702
+592	l	Travelling	ArenaGameStartShellV01:16707
+593	l	WORLD MAP — ENTER TO CONFIRM TRAVEL	ArenaGameStartShellV01:16732
+594	l	CLASSIC SOURCE COMPOSITOR BLOCKED: 	ArenaGameStartShellV01:1680
+595	l	WORLD MAP — PRESS A / ENTER TO CONFIRM TRAVEL	ArenaGameStartShellV01:16874
+596	l	WORLD MAP — SELECT THE HORSE TO TRAVEL	ArenaGameStartShellV01:16878
+597	l	Select the horse to begin your journey.	ArenaGameStartShellV01:16879
+598	l	Choose a location, then select the horse to travel.	ArenaGameStartShellV01:16971
+599	l	Enter to Confirm travel.	ArenaGameStartShellV01:16981
+600	l	Select the horse to travel.	ArenaGameStartShellV01:16981
+601	l	This location is not currently available for travel.	ArenaGameStartShellV01:16986
+602	l	LAUNCHER READY	ArenaGameStartShellV01:1700
+603	l	WORLD TRAVEL - ALREADY AT 	ArenaGameStartShellV01:17099
+604	l	You are already here.	ArenaGameStartShellV01:17100
+605	l	JAGAR ENCOUNTER — TRAVEL DEFERRED UNTIL PLAYBACK	ArenaGameStartShellV01:17111
+606	l	You did not survive the journey.	ArenaGameStartShellV01:17133
+607	l	WORLD TRAVEL INTERRUPTED BY DEATH	ArenaGameStartShellV01:17134
+608	l	That destination is not available.	ArenaGameStartShellV01:17139
+609	l	WORLD TRAVEL ARRIVAL — 	ArenaGameStartShellV01:17184
+610	l	WORLD TRAVEL FAILED: 	ArenaGameStartShellV01:17189
+611	l	Travel could not be completed.	ArenaGameStartShellV01:17190
+612	l	RESTING — 0 HOURS PASSED	ArenaGameStartShellV01:17533
+613	l	RESTING — 	ArenaGameStartShellV01:17572
+614	l	 HOUR	ArenaGameStartShellV01:17572
+615	l	 PASSED	ArenaGameStartShellV01:17572
+616	l	1 hour passed...	ArenaGameStartShellV01:17602
+617	l	;mapped=	ArenaGameStartShellV01:17654
+618	l	;point=	ArenaGameStartShellV01:17656
+619	l	;slot=	ArenaGameStartShellV01:17663
+620	p	SAVE SLOT {0} IS EMPTY	ArenaGameStartShellV01:17791
+621	l	TYPE DELETE TO CONFIRM	ArenaGameStartShellV01:17847
+622	p	SAVE SLOT {0} DELETED	ArenaGameStartShellV01:17857
+623	l	Could not delete the selected save.\n	ArenaGameStartShellV01:17864
+624	l	GAME-START AUTHORITY BLOCKED: 	ArenaGameStartShellV01:1807
+625	l	Hands	ArenaGameStartShellV01:18148
+626	l	 strikes you.	ArenaGameStartShellV01:18162
+627	l	Your foe strikes you.	ArenaGameStartShellV01:18164
+628	l	Critical strike...	ArenaGameStartShellV01:18214
+629	l	ENEMY	ArenaGameStartShellV01:18216
+630	l	A key is required.	ArenaGameStartShellV01:18222
+631	l	The ruby key unlocks the door.	ArenaGameStartShellV01:18228
+632	l	The key unlocks the door.	ArenaGameStartShellV01:18234
+633	l	You have found a key.	ArenaGameStartShellV01:18240
+634	l	You have found a ruby key.	ArenaGameStartShellV01:18246
+635	l	You have picked up an item.	ArenaGameStartShellV01:18253
+636	l	You have picked up 	ArenaGameStartShellV01:18253
+637	l	Weapon ready.	ArenaGameStartShellV01:18258
+638	l	Weapon sheathed.	ArenaGameStartShellV01:18263
+639	l	You are too exhausted to attack.	ArenaGameStartShellV01:18268
+640	l	TOO EXHAUSTED TO ATTACK	ArenaGameStartShellV01:18268
+641	l	You are paralyzed.	ArenaGameStartShellV01:18269
+642	l	YOU ARE PARALYZED	ArenaGameStartShellV01:18269
+643	l	YOU HAVE CONTRACTED A DISEASE	ArenaGameStartShellV01:18270
+644	l	You have contracted a disease.	ArenaGameStartShellV01:18270
+645	l	Your weapon has broken.	ArenaGameStartShellV01:18271
+646	l	WEAPON BROKEN	ArenaGameStartShellV01:18271
+647	l	The lava burns you.	ArenaGameStartShellV01:18272
+648	l	LAVA BURNS YOU	ArenaGameStartShellV01:18272
+649	l	You have died.	ArenaGameStartShellV01:18273
+650	l	YOU HAVE DIED	ArenaGameStartShellV01:18273
+651	l	You strike your foe.	ArenaGameStartShellV01:18296
+652	l	EXPERIENCE GAINED — 	ArenaGameStartShellV01:18303
+653	l	You gain 	ArenaGameStartShellV01:18303
+654	l	You have gained a level.	ArenaGameStartShellV01:18308
+655	l	DESCRIPTIVE TEXT AUTHORITY BLOCKED: 	ArenaGameStartShellV01:1831
+656	l	SAVE / LOAD	ArenaGameStartShellV01:18462
+657	l	Return	ArenaGameStartShellV01:18483
+658	l	Unknown	ArenaGameStartShellV01:18502
+659	l	QUEST NARRATIVE AUTHORITY BLOCKED: 	ArenaGameStartShellV01:1867
+660	l	SAVELOAD	ArenaGameStartShellV01:18692
+661	l	LOAD LAST SAVE	ArenaGameStartShellV01:18724
+662	l	RETURN TO MAIN MENU	ArenaGameStartShellV01:18730
+663	l	South	ArenaGameStartShellV01:1886
+664	p	Your position is {0}, {1}.	ArenaGameStartShellV01:18900
+665	l	Severe roll.	ArenaGameStartShellV01:18903
+666	l	Cross hatch.	ArenaGameStartShellV01:18904
+667	l	Normal roll.	ArenaGameStartShellV01:18905
+668	l	Pixelation toggled.	ArenaGameStartShellV01:18907
+669	l	EARLY IMPERIAL DUNGEONS DEATH — RIA SILMANE	ArenaGameStartShellV01:19196
+670	l	LATER DUNGEON DEATH — JAGAR THARN	ArenaGameStartShellV01:19196
+671	l	STALE DEATH COMPLETION REJECTED	ArenaGameStartShellV01:19234
+672	l	RIA FADE TO BLACK	ArenaGameStartShellV01:1927
+673	l	NEW GAME SCROLL CLOSE	ArenaGameStartShellV01:1947
+674	l	STEAL MODE ACTIVE	ArenaGameStartShellV01:19517
+675	l	STEAL MODE INACTIVE	ArenaGameStartShellV01:19517
+676	l	NO INTERACTION TARGET IN REACH	ArenaGameStartShellV01:19548
+677	l	No entrance or object is within reach.	ArenaGameStartShellV01:19549
+678	l	Press Jump to exit the boat.	ArenaGameStartShellV01:19573
+679	l	ENTERING THE WILDERNESS	ArenaGameStartShellV01:19694
+680	l	RETURNING TO THE SETTLEMENT	ArenaGameStartShellV01:19694
+681	l	PREPARING THE WILDERNESS	ArenaGameStartShellV01:19734
+682	l	WILDERNESS PREPARATION FAILED: 	ArenaGameStartShellV01:19743
+683	l	That route cannot be entered.	ArenaGameStartShellV01:19746
+684	l	OGHMA	ArenaGameStartShellV01:1985
+685	l	LEVELUPNOTICE	ArenaGameStartShellV01:1985
+686	l	LEVELUP	ArenaGameStartShellV01:1985
+687	l	WILDERNESS TRANSITION FAILED: 	ArenaGameStartShellV01:19944
+688	l	WILDERNESS ENTRY — 	ArenaGameStartShellV01:20017
+689	l	SETTLEMENT RETURN — 	ArenaGameStartShellV01:20058
+690	l	TRAVERSING THE WILDERNESS	ArenaGameStartShellV01:20219
+691	p	WILDERNESS WINDOW {0},{1}	ArenaGameStartShellV01:20259
+692	l	WILDERNESS TRAVERSAL FAILED: 	ArenaGameStartShellV01:20291
+693	l	The wilderness route is blocked.	ArenaGameStartShellV01:20292
+694	l	DEATH	ArenaGameStartShellV01:2043
+695	l	RETURNING TO IMPERIAL CITY	ArenaGameStartShellV01:2116
+696	l	IMPERIAL PALACE ENTRY RESTRICTED — MAIN CAMPAIGN GATE	ArenaGameStartShellV01:21405
+697	l	ENTRY RESTRICTED	ArenaGameStartShellV01:21406
+698	l	MAP TRANSITION — 	ArenaGameStartShellV01:21443
+699	l	CLOSED	ArenaGameStartShellV01:21452
+700	l	LOCKED	ArenaGameStartShellV01:21453
+701	l	KEY REQUIRED	ArenaGameStartShellV01:21454
+702	l	That structure cannot be entered.	ArenaGameStartShellV01:21456
+703	l	That passage cannot be entered.	ArenaGameStartShellV01:21457
+704	l	TRANSITION FAILED: 	ArenaGameStartShellV01:21586
+705	l	RETURNED TO IMPERIAL CITY	ArenaGameStartShellV01:2161
+706	l	DUNGEON EXIT — WORLD MAP	ArenaGameStartShellV01:21632
+707	l	ENDING RETURN FAILED: 	ArenaGameStartShellV01:2167
+708	l	Returning to Imperial City could not be completed. Please reload your save.	ArenaGameStartShellV01:2168
+709	l	SHIFT GATE ARRIVAL — 	ArenaGameStartShellV01:21699
+710	l	ENTERED — 	ArenaGameStartShellV01:21847
+711	l	ENTERED — FINAL IMPERIAL PALACE	ArenaGameStartShellV01:21905
+712	l	RETURNED — 	ArenaGameStartShellV01:21980
+713	l	QUEST CINEMATIC COMPLETE	ArenaGameStartShellV01:2226
+714	l	You know no spells.	ArenaGameStartShellV01:22307
+715	p	SPELL {0} — {1}	ArenaGameStartShellV01:22345
+716	l	Not enough spell points...	ArenaGameStartShellV01:22355
+717	l	QUEST CINEMATIC — 	ArenaGameStartShellV01:2249
+718	l	East	ArenaGameStartShellV01:22527
+719	l	View	ArenaGameStartShellV01:22532
+720	l	CROSS (SOUTH)	ArenaGameStartShellV01:22567
+721	l	A (SOUTH)	ArenaGameStartShellV01:22567
+722	l	CIRCLE (EAST)	ArenaGameStartShellV01:22568
+723	l	B (EAST)	ArenaGameStartShellV01:22568
+724	l	SQUARE (WEST)	ArenaGameStartShellV01:22569
+725	l	X (WEST)	ArenaGameStartShellV01:22569
+726	l	TRIANGLE (NORTH)	ArenaGameStartShellV01:22570
+727	l	Y (NORTH)	ArenaGameStartShellV01:22570
+728	l	LB	ArenaGameStartShellV01:22571
+729	l	RB	ArenaGameStartShellV01:22572
+730	l	LT	ArenaGameStartShellV01:22573
+731	l	RT	ArenaGameStartShellV01:22574
+732	l	SHARE	ArenaGameStartShellV01:22575
+733	l	OPTIONS	ArenaGameStartShellV01:22576
+734	l	L-STICK UP	ArenaGameStartShellV01:22579
+735	l	L-STICK DOWN	ArenaGameStartShellV01:22580
+736	l	L-STICK LEFT	ArenaGameStartShellV01:22581
+737	l	L-STICK RIGHT	ArenaGameStartShellV01:22582
+738	l	D-PAD UP	ArenaGameStartShellV01:22584
+739	l	D-PAD DOWN	ArenaGameStartShellV01:22585
+740	l	D-PAD LEFT	ArenaGameStartShellV01:22586
+741	l	D-PAD RIGHT	ArenaGameStartShellV01:22587
+742	l	RIGHTTRIGGER+RIGHT	ArenaGameStartShellV01:22588
+743	l	R2+R-STICK RIGHT	ArenaGameStartShellV01:22588
+744	l	RT+R-STICK RIGHT	ArenaGameStartShellV01:22588
+745	l	RIGHTTRIGGER+LEFT	ArenaGameStartShellV01:22589
+746	l	R2+R-STICK LEFT	ArenaGameStartShellV01:22589
+747	l	RT+R-STICK LEFT	ArenaGameStartShellV01:22589
+748	l	RIGHTTRIGGER+UP	ArenaGameStartShellV01:22590
+749	l	R2+R-STICK UP	ArenaGameStartShellV01:22590
+750	l	RT+R-STICK UP	ArenaGameStartShellV01:22590
+751	l	RIGHTTRIGGER+DOWN	ArenaGameStartShellV01:22591
+752	l	R2+R-STICK DOWN	ArenaGameStartShellV01:22591
+753	l	RT+R-STICK DOWN	ArenaGameStartShellV01:22591
+754	l	BINDING CAPTURE CANCELLED	ArenaGameStartShellV01:22620
+755	l	MOUSE INPUT DISABLED - SELECT A CONTROLLER INPUT	ArenaGameStartShellV01:22630
+756	l	CONTROLLER INPUT DISABLED - SELECT A KEYBOARD OR MOUSE INPUT	ArenaGameStartShellV01:22630
+757	l	BINDING CONFLICT — 	ArenaGameStartShellV01:22642
+758	p	BOUND {0} {1} TO {2} — {3}	ArenaGameStartShellV01:22647
+759	l	ATTACK / THRUST	ArenaGameStartShellV01:22678
+760	l	ATTACK LEFT-RIGHT	ArenaGameStartShellV01:22679
+761	l	ATTACK RIGHT-LEFT	ArenaGameStartShellV01:22680
+762	l	ATTACK HIGH-LOW	ArenaGameStartShellV01:22681
+763	l	ATTACK LOW-HIGH	ArenaGameStartShellV01:22682
+764	l	MAXIMUM SPEED	ArenaGameStartShellV01:22683
+765	l	SPEED UP	ArenaGameStartShellV01:22684
+766	l	SPEED DOWN	ArenaGameStartShellV01:22685
+767	l	STEAL MODE	ArenaGameStartShellV01:22686
+768	l	INTERACTION CURSOR	ArenaGameStartShellV01:22687
+769	l	CHARACTER SHEET	ArenaGameStartShellV01:22688
+770	l	READY / SHEATH	ArenaGameStartShellV01:22689
+771	l	NAME	ArenaGameStartShellV01:22800
+772	l	PATH	ArenaGameStartShellV01:22845
+773	l	ARENA FOLDER	ArenaGameStartShellV01:22895
+774	l	ENTER THY NAME	ArenaGameStartShellV01:22896
+775	l	ANSWER THE RIDDLE	ArenaGameStartShellV01:22897
+776	l	ROOM DURATION IN DAYS	ArenaGameStartShellV01:22898
+777	l	ENTER COUNTER OFFER	ArenaGameStartShellV01:22899
+778	l	NAME THY SPELL	ArenaGameStartShellV01:22900
+779	l	ENTER MAP NOTE	ArenaGameStartShellV01:22901
+780	l	SEARCH LOCATIONS	ArenaGameStartShellV01:22902
+781	l	REST HOURS	ArenaGameStartShellV01:22903
+782	l	TYPE DELETE TO DELETE SAVE	ArenaGameStartShellV01:22904
+783	l	TEXT ENTRY	ArenaGameStartShellV01:22905
+784	l	NAME ENTRY UNAVAILABLE	ArenaGameStartShellV01:23049
+785	l	QUEST EVENT — 	ArenaGameStartShellV01:2327
+786	l	D-Pad / Stick: Move   •   A: Select   •   B: Backspace   •   START: Done	ArenaGameStartShellV01:23302
+787	l	Arena Joy Axis 3	ArenaGameStartShellV01:23706
+788	l	Arena Joy Axis 6	ArenaGameStartShellV01:23706
+789	l	Arena Joy Axis 4	ArenaGameStartShellV01:23707
+790	l	Arena Joy Axis 5	ArenaGameStartShellV01:23708
+791	l	Arena Joy Axis 9	ArenaGameStartShellV01:23768
+792	l	Arena Joy Axis 10	ArenaGameStartShellV01:23769
+793	l	Arena Joy Axis 7	ArenaGameStartShellV01:23800
+794	l	Arena Joy Axis 8	ArenaGameStartShellV01:23800
+795	l	MouseX	ArenaGameStartShellV01:23846
+796	l	MouseY	ArenaGameStartShellV01:23848
+797	l	Mouse Y	ArenaGameStartShellV01:23850
+798	l	Mouse X	ArenaGameStartShellV01:23854
+799	l	Alpha0	ArenaGameStartShellV01:23879
+800	l	Alpha1	ArenaGameStartShellV01:23882
+801	l	Alpha2	ArenaGameStartShellV01:23885
+802	l	Alpha3	ArenaGameStartShellV01:23888
+803	l	Alpha4	ArenaGameStartShellV01:23891
+804	l	Alpha5	ArenaGameStartShellV01:23894
+805	l	Alpha6	ArenaGameStartShellV01:23897
+806	l	Alpha7	ArenaGameStartShellV01:23900
+807	l	Alpha8	ArenaGameStartShellV01:23903
+808	l	Alpha9	ArenaGameStartShellV01:23906
+809	l	JoystickButton1	ArenaGameStartShellV01:23911
+810	l	JoystickButton0	ArenaGameStartShellV01:23911
+811	l	JoystickButton2	ArenaGameStartShellV01:23916
+812	l	JoystickButton3	ArenaGameStartShellV01:23926
+813	l	JoystickButton4	ArenaGameStartShellV01:23929
+814	l	JoystickButton5	ArenaGameStartShellV01:23932
+815	l	JoystickButton6	ArenaGameStartShellV01:23935
+816	l	JoystickButton8	ArenaGameStartShellV01:23935
+817	l	JoystickButton7	ArenaGameStartShellV01:23938
+818	l	JoystickButton9	ArenaGameStartShellV01:23938
+819	l	JoystickButton10	ArenaGameStartShellV01:23941
+820	l	JoystickButton11	ArenaGameStartShellV01:23944
+821	l	RULER	ArenaGameStartShellV01:2402
+822	l	ARTIFACT RUMOR CONTEXT FAILED CLOSED — 	ArenaGameStartShellV01:2618
+823	l	Ruler of 	ArenaGameStartShellV01:2678
+824	l	Innkeeper of 	ArenaGameStartShellV01:2678
+825	l	GENERATED QUEST CONTEXT FAILED CLOSED — 	ArenaGameStartShellV01:2766
+826	l	Innkeeper	ArenaGameStartShellV01:2819
+827	l	court official	ArenaGameStartShellV01:2822
+828	l	Uriel Septim	ArenaGameStartShellV01:2839
+829	l	TAVERN	ArenaGameStartShellV01:2962
+830	l	TEMPLE	ArenaGameStartShellV01:2964
+831	l	City	ArenaGameStartShellV01:3189
+832	l	Town	ArenaGameStartShellV01:3190
+833	l	Village	ArenaGameStartShellV01:3191
+834	l	Settlement	ArenaGameStartShellV01:3192
+835	l	The Mages Guild	ArenaGameStartShellV01:3205
+836	l	the Palace	ArenaGameStartShellV01:3206
+837	l	ARTIFACT QUEST ITEM STABLE BINDING MISMATCH	ArenaGameStartShellV01:3284
+838	l	QUEST ANCHOR AUTHORITY MISMATCH	ArenaGameStartShellV01:3309
+839	p	LEVEL ADVANCED — LEVEL {0}	ArenaGameStartShellV01:3411
+840	l	You have gained a level of experience!	ArenaGameStartShellV01:3416
+841	l	OPENING ANIMATION	ArenaGameStartShellV01:3464
+842	l	OPENING FADE TO BLACK	ArenaGameStartShellV01:3470
+843	l	TITLE FADE IN	ArenaGameStartShellV01:3476
+844	l	TITLE HOLD	ArenaGameStartShellV01:3482
+845	l	TITLE FADE TO BLACK	ArenaGameStartShellV01:3488
+846	l	HISTORICAL SCROLL OPEN	ArenaGameStartShellV01:3500
+847	l	HISTORICAL PAGE SEQUENCE	ArenaGameStartShellV01:3506
+848	l	HISTORICAL SCROLL CLOSE	ArenaGameStartShellV01:3512
+849	l	JAGAR THARN STORY	ArenaGameStartShellV01:3524
+850	l	Arena Right Stick X	ArenaGameStartShellV01:353
+851	l	CLASS METHOD SELECTION	ArenaGameStartShellV01:3530
+852	l	Arena Right Stick Y	ArenaGameStartShellV01:355
+853	l	STALE RIA COMPLETION REJECTED	ArenaGameStartShellV01:3551
+854	l	CLOSING 	ArenaGameStartShellV01:3566
+855	l	Arena Trigger Axis	ArenaGameStartShellV01:357
+856	l	Arena DPad X	ArenaGameStartShellV01:359
+857	l	Arena DPad Y	ArenaGameStartShellV01:361
+858	l	Arena Left Stick X	ArenaGameStartShellV01:363
+859	l	VANILLA MAIN MENU	ArenaGameStartShellV01:3631
+860	l	NEW GAME UNAVAILABLE: 	ArenaGameStartShellV01:3641
+861	l	Arena Left Stick Y	ArenaGameStartShellV01:365
+862	l	NEW GAME CINEMATIC PREPARING	ArenaGameStartShellV01:3658
+863	l	Right	ArenaGameStartShellV01:369
+864	l	Left	ArenaGameStartShellV01:369
+865	l	Up	ArenaGameStartShellV01:369
+866	l	Down	ArenaGameStartShellV01:369
+867	l	DEVELOPMENT ATLAS REVIEW OPEN	ArenaGameStartShellV01:3952
+868	l	DEVELOPMENT ATLAS REVIEW CLOSED	ArenaGameStartShellV01:3952
+869	l	ATLAS LOAD DENIED — DEVELOPMENT BUILD REQUIRED	ArenaGameStartShellV01:3959
+870	l	ATLAS LOAD DENIED — REVIEW INTERFACE NOT ACTIVE	ArenaGameStartShellV01:3964
+871	l	ATLAS LOAD PASS — 	ArenaGameStartShellV01:3988
+872	l	ATLAS LOAD FAILED — 	ArenaGameStartShellV01:3994
+873	l	ENTERING THE IMPERIAL DUNGEONS	ArenaGameStartShellV01:4010
+874	l	RIA VISION PREPARING	ArenaGameStartShellV01:4020
+875	l	RIA SILMANE'S VISION	ArenaGameStartShellV01:4030
+876	l	RIA	ArenaGameStartShellV01:4038
+877	l	EARLY DEATH	ArenaGameStartShellV01:4050
+878	l	JAGAR DEATH	ArenaGameStartShellV01:4054
+879	l	Do not fear for it is I, Ria Silmane. {NAME}, listen to me,\nthere are no others left to carry on this fight. You have\nbeen left in this cell to die. Jagar Tharn, Imperial Battle	ArenaGameStartShellV01:439
+880	l	Mage of Tamriel has taken on the guise of the true Emperor.\nHe does not see you as a threat, being only a minor part of\nthe Imperial Court. In that act of arrogance, he has made	ArenaGameStartShellV01:439
+881	l	his first mistake. Look to the north wall of this cell. You\nwill find a ruby key which will unlock the door. Take it and\nmake your escape. The passages here were once used by Tharn	ArenaGameStartShellV01:439
+882	l	to hide treasures he had stolen from the Emperor's coffers.\nIf you wish, you can gather enough to support yourself away\nfrom the Imperial Seat. Be careful, there are many creatures	ArenaGameStartShellV01:439
+883	l	which inhabit the sewers now, vile rats and goblins. It is\ntoo late for me, for I am already dead. Only my powers as a\nSorceress keep me between this life and the next. That power	ArenaGameStartShellV01:439
+884	l	however is waning. Do not succumb to greed or you may find\nthese tunnels to be your final resting place as well. I can\nstill work my magic to a certain extent. If you travel west	ArenaGameStartShellV01:439
+885	l	from this cell, then south, you will find a Shift Gate. It\nwill transport you far enough from the center of the Empire\nthat you should be safe. If you survive these sewers you	ArenaGameStartShellV01:439
+886	l	will see me again. Remember, {NAME}, Tharn has taken on the\nguise of the Emperor. No one will gainsay his word for\nyours. I will come to you again in your dreams, so it is	ArenaGameStartShellV01:439
+887	l	imperative that you rest from time to time. In that way I\nwill be able to communicate with you and lend my aid. You\nare entering a dangerous arena, my friend, one in which the	ArenaGameStartShellV01:439
+888	l	players are beings beyond your mortal comprehension. I do\nnot envy your role. There is however a power within you as\nyet untapped. Look for me when you have gained experience in	ArenaGameStartShellV01:439
+889	l	the world. You are my last and best hope...	ArenaGameStartShellV01:440
+890	l	Do not fear for it is I, Ria Silmane. {NAME}, listen to me.	ArenaGameStartShellV01:447
+891	l	There are no others left to carry on this fight. You have been left in this cell to die.	ArenaGameStartShellV01:447
+892	l	Jagar Tharn, Imperial Battle Mage of Tamriel has taken on the guise of the true Emperor.	ArenaGameStartShellV01:447
+893	l	He does not see you as a threat, being only a minor part of the Imperial Court. In that act of arrogance, he has made his first mistake.	ArenaGameStartShellV01:447
+894	l	Look to the north wall of this cell. You will find a ruby key which will unlock the door.	ArenaGameStartShellV01:447
+895	l	Take it and make your escape.	ArenaGameStartShellV01:447
+896	l	The passages here were once used by Tharn to hide treasures he had stolen from the Emperor's coffers.	ArenaGameStartShellV01:447
+897	l	If you wish, you can gather enough to support yourself away from the Imperial Seat.	ArenaGameStartShellV01:447
+898	l	Be careful, there are many creatures which inhabit the sewers now, vile rats and goblins.	ArenaGameStartShellV01:447
+899	l	It is too late for me, for I am already dead. Only my powers as a Sorceress keep me between this life and the next.	ArenaGameStartShellV01:447
+900	l	That power however is waning.	ArenaGameStartShellV01:448
+901	l	Do not succumb to greed or you may find these tunnels to be your final resting place as well. I can still work my magic to a certain extent.	ArenaGameStartShellV01:448
+902	l	If you travel west from this cell, then south, you will find a Shift Gate.	ArenaGameStartShellV01:448
+903	l	It will transport you far enough from the center of the Empire that you should be safe.	ArenaGameStartShellV01:448
+904	l	If you survive these sewers you will see me again.	ArenaGameStartShellV01:448
+905	l	Remember, {NAME}, Tharn has taken on the guise of the Emperor. No one will gainsay his word for yours.	ArenaGameStartShellV01:448
+906	l	I will come to you again in your dreams, so it is imperative that you rest from time to time.	ArenaGameStartShellV01:448
+907	l	In that way I will be able to communicate with you and lend my aid. You are entering a dangerous arena, my friend, one in which the players are beings beyond your mortal comprehension.	ArenaGameStartShellV01:448
+908	l	I do not envy your role. There is however a power within you as yet untapped.	ArenaGameStartShellV01:448
+909	l	Look for me when you have gained experience in the world.	ArenaGameStartShellV01:448
+910	l	You are my last and best hope...	ArenaGameStartShellV01:449
+911	l	QUEST SPEECH 	ArenaGameStartShellV01:4510
+912	l	With you died our last hope for justice. Tharn is now free to do as he will. It saddens me to see the beautiful land of Tamriel rotting from within.	ArenaGameStartShellV01:466
+913	l	Goodbye, {NAME}. I wish you peace in the afterworld...	ArenaGameStartShellV01:466
+914	l	You were a fool to confront me, and now have paid the ultimate price. Even now my servants go to fetch your mortal husk. You will serve me well through my years as Emperor, once I have made you undead. Perhaps I will even let you retain some of your memories, so that the price of your failure has meaning to you....	ArenaGameStartShellV01:472
+915	l	APPLICATION INITIALIZING	ArenaGameStartShellV01:488
+916	l	LAUNCHER SETTINGS SAVE FAILED: 	ArenaGameStartShellV01:5164
+917	l	Menu	ArenaGameStartShellV01:5273
+918	l	DUNGEON PREPARATION FAILED: 	ArenaGameStartShellV01:5332
+919	p	PREPARING DUNGEON {0}% — 	ArenaGameStartShellV01:5575
+920	p	MAP {0} / POP {1}	ArenaGameStartShellV01:5575
+921	l	STARTING DUNGEON — PRODUCTION PLAYER STATE	ArenaGameStartShellV01:5734
+922	l	No active game to save.	ArenaGameStartShellV01:5744
+923	l	Game saved.	ArenaGameStartShellV01:5756
+924	p	SAVE SLOT {0} WRITTEN	ArenaGameStartShellV01:5757
+925	l	SAVE FAILED: 	ArenaGameStartShellV01:5762
+926	l	Could not save the game. Your previous save was retained.\n	ArenaGameStartShellV01:5764
+927	l	RIDDLE	ArenaGameStartShellV01:5929
+928	l	Loading saved game	ArenaGameStartShellV01:6053
+929	l	Original artifact quest restoration needs attention: 	ArenaGameStartShellV01:6095
+930	l	Original palace quest restoration needs attention: 	ArenaGameStartShellV01:6134
+931	l	Some original accepted or failed palace quests are preserved but still need restoration support.	ArenaGameStartShellV01:6211
+932	l	Original tavern quest restoration needs attention: 	ArenaGameStartShellV01:6265
+933	l	Mod compatibility notice: 	ArenaGameStartShellV01:6296
+934	l	Recovered save from the last valid backup.	ArenaGameStartShellV01:6309
+935	p	RESTORING SAVE SLOT {0}	ArenaGameStartShellV01:6344
+936	l	Could not load the game.\n	ArenaGameStartShellV01:6355
+937	l	SAVE LOAD FAILED	ArenaGameStartShellV01:6470
+938	l	Could not load the game. Select another save or start a new game.\n	ArenaGameStartShellV01:6474
+939	l	Game loaded.	ArenaGameStartShellV01:6684
+940	p	SAVE SLOT {0} RESTORED	ArenaGameStartShellV01:6685
+941	l	SYSTEM	ArenaGameStartShellV01:6801
+942	l	PLAYER	ArenaGameStartShellV01:6801
+943	l	SPELLMAKER	ArenaGameStartShellV01:6832
+944	l	WORLDMAP	ArenaGameStartShellV01:6834
+945	l	REST	ArenaGameStartShellV01:6842
+946	l	PAUSE	ArenaGameStartShellV01:6877
+947	l	MENUSCRN	ArenaGameStartShellV01:6978
+948	l	HYDRATED CONTENT VERIFIED - READY TO PLAY	ArenaGameStartShellV01:7020
+949	l	ORIGINAL ARENA VERIFIED - READY TO PLAY	ArenaGameStartShellV01:7020
+950	l	GAME DATA BLOCKED: 	ArenaGameStartShellV01:7020
+951	l	CHANGES APPLY IMMEDIATELY AND ARE SAVED FOR THE NEXT SESSION.	ArenaGameStartShellV01:7038
+952	p	PAGE {0}/{1}	ArenaGameStartShellV01:7159
+953	l	WINDOWED	ArenaGameStartShellV01:7167
+954	l	BORDERLESS	ArenaGameStartShellV01:7167
+955	l	EXCLUSIVE	ArenaGameStartShellV01:7167
+956	l	MODERN MOUSE	ArenaGameStartShellV01:7186
+957	l	CLASSIC MOUSE	ArenaGameStartShellV01:7186
+958	l	CONTROLLER	ArenaGameStartShellV01:7186
+959	p	CONTROLLER {0}	ArenaGameStartShellV01:7193
+960	p	MOUSE {0}	ArenaGameStartShellV01:7193
+961	l	INVERT Y ON	ArenaGameStartShellV01:7195
+962	l	INVERT Y OFF	ArenaGameStartShellV01:7195
+963	l	WHEEL INVERTED	ArenaGameStartShellV01:7196
+964	l	WHEEL NORMAL	ArenaGameStartShellV01:7196
+965	l	UNBOUND	ArenaGameStartShellV01:7229
+966	l	 IS ALREADY ASSIGNED. CHOOSE HOW TO RESOLVE IT.	ArenaGameStartShellV01:7248
+967	l	SWAP	ArenaGameStartShellV01:7249
+968	l	REPLACE	ArenaGameStartShellV01:7250
+969	l	MASTER	ArenaGameStartShellV01:7257
+970	l	MUSIC	ArenaGameStartShellV01:7258
+971	l	EFFECTS	ArenaGameStartShellV01:7259
+972	l	FOOTSTEPS	ArenaGameStartShellV01:7260
+973	l	MUSIC OUTPUT: PCM	ArenaGameStartShellV01:7261
+974	l	N  FRAME COUNTER ON	ArenaGameStartShellV01:7271
+975	l	N  FRAME COUNTER OFF	ArenaGameStartShellV01:7271
+976	l	POSITION OVERLAY ON	ArenaGameStartShellV01:7272
+977	l	POSITION OVERLAY OFF	ArenaGameStartShellV01:7272
+978	l	F3  DAMAGE: 	ArenaGameStartShellV01:7273
+979	l	F4  PIXELATION ON	ArenaGameStartShellV01:7274
+980	l	F4  PIXELATION OFF	ArenaGameStartShellV01:7274
+981	l	F8  COMPASS ON	ArenaGameStartShellV01:7275
+982	l	F8  COMPASS OFF	ArenaGameStartShellV01:7275
+983	l	MAIN OPTIONS	ArenaGameStartShellV01:7276
+984	l	HP GREEN / ST RED	ArenaGameStartShellV01:7277
+985	l	HP RED / ST GREEN	ArenaGameStartShellV01:7277
+986	l	HUD PROFILE	ArenaGameStartShellV01:7283
+987	l	MODERN MINIMAL	ArenaGameStartShellV01:7284
+988	l	CLASSIC ARENA	ArenaGameStartShellV01:7285
+989	l	CLASSIC ENHANCED	ArenaGameStartShellV01:7286
+990	l	SKIP INTRO ON	ArenaGameStartShellV01:7287
+991	l	SKIP INTRO OFF	ArenaGameStartShellV01:7287
+992	p	MODERN UI SCALE {0}	ArenaGameStartShellV01:7289
+993	p	TEXT BOX SCALE {0}	ArenaGameStartShellV01:7292
+994	p	DEFAULT SPEED {0}	ArenaGameStartShellV01:7295
+995	l	ORIGINAL OPTIONS	ArenaGameStartShellV01:7297
+996	l	CLICK HERE OR BROWSE FOR ARENA	ArenaGameStartShellV01:7403
+997	l	Preparing opening cinematic	ArenaGameStartShellV01:7516
+998	l	ENABLED 	ArenaGameStartShellV01:7587
+999	l	DISABLED 	ArenaGameStartShellV01:7587
+1000	l	 UP	ArenaGameStartShellV01:7594
+1001	l	MOVED 	ArenaGameStartShellV01:7594
+1002	l	 DOWN	ArenaGameStartShellV01:7602
+1003	p	RELOADED ({0} ACTIVE)	ArenaGameStartShellV01:7608
+1004	l	ENTER ORIGINAL ARENA PATH	ArenaGameStartShellV01:7621
+1005	l	Select The Elder Scrolls Arena folder	ArenaGameStartShellV01:7631
+1006	l	PASTE THE ORIGINAL ARENA PATH INTO THE FIELD	ArenaGameStartShellV01:7639
+1007	p	PRESS INPUT FOR {0} {1}	ArenaGameStartShellV01:7807
+1008	l	ORIGINAL ARENA PATH REQUIRES VALIDATION	ArenaGameStartShellV01:8100
+1009	l	SEARCHING FOR ORIGINAL ARENA...	ArenaGameStartShellV01:8106
+1010	l	LOCALLY HYDRATED ARENA CONTENT VERIFIED	ArenaGameStartShellV01:8256
+1011	l	VERIFIED HYDRATED CONTENT STORE IS NO LONGER AVAILABLE	ArenaGameStartShellV01:8260
+1012	l	ORIGINAL ARENA INSTALL REQUIRED BEFORE PLAY	ArenaGameStartShellV01:8264
+1013	l	AUTO DETECT FOUND NO SUPPORTED ARENA 1.07 INSTALL	ArenaGameStartShellV01:8268
+1014	l	ORIGINAL ARENA 1.07 DATA VERIFIED	ArenaGameStartShellV01:8272
+1015	l	ARENA FILES FOUND, BUT THIS DATA VERSION IS NOT SUPPORTED	ArenaGameStartShellV01:8276
+1016	l	ORIGINAL ARENA PATH COULD NOT BE READ	ArenaGameStartShellV01:8282
+1017	l	BLACK BOOTSTRAP	ArenaGameStartShellV01:8307
+1018	l	OPENING CINEMATIC PREPARING	ArenaGameStartShellV01:8309
+1019	l	IN-GAME SETTINGS	ArenaGameStartShellV01:8326
+1020	l	PAUSED	ArenaGameStartShellV01:8348
+1021	l	Import	ArenaGameStartShellV01:8531
+1022	l	Original Arena saves	ArenaGameStartShellV01:8531
+1023	l	Back	ArenaGameStartShellV01:8531
+1024	l	I: Import DOS	ArenaGameStartShellV01:8535
+1025	l	Distribute thy points as needed, keeping in mind the recommendations for thy chosen class...	ArenaGameStartShellV01:8700
+1026	l	PASS	ArenaGameStartShellV01:8793
+1027	l	RUNNING	ArenaGameStartShellV01:8793
+1028	l	DUNGEON PREPARATION FAILED — RETURN TO MENU	ArenaGameStartShellV01:8809
+1029	p	PREPARING {0}%  MAP {1}  POP {2}	ArenaGameStartShellV01:8809
+1030	l	No complete original Arena save slots were found in the installation selected by the pointer.	ArenaGameStartShellV01:8939
+1031	l	Could not read original Arena saves.\n	ArenaGameStartShellV01:8955
+1032	l	Importing original Arena save	ArenaGameStartShellV01:9013
+1033	l	Could not import this original Arena save.\n	ArenaGameStartShellV01:9044
+1034	l	QUESTIONNAIRE INSTRUCTIONS	ArenaGameStartShellV01:9059
+1035	l	DIRECT CLASS SELECTION	ArenaGameStartShellV01:9066
+1036	l	QUESTIONNAIRE	ArenaGameStartShellV01:9091
+1037	l	CLASS PATH SELECTION	ArenaGameStartShellV01:9138
+1038	l	GENERATED CLASS RESULT	ArenaGameStartShellV01:9256
+1039	l	NAME ENTRY	ArenaGameStartShellV01:9265
+1040	l	CLASS CONFIRMATION	ArenaGameStartShellV01:9316
+1041	l	GENDER SELECTION	ArenaGameStartShellV01:9367
+1042	l	RACE MAP SELECTION	ArenaGameStartShellV01:9391
+1043	l	RACE PROVINCE INFORMATION	ArenaGameStartShellV01:9469
+1044	l	Thou hast chosen 	ArenaGameStartShellV01:9475
+1045	l	,\nland of the 	ArenaGameStartShellV01:9475
+1046	l	RACE PROVINCE CONFIRMATION	ArenaGameStartShellV01:9482
+1047	l	.\nWouldst thou accept this\nas thy home?	ArenaGameStartShellV01:9488
+1048	l	RACE LORE	ArenaGameStartShellV01:9504
+1049	l	Thy body and mind must be\n	ArenaGameStartShellV01:9530
+1050	l	\nif thou art to succeed\nas a 	ArenaGameStartShellV01:9530
+1051	l	Go ye now in peace.\nLet thy fate be written\nin the Elder Scrolls...	ArenaGameStartShellV01:9531
+1052	l	Then thou wilt be known as the 	ArenaGameStartShellV01:9538
+1053	l	, who wouldst call 	ArenaGameStartShellV01:9538
+1054	l	, his home.	ArenaGameStartShellV01:9538
+1055	l	quick and intelligent	ArenaGameStartShellV01:9545
+1056	l	intelligent and agile	ArenaGameStartShellV01:9545
+1057	l	intelligent and personable	ArenaGameStartShellV01:9545
+1058	l	intelligent and willful	ArenaGameStartShellV01:9545
+1059	l	agile and quick	ArenaGameStartShellV01:9545
+1060	l	strong and intelligent	ArenaGameStartShellV01:9545
+1061	l	agile and intelligent	ArenaGameStartShellV01:9545
+1062	l	agile and hardy	ArenaGameStartShellV01:9546
+1063	l	strong and willful	ArenaGameStartShellV01:9546
+1064	l	strong and agile	ArenaGameStartShellV01:9546
+1065	l	strong and hardy	ArenaGameStartShellV01:9546
+1066	l	RACE CLASS GUIDANCE	ArenaGameStartShellV01:9561
+1067	l	RACE FINAL MESSAGE	ArenaGameStartShellV01:9562
+1068	l	RACE COMMIT	ArenaGameStartShellV01:9563
+1069	l	RACE TO ATTRIBUTES	ArenaGameStartShellV01:9576
+1070	l	BONUS POINT ALLOCATION	ArenaGameStartShellV01:9603
+1071	l	SAVE OR REROLL STATISTICS	ArenaGameStartShellV01:9644
+1072	l	You must distribute all your bonus points.	ArenaGameStartShellV01:9648
+1073	l	APPEARANCE INSTRUCTIONS	ArenaGameStartShellV01:9695
+1074	l	ATTRIBUTE GENERATION	ArenaGameStartShellV01:9701
+1075	l	APPEARANCE SELECTION	ArenaGameStartShellV01:9709
+1076	l	FINAL CHARACTER COMMIT	ArenaGameStartShellV01:9766
+1077	l	NEW GAME BLOCKED: 	ArenaGameStartShellV01:9772
+1078	l	Champion	ArenaGameStartShellV01:9780
+1079	l	DIRECT CINEMATIC BLOCKED: 	ArenaGameStartShellV01:9851
+1080	l	NEW GAME SCROLL OPEN	ArenaGameStartShellV01:9992
+1081	l	NEW GAME INTRODUCTION	ArenaGameStartShellV01:9999
+1082	l	Loading could not complete.\n	ArenaLoadingPresentationV01:28
+1083	l	Preparing interface	ArenaLoadingPresentationV01:32
+1084	l	Starting Arena Rebuilt	ArenaLoadingPresentationV01:40
+1085	l	Preparing game	ArenaLoadingPresentationV01:42
+1086	l	midiC*D*	ArenaMidiOutputRuntimeV01:176
+1087	l	Unavailable	ArenaMidiOutputRuntimeV01:200
+1088	l	ArenaOriginalMusicV01	ArenaOriginalAudioProductRuntimeV01:1526
+1089	l	ArenaOriginalSoundV01	ArenaOriginalAudioProductRuntimeV01:1541
+1090	l	ArenaOriginalAudioListenerV01	ArenaOriginalAudioProductRuntimeV01:1593
+1091	l	EXPLOSION	ArenaOriginalAudioProductRuntimeV01:179
+1092	l	0xB000	ArenaOriginalAudioProductRuntimeV01:445
+1093	l	0xB040	ArenaOriginalAudioProductRuntimeV01:445
+1094	l	0xB080	ArenaOriginalAudioProductRuntimeV01:445
+1095	l	SWIMMING	ArenaOriginalAudioProductRuntimeV01:843
+1096	l	1EQUIP	ArenaPaperDollPresentationRegistryV01:54
+1097	l	0EQUIP	ArenaPaperDollPresentationRegistryV01:54
+1098	l	1ARGHELM	ArenaPaperDollPresentationRegistryV01:81
+1099	l	0ARGHELM	ArenaPaperDollPresentationRegistryV01:81
+1100	l	validated user-local on-demand cache	ArenaPublicLauncherContentAuthorityV01:23
+1101	l	verified hydrated Assets and StreamingAssets	ArenaPublicLauncherContentAuthorityV01:31
+1102	l	ArenaQuestNarrativeV01	ArenaQuestNarrativeProductRuntimeV01:11
+1103	l	ArenaOriginalSpeechV01	ArenaQuestNarrativeProductRuntimeV01:15
+1104	l	ArenaGameStartSavesV01	ArenaQuestNarrativeProductRuntimeV01:19
+1105	l	Sell	ArenaSourceServiceMenuAuthorityV01:29
+1106	l	Repair	ArenaSourceServiceMenuAuthorityV01:29
+1107	l	Buy	ArenaSourceServiceMenuAuthorityV01:29
+1108	l	Detect Magic	ArenaSourceServiceMenuAuthorityV01:33
+1109	l	Spellmaker	ArenaSourceServiceMenuAuthorityV01:33
+1110	l	Potions	ArenaSourceServiceMenuAuthorityV01:35
+1111	l	Magic items	ArenaSourceServiceMenuAuthorityV01:35
+1112	l	Get a Room	ArenaSourceServiceMenuAuthorityV01:37
+1113	l	Sneak into a Room	ArenaSourceServiceMenuAuthorityV01:37
+1114	l	Buy Drinks	ArenaSourceServiceMenuAuthorityV01:37
+1115	l	Rumors	ArenaSourceServiceMenuAuthorityV01:37
+1116	l	Single	ArenaSourceServiceMenuAuthorityV01:41
+1117	l	Double	ArenaSourceServiceMenuAuthorityV01:41
+1118	l	Suite	ArenaSourceServiceMenuAuthorityV01:41
+1119	l	King's Suite	ArenaSourceServiceMenuAuthorityV01:41
+1120	l	Emperor's Suite	ArenaSourceServiceMenuAuthorityV01:41
+1121	l	COUNTER	ArenaSourceServiceMenuAuthorityV01:43
+1122	l	REJECT	ArenaSourceServiceMenuAuthorityV01:43
+1123	l	You finish the 	ArenaSourceShopPurchaseFlowV01:102
+1124	l	, thankful for a safe haven...	ArenaSourceShopPurchaseFlowV01:102
+1125	l	Drink purchased.	ArenaSourceShopPurchaseFlowV01:104
+1126	l	, thou art healed...	ArenaSourceShopPurchaseFlowV01:108
+1127	l	Your wounds have been healed.	ArenaSourceShopPurchaseFlowV01:110
+1128	l	Curing Diseased...	ArenaSourceShopPurchaseFlowV01:114
+1129	l	Curing Poisoned...	ArenaSourceShopPurchaseFlowV01:115
+1130	l	Curing Cursed...	ArenaSourceShopPurchaseFlowV01:116
+1131	l	You have been cured.	ArenaSourceShopPurchaseFlowV01:117
+1132	l	Your donation is accepted.	ArenaSourceShopPurchaseFlowV01:120
+1133	l	Receive our blessings...	ArenaSourceShopPurchaseFlowV01:122
+1134	l	The item is now identified in your inventory.	ArenaSourceShopPurchaseFlowV01:124
+1135	l	You cannot carry any more gold.	ArenaSourceShopPurchaseFlowV01:133
+1136	l	Confirm before selling an equipped item.	ArenaSourceShopPurchaseFlowV01:137
+1137	l	That item cannot be sold.	ArenaSourceShopPurchaseFlowV01:139
+1138	l	Unequip that item before leaving it for repair.	ArenaSourceShopPurchaseFlowV01:141
+1139	l	That item cannot be repaired.	ArenaSourceShopPurchaseFlowV01:143
+1140	l	That item does not need repair.	ArenaSourceShopPurchaseFlowV01:149
+1141	l	No more items can be accepted for repair.	ArenaSourceShopPurchaseFlowV01:151
+1142	l	That repair could not be found.	ArenaSourceShopPurchaseFlowV01:153
+1143	l	Your item is not ready yet.	ArenaSourceShopPurchaseFlowV01:155
+1144	l	 is in perfect condition...	ArenaSourceShopPurchaseFlowV01:159
+1145	l	You do not need healing.	ArenaSourceShopPurchaseFlowV01:161
+1146	l	There is no selected ailment to cure.	ArenaSourceShopPurchaseFlowV01:163
+1147	l	That donation is too small for a blessing.	ArenaSourceShopPurchaseFlowV01:165
+1148	l	You already know what that is!	ArenaSourceShopPurchaseFlowV01:167
+1149	l	You already know that spell.	ArenaSourceShopPurchaseFlowV01:169
+1150	l	Your class cannot learn spells.	ArenaSourceShopPurchaseFlowV01:171
+1151	l	The offer has changed. Please select it again.	ArenaSourceShopPurchaseFlowV01:191
+1152	l	That service could not be completed.	ArenaSourceShopPurchaseFlowV01:193
+1153	l	You successfully stole a 	ArenaSourceShopPurchaseFlowV01:204
+1154	l	You steal the item.	ArenaSourceShopPurchaseFlowV01:206
+1155	l	You are unsuccessful...	ArenaSourceShopPurchaseFlowV01:208
+1156	l	You are caught trying to steal!	ArenaSourceShopPurchaseFlowV01:210
+1157	l	 is yours for the next 24 hours.	ArenaSourceShopPurchaseFlowV01:214
+1158	l	You sneak into the room.	ArenaSourceShopPurchaseFlowV01:216
+1159	l	You are caught trying to sneak in!	ArenaSourceShopPurchaseFlowV01:220
+1160	l	That item cannot be stolen.	ArenaSourceShopPurchaseFlowV01:224
+1161	l	That room is not available.	ArenaSourceShopPurchaseFlowV01:227
+1162	l	The situation has changed. Please try again.	ArenaSourceShopPurchaseFlowV01:230
+1163	l	You cannot do that here.	ArenaSourceShopPurchaseFlowV01:232
+1164	l	You don't have enough money.	ArenaSourceShopPurchaseFlowV01:52
+1165	l	Not enough room to store spell.	ArenaSourceShopPurchaseFlowV01:66
+1166	l	You do not have enough money\nto purchase this spell	ArenaSourceShopPurchaseFlowV01:68
+1167	l	You cannot afford the repair.	ArenaSourceShopPurchaseFlowV01:74
+1168	l	You do not have enough money to identify that item.	ArenaSourceShopPurchaseFlowV01:80
+1169	l	You purchase the item.	ArenaSourceShopPurchaseFlowV01:90
+1170	l	You sell the item.	ArenaSourceShopPurchaseFlowV01:92
+1171	l	Your item has been left for repair.	ArenaSourceShopPurchaseFlowV01:94
+1172	l	You collect your repaired item.	ArenaSourceShopPurchaseFlowV01:96
+1173	l	You rent a room.	ArenaSourceShopPurchaseFlowV01:98
+1174	l	Arena world upscale	ArenaAndroidWorldBufferV01:107
+1175	l	Arena Android World	ArenaAndroidWorldBufferV01:82
+1176	l	Arena Android Present	ArenaAndroidWorldBufferV01:94
+1177	l	_MainTex	ArenaAnimatedSurfaceRuntime:22
+1178	l	ALIVE	ArenaCitizenRuntimeV01:200
+1179	l	UNINITIALIZED	ArenaCitizenRuntimeV01:22
+1180	l	_ArenaLocalLightCount	ArenaClassicLocalLightRuntimeV01:15
+1181	l	_ArenaLocalLights	ArenaClassicLocalLightRuntimeV01:17
+1182	l	MOUNT	ArenaDistantLandRuntimeV01:177
+1183	l	DESERT	ArenaDistantLandRuntimeV01:178
+1184	l	TEMP	ArenaDistantLandRuntimeV01:179
+1185	l	TEMPERATE	ArenaDistantLandRuntimeV01:179
+1186	l	_ArenaHorizonBackground	ArenaDistantLandRuntimeV01:23
+1187	l	_ZWrite	ArenaDistantLandRuntimeV01:25
+1188	l	_ArenaVolcanoSmokeFade	ArenaDistantLandRuntimeV01:343
+1189	l	_ArenaHorizonSrcBlend	ArenaDistantLandRuntimeV01:344
+1190	l	_ArenaHorizonDstBlend	ArenaDistantLandRuntimeV01:345
+1191	l	DRAWING	ArenaFirstPersonViewmodelRuntime:109
+1192	l	SHEATHING	ArenaFirstPersonViewmodelRuntime:114
+1193	l	BOW	ArenaFirstPersonViewmodelRuntime:120
+1194	l	HIDDEN	ArenaFirstPersonViewmodelRuntime:149
+1195	l	READY	ArenaFirstPersonViewmodelRuntime:149
+1196	l	SWORD	ArenaFirstPersonViewmodelRuntime:229
+1197	l	ARROWS	ArenaFirstPersonViewmodelRuntime:380
+1198	l	STAFF	ArenaFirstPersonViewmodelRuntime:388
+1199	l	AXE	ArenaFirstPersonViewmodelRuntime:390
+1200	l	MACE	ArenaFirstPersonViewmodelRuntime:391
+1201	l	HAMMER	ArenaFirstPersonViewmodelRuntime:392
+1202	l	SHEATHED	ArenaFirstPersonViewmodelRuntime:43
+1203	l	UNARMED	ArenaFirstPersonViewmodelRuntime:94
+1204	l	_ArenaExteriorFullBright	ArenaMapEnvironmentRuntimeV01:20
+1205	l	_ArenaPlayerSpellLightEnd	ArenaMapEnvironmentRuntimeV01:22
+1206	l	_ArenaExteriorHorizonFogBlend	ArenaMapEnvironmentRuntimeV01:24
+1207	l	_ArenaExteriorDistanceFogEnabled	ArenaMapEnvironmentRuntimeV01:26
+1208	l	_ArenaSettlementSkyFogEnabled	ArenaMapEnvironmentRuntimeV01:28
+1209	l	_ArenaSnowFullSkyEnabled	ArenaMapEnvironmentRuntimeV01:30
+1210	l	_ArenaExteriorDistanceFogColor	ArenaMapEnvironmentRuntimeV01:32
+1211	l	_ArenaExteriorDistanceFogStart	ArenaMapEnvironmentRuntimeV01:34
+1212	l	_ArenaExteriorDistanceFogEnd	ArenaMapEnvironmentRuntimeV01:36
+1213	l	RAIN	ArenaMapEnvironmentRuntimeV01:446
+1214	l	SNOW	ArenaMapEnvironmentRuntimeV01:450
+1215	l	NORMAL	ArenaMapEnvironmentRuntimeV01:453
+1216	l	CLEAR	ArenaPopulationActorRuntime:206
+1217	l	FROZEN	ArenaPopulationActorRuntime:72
+1218	l	_ArenaSpriteDepthBias	ArenaPopulationBillboardRuntime:40
+1219	l	The container is empty.	ArenaPopulationInteractionRuntime:190
+1220	l	CHESTO	ArenaPopulationInteractionRuntime:92
+1221	l	CHESTC	ArenaPopulationInteractionRuntime:92
+1222	l	OPAQUE	ArenaPresentationMaterialEntryV01:15
+1223	l	COLLISION	ArenaProductionMapLoaderV01:1474
+1224	l	DOORS	ArenaProductionMapLoaderV01:1474
+1225	l	FIXTURES	ArenaProductionMapLoaderV01:1474
+1226	l	TRANSITIONS	ArenaProductionMapLoaderV01:1474
+1227	l	PRESENTATION	ArenaProductionMapLoaderV01:1474
+1228	l	POPULATION	ArenaProductionMapLoaderV01:1477
+1229	l	CONTAINERS	ArenaProductionMapLoaderV01:1477
+1230	l	LOOT	ArenaProductionMapLoaderV01:1477
+1231	l	IDLE	ArenaProductionMapLoaderV01:156
+1232	l	FLOOR	ArenaProductionMapLoaderV01:1723
+1233	l	ArenaQuestMapsV01	ArenaProductionMapLoaderV01:27
+1234	l	VALIDATING	ArenaProductionMapLoaderV01:813
+1235	l	COMPLETE	ArenaProductionMapLoaderV01:826
+1236	l	CANCELLED	ArenaProductionMapLoaderV01:883
+1237	l	FAIL	ArenaProductionMapLoaderV01:939
+1238	l	Draw Calls Count	ArenaRenderPerformanceCaptureV01:22
+1239	l	SetPass Calls Count	ArenaRenderPerformanceCaptureV01:23
+1240	l	Batches Count	ArenaRenderPerformanceCaptureV01:24
+1241	l	Triangles Count	ArenaRenderPerformanceCaptureV01:25
+1242	l	WALL	ArenaSettlementStaticBatchingV01:19
+1243	l	Wall	ArenaSettlementStaticBatchingV01:19
+1244	l	False	ArenaSettlementStaticBatchingV01:35
+1245	l	_ArenaWanderlightCount	ArenaSpellVfxRuntime:68
+1246	l	_ArenaWanderlights	ArenaSpellVfxRuntime:70
+1247	l	SOURCE ENCOUNTER MATERIALIZED — 	ArenaStartingDungeonPlayableController:1062
+1248	l	 ACTOR(S)	ArenaStartingDungeonPlayableController:1062
+1249	l	INITIALIZING PLAYABLE RUNTIME	ArenaStartingDungeonPlayableController:113
+1250	l	UNARMED HANDS READY	ArenaStartingDungeonPlayableController:1753
+1251	l	WEAPON READY	ArenaStartingDungeonPlayableController:1753
+1252	l	WEAPON SHEATHED	ArenaStartingDungeonPlayableController:1758
+1253	p	PLAYER IMPACT — {0} DAMAGE — {1}	ArenaStartingDungeonPlayableController:1820
+1254	p	PLAYER IMPACT — {0} OF {1} TARGETS — {2} DAMAGE	ArenaStartingDungeonPlayableController:1820
+1255	p	CITIZEN DEFEATED — {0} GOLD — GUARD RESPONSE QUEUED	ArenaStartingDungeonPlayableController:2052
+1256	p	CITIZEN DEFEATED — {0} GOLD — NO GUARD APPEARED	ArenaStartingDungeonPlayableController:2052
+1257	p	CITIZEN DEFEATED — {0} GOLD — ACTIVE ACTOR GATE BLOCKED GUARD QUEUE	ArenaStartingDungeonPlayableController:2052
+1258	l	CITIZEN GUARD RESPONSE — SOURCE PLACEMENT UNAVAILABLE	ArenaStartingDungeonPlayableController:2118
+1259	p	CITIZEN GUARD RESPONSE — {0}/{1} 	ArenaStartingDungeonPlayableController:2132
+1260	l	HOSTILE GUARDS ADMITTED	ArenaStartingDungeonPlayableController:2132
+1261	l	CITIZEN GUARD RESPONSE COMPLETE — STREET POPULATION RESTORED	ArenaStartingDungeonPlayableController:2217
+1262	l	PLAYER DEAD — F8 RESET	ArenaStartingDungeonPlayableController:2421
+1263	l	YOU HAVE CONTRACTED A DISEASE.	ArenaStartingDungeonPlayableController:2421
+1264	l	YOU ARE PARALYZED.	ArenaStartingDungeonPlayableController:2421
+1265	p	ENEMY IMPACT — {0} DAMAGE — HP {1}/{2}	ArenaStartingDungeonPlayableController:2421
+1266	l	QUEST ITEM RUNTIME REQUIRED	ArenaStartingDungeonPlayableController:2534
+1267	l	KEY PICKED UP:	ArenaStartingDungeonPlayableController:2562
+1268	l	You find items within.	ArenaStartingDungeonPlayableController:2600
+1269	l	THEFT AUTHORITY REQUIRED	ArenaStartingDungeonPlayableController:2643
+1270	l	NOT STEALABLE	ArenaStartingDungeonPlayableController:2653
+1271	l	PICKPOCKET LOCATION AUTHORITY REQUIRED	ArenaStartingDungeonPlayableController:2658
+1272	l	CITIZEN DIALOGUE AUTHORITY REQUIRED	ArenaStartingDungeonPlayableController:2677
+1273	l	ASK ABOUT — 	ArenaStartingDungeonPlayableController:2705
+1274	l	WHERE IS...	ArenaStartingDungeonPlayableController:2750
+1275	l	CITIZEN DIALOGUE CONTEXT UNRESOLVED — 	ArenaStartingDungeonPlayableController:2941
+1276	l	ASK ABOUT ?	ArenaStartingDungeonPlayableController:2969
+1277	l	MAGE	ArenaStartingDungeonPlayableController:3040
+1278	l	Palace	ArenaStartingDungeonPlayableController:3041
+1279	l	PALACE	ArenaStartingDungeonPlayableController:3041
+1280	l	City gates	ArenaStartingDungeonPlayableController:3043
+1281	l	Inn	ArenaStartingDungeonPlayableController:3046
+1282	l	Temple	ArenaStartingDungeonPlayableController:3047
+1283	l	Equipment Store	ArenaStartingDungeonPlayableController:3048
+1284	l	Nearest Inn	ArenaStartingDungeonPlayableController:3052
+1285	l	Nearest Temple	ArenaStartingDungeonPlayableController:3053
+1286	l	Nearest Store	ArenaStartingDungeonPlayableController:3054
+1287	l	TOWNPAL	ArenaStartingDungeonPlayableController:3065
+1288	l	VILPAL	ArenaStartingDungeonPlayableController:3065
+1289	l	I'm not sure. Try asking someone outside.	ArenaStartingDungeonPlayableController:3089
+1290	l	I have no idea. Try asking in town.	ArenaStartingDungeonPlayableController:3120
+1291	l	That's in the city...	ArenaStartingDungeonPlayableController:3127
+1292	l	SERVICE AUTHORITY REQUIRED	ArenaStartingDungeonPlayableController:3441
+1293	l	SERVICE SEMANTIC IDENTITY MISMATCH	ArenaStartingDungeonPlayableController:3446
+1294	l	SOURCE COMMERCE CLOCK WIDTH EXCEEDED	ArenaStartingDungeonPlayableController:3454
+1295	l	SERVICE READY — 	ArenaStartingDungeonPlayableController:3462
+1296	l	INN RUMOR AUTHORITY REQUIRED	ArenaStartingDungeonPlayableController:3481
+1297	l	ACTIVE INNKEEPER REQUIRED	ArenaStartingDungeonPlayableController:3487
+1298	l	INN RUMORS READY	ArenaStartingDungeonPlayableController:3510
+1299	l	SOURCE AUTHORITY REQUIRED	ArenaStartingDungeonPlayableController:3922
+1300	l	MAGIC IS REQUIRED	ArenaStartingDungeonPlayableController:3931
+1301	l	NOTHING HAPPENS	ArenaStartingDungeonPlayableController:3936
+1302	p	YOU SUFFER {0} DAMAGE	ArenaStartingDungeonPlayableController:3943
+1303	l	DIALOGUE AUTHORITY REQUIRED	ArenaStartingDungeonPlayableController:3956
+1304	l	CINEMATIC EVENT QUEUED	ArenaStartingDungeonPlayableController:3979
+1305	l	CINEMATIC EVENT ALREADY QUEUED	ArenaStartingDungeonPlayableController:3979
+1306	l	SELECT AN ITEM	ArenaStartingDungeonPlayableController:4003
+1307	l	SELECT AN ITEM TO SELL	ArenaStartingDungeonPlayableController:4022
+1308	l	SERVICE ITEM AUTHORITY REQUIRED	ArenaStartingDungeonPlayableController:4061
+1309	l	DOOR OPEN	ArenaStartingDungeonPlayableController:4202
+1310	l	DOOR CLOSED	ArenaStartingDungeonPlayableController:4291
+1311	l	KEY ACCEPTED — DOOR OPEN	ArenaStartingDungeonPlayableController:4303
+1312	l	Terrain selection is unavailable.	ArenaStartingDungeonPlayableController:4340
+1313	l	Select a valid nearby surface.	ArenaStartingDungeonPlayableController:4347
+1314	l	Terrain changed. 	ArenaStartingDungeonPlayableController:4353
+1315	l	 selection(s) remain.	ArenaStartingDungeonPlayableController:4353
+1316	l	That surface cannot be changed.	ArenaStartingDungeonPlayableController:4353
+1317	l	It is open.	ArenaStartingDungeonPlayableController:4405
+1318	l	Locked.	ArenaStartingDungeonPlayableController:4423
+1319	l	ACTOR IS NOT A CORPSE	ArenaStartingDungeonPlayableController:4520
+1320	l	You search the remains.	ArenaStartingDungeonPlayableController:4569
+1321	l	PLAYABLE RUNTIME READY — F7 RESUME AI — Q READY WEAPON — RMB ATTACK — E INTERACT	ArenaStartingDungeonPlayableController:515
+1322	l	SPELL IMPACT — NO RECIPIENT	ArenaStartingDungeonPlayableController:5660
+1323	l	SPELL IMPACT — 	ArenaStartingDungeonPlayableController:5666
+1324	l	AREA SPELL IMPACT — 	ArenaStartingDungeonPlayableController:5679
+1325	p	EXPERIENCE GAINED — {0}	ArenaStartingDungeonPlayableController:5921
+1326	l	QUEST TARGET RESCUED — RETURN TO THE QUEST GIVER	ArenaStartingDungeonPlayableController:5998
+1327	l	QUEST TARGET CAPTURED — RETURN TO THE QUEST GIVER	ArenaStartingDungeonPlayableController:6044
+1328	l	IRON	ArenaStartingDungeonPlayableController:6352
+1329	l	STEEL	ArenaStartingDungeonPlayableController:6353
+1330	l	SILVER	ArenaStartingDungeonPlayableController:6354
+1331	l	ELVEN	ArenaStartingDungeonPlayableController:6355
+1332	l	DWARVEN	ArenaStartingDungeonPlayableController:6356
+1333	l	MITHRIL	ArenaStartingDungeonPlayableController:6357
+1334	l	ADAMANTIUM	ArenaStartingDungeonPlayableController:6358
+1335	l	EBONY	ArenaStartingDungeonPlayableController:6359
+1336	l	DRAWING WEAPON	ArenaStartingDungeonPlayableController:6494
+1337	l	SHEATHING WEAPON	ArenaStartingDungeonPlayableController:6508
+1338	l	SPELL READY	ArenaStartingDungeonPlayableController:6527
+1339	l	CASTING SPELL	ArenaStartingDungeonPlayableController:6536
+1340	l	REVIEW LOADOUT DISABLED	ArenaStartingDungeonPlayableController:6562
+1341	l	REVIEW STAFF UNEQUIPPED — UNARMED FALLBACK	ArenaStartingDungeonPlayableController:6569
+1342	l	REVIEW STAFF EQUIPPED — Q TO READY	ArenaStartingDungeonPlayableController:6573
+1343	l	ATTACK 	ArenaStartingDungeonPlayableController:6676
+1344	l	TEMPORARY PLAYABLE-RUNTIME REVIEW UI — FINAL ARENA HUD/INVENTORY UI PENDING	ArenaStartingDungeonPlayableController:67
+1345	p	PLAYER IMPACT - {0} DAMAGE - {1}	ArenaStartingDungeonPlayableController:6739
+1346	l	ARMOR	ArenaStartingDungeonPlayableController:6972
+1347	l	SHIELD	ArenaStartingDungeonPlayableController:6972
+1348	l	WEAPON	ArenaStartingDungeonPlayableController:6972
+1349	l	SAVE BLOCKED — WAIT FOR ATTACK RECOVERY	ArenaStartingDungeonPlayableController:6992
+1350	l	REVIEW SAVE WRITTEN — 	ArenaStartingDungeonPlayableController:6997
+1351	l	NO REVIEW SAVE	ArenaStartingDungeonPlayableController:7008
+1352	l	FRESH REVIEW LOAD RESTORED	ArenaStartingDungeonPlayableController:7071
+1353	l	FRESH LOAD STATE HYDRATED	ArenaStartingDungeonPlayableController:7071
+1354	l	DETERMINISTIC PLAYABLE RUNTIME RESET	ArenaStartingDungeonPlayableController:7194
+1355	l	ROOT-INDEPENDENT PLAYABLE RUNTIME RESET	ArenaStartingDungeonPlayableController:7194
+1356	p	HP {0}/100 • ATTACK {1} • Q READY/SHEATH • X EQUIP/UNEQUIP REVIEW STAFF • RMB ATTACK • 1-6 FAMILY • I INVENTORY • F2 SAVE • F3 LOAD • F11 TELEMETRY	ArenaStartingDungeonPlayableController:7234
+1357	l	 [REVIEW ONLY]	ArenaStartingDungeonPlayableController:7242
+1358	p	COMBAT TELEMETRY\nRNG 0x{0} / {1}\nRANDOM LOOT EVENTS {2}\nPLAYER {3}\nACTORS {4}	ArenaStartingDungeonPlayableController:7248
+1359	l	SOURCE ENCOUNTER DISPATCH — 	ArenaStartingDungeonPlayableController:998
+1360	l	SPELL	ArenaActiveSpellEffectV01:39
+1361	l	CREATURE	ArenaActorInstance:9
+1362	l	Sound	ArenaAssetAvailabilityChecker:25
+1363	l	Replacement	ArenaAssetResolutionPlanMetadata:12
+1364	l	Str	ArenaAttributeNativeRowRegistryV03:13
+1365	l	Wil	ArenaAttributeNativeRowRegistryV03:15
+1366	l	Agi	ArenaAttributeNativeRowRegistryV03:16
+1367	l	Spd	ArenaAttributeNativeRowRegistryV03:17
+1368	l	End	ArenaAttributeNativeRowRegistryV03:18
+1369	l	Per	ArenaAttributeNativeRowRegistryV03:19
+1370	l	Luc	ArenaAttributeNativeRowRegistryV03:20
+1371	l	ST	ArenaAttributeRowBindingRegistryV02:13
+1372	l	IN	ArenaAttributeRowBindingRegistryV02:14
+1373	l	WI	ArenaAttributeRowBindingRegistryV02:15
+1374	l	AG	ArenaAttributeRowBindingRegistryV02:16
+1375	l	SP	ArenaAttributeRowBindingRegistryV02:17
+1376	l	EN	ArenaAttributeRowBindingRegistryV02:18
+1377	l	PE	ArenaAttributeRowBindingRegistryV02:19
+1378	l	LU	ArenaAttributeRowBindingRegistryV02:20
+1379	l	UNSTARTED	ArenaCampaignStateRuntimeV02:14
+1380	l	Complete the current selection before continuing.	ArenaCharacterCreationRuntimeV01:221
+1381	l	Name must contain 1 to 25 characters.	ArenaCharacterCreationRuntimeV01:71
+1382	l	Name may contain only letters, digits and spaces.	ArenaCharacterCreationRuntimeV01:76
+1383	l	MLGEN01	ArenaCitizenAuthorityV01:312
+1384	l	FMGENW	ArenaCitizenAuthorityV01:314
+1385	l	FMGEND	ArenaCitizenAuthorityV01:314
+1386	l	FMGEN	ArenaCitizenAuthorityV01:314
+1387	l	Who are you?	ArenaCitizenConversationAuthorityV01:24
+1388	l	Where is...	ArenaCitizenConversationAuthorityV01:24
+1389	l	General	ArenaCitizenConversationAuthorityV01:26
+1390	l	Work	ArenaCitizenConversationAuthorityV01:26
+1391	l	Nearest Dungeon	ArenaCitizenConversationAuthorityV01:30
+1392	l	Imperial Dungeons	ArenaCityData65DecoderV01:92
+1393	l	COMMITTED	ArenaCommerceRuntimeV01:1464
+1394	l	_BASELINE	ArenaCommerceRuntimeV01:592
+1395	l	PARALYSIS	ArenaConditionIdentityV01:8
+1396	l	DISABLED	ArenaContainerStateV01:17
+1397	l	AuthorityHashBufferBytes = 	ArenaDirectCinematicIdentityPhaseBudgetV07:16
+1398	l	, AuthorityHashStreamBufferBytes = 	ArenaDirectCinematicIdentityPhaseBudgetV07:18
+1399	l	, AuthorityHashStateBytes = 	ArenaDirectCinematicIdentityPhaseBudgetV07:20
+1400	l	, SelectedSourceStreamBufferBytes = 	ArenaDirectCinematicIdentityPhaseBudgetV07:22
+1401	l	, IdentityStringBytes = 	ArenaDirectCinematicIdentityPhaseBudgetV07:24
+1402	l	, LeaseAndProductStructuralBytes = 	ArenaDirectCinematicIdentityPhaseBudgetV07:26
+1403	l	ASSET\n	ArenaDirectContentRequestV01:132
+1404	l	Hydrated	ArenaDirectContentRequestV01:1484
+1405	l	FAMILY\n	ArenaDirectContentRequestV01:168
+1406	l	GROUP\n	ArenaDirectContentRequestV01:204
+1407	l	ASSET	ArenaDirectContentRequestV01:380
+1408	l	SESSION	ArenaDirectContentRequestV01:490
+1409	l	LOCK	ArenaDirectContentRequestV01:491
+1410	l	RECEIPT	ArenaDirectContentRequestV01:492
+1411	l	STAGING	ArenaDirectContentRequestV01:494
+1412	l	UI	ArenaDirectContentRequestV01:963
+1413	l	JTHARN	ArenaDirectSourcePopulationRecordProviderV01:179
+1414	l	MAG	ArenaDirectSourcePopulationRecordProviderV01:336
+1415	l	MNK	ArenaDirectSourcePopulationRecordProviderV01:340
+1416	l	BAR	ArenaDirectSourcePopulationRecordProviderV01:341
+1417	l	UNA	ArenaDirectSourcePopulationRecordProviderV01:342
+1418	l	UINT16	ArenaDirectSourcePopulationRecordProviderV01:474
+1419	l	STATES	ArenaDosSaveReaderV01:113
+1420	l	SPELLS	ArenaDosSaveReaderV01:114
+1421	l	SPELLSG	ArenaDosSaveReaderV01:115
+1422	l	CITYDATA	ArenaDosSaveReaderV01:117
+1423	l	LOG	ArenaDosSaveReaderV01:118
+1424	l	SAVEENGN.	ArenaDosSaveReaderV01:292
+1425	l	SAVEGAME	ArenaDosSaveReaderV01:56
+1426	l	SAVEENGN	ArenaDosSaveReaderV01:56
+1427	l	Broken	ArenaEquipmentRuntimeV01:328
+1428	l	Useless	ArenaEquipmentRuntimeV01:328
+1429	l	Battered	ArenaEquipmentRuntimeV01:328
+1430	l	Worn	ArenaEquipmentRuntimeV01:328
+1431	l	Slightly Used	ArenaEquipmentRuntimeV01:328
+1432	l	Good	ArenaEquipmentRuntimeV01:328
+1433	l	COMPATIBLE	ArenaGameStartSavePayloadV01:31
+1434	l	OFFER	ArenaGeneratedQuestFamilyDefinitionV01:71
+1435	l	COMPLETION	ArenaGeneratedQuestFamilyDefinitionV01:71
+1436	l	deliver something	ArenaGeneratedQuestOfferGeneratorV01:39
+1437	l	recover something	ArenaGeneratedQuestOfferGeneratorV01:39
+1438	l	guard something	ArenaGeneratedQuestOfferGeneratorV01:39
+1439	l	escort someone	ArenaGeneratedQuestOfferGeneratorV01:39
+1440	l	capture someone	ArenaGeneratedQuestOfferGeneratorV01:39
+1441	l	rescue someone	ArenaGeneratedQuestOfferGeneratorV01:39
+1442	l	slay something	ArenaGeneratedQuestOfferGeneratorV01:39
+1443	l	eldest son	ArenaGeneratedQuestOfferGeneratorV01:43
+1444	l	eldest daughter	ArenaGeneratedQuestOfferGeneratorV01:43
+1445	l	heir apparent	ArenaGeneratedQuestOfferGeneratorV01:43
+1446	l	youngest son	ArenaGeneratedQuestOfferGeneratorV01:44
+1447	l	youngest daughter	ArenaGeneratedQuestOfferGeneratorV01:44
+1448	l	younger brother	ArenaGeneratedQuestOfferGeneratorV01:44
+1449	l	younger sister	ArenaGeneratedQuestOfferGeneratorV01:44
+1450	l	youngest brother	ArenaGeneratedQuestOfferGeneratorV01:44
+1451	l	youngest sister	ArenaGeneratedQuestOfferGeneratorV01:44
+1452	l	second cousin	ArenaGeneratedQuestOfferGeneratorV01:45
+1453	l	Mage	ArenaGeneratedQuestOfferGeneratorV01:50
+1454	l	Spellsword	ArenaGeneratedQuestOfferGeneratorV01:50
+1455	l	Battlemage	ArenaGeneratedQuestOfferGeneratorV01:50
+1456	l	Sorceror	ArenaGeneratedQuestOfferGeneratorV01:50
+1457	l	Healer	ArenaGeneratedQuestOfferGeneratorV01:50
+1458	l	Nightblade	ArenaGeneratedQuestOfferGeneratorV01:50
+1459	l	Bard	ArenaGeneratedQuestOfferGeneratorV01:50
+1460	l	Burglar	ArenaGeneratedQuestOfferGeneratorV01:50
+1461	l	Rogue	ArenaGeneratedQuestOfferGeneratorV01:50
+1462	l	Acrobat	ArenaGeneratedQuestOfferGeneratorV01:50
+1463	l	Thief	ArenaGeneratedQuestOfferGeneratorV01:51
+1464	l	Assassin	ArenaGeneratedQuestOfferGeneratorV01:51
+1465	l	Monk	ArenaGeneratedQuestOfferGeneratorV01:51
+1466	l	Archer	ArenaGeneratedQuestOfferGeneratorV01:51
+1467	l	Ranger	ArenaGeneratedQuestOfferGeneratorV01:51
+1468	l	Barbarian	ArenaGeneratedQuestOfferGeneratorV01:51
+1469	l	Warrior	ArenaGeneratedQuestOfferGeneratorV01:51
+1470	l	Knight	ArenaGeneratedQuestOfferGeneratorV01:51
+1471	l	white rose	ArenaGeneratedQuestOfferGeneratorV01:58
+1472	l	letter of introduction	ArenaGeneratedQuestOfferGeneratorV01:58
+1473	l	obsidian skull	ArenaGeneratedQuestOfferGeneratorV01:58
+1474	l	bottle of wine	ArenaGeneratedQuestOfferGeneratorV01:58
+1475	l	gold ingot	ArenaGeneratedQuestOfferGeneratorV01:58
+1476	l	warped shield	ArenaGeneratedQuestOfferGeneratorV01:59
+1477	l	broken sword	ArenaGeneratedQuestOfferGeneratorV01:59
+1478	l	splintered staff	ArenaGeneratedQuestOfferGeneratorV01:59
+1479	l	important letter	ArenaGeneratedQuestOfferGeneratorV01:59
+1480	l	The UnderKing	ArenaGeneratedQuestOfferGeneratorV01:62
+1481	l	The Necromancers	ArenaGeneratedQuestOfferGeneratorV01:62
+1482	l	The Blades	ArenaGeneratedQuestOfferGeneratorV01:62
+1483	l	The Dark Brotherhood	ArenaGeneratedQuestOfferGeneratorV01:62
+1484	l	The Wharf Rats	ArenaGeneratedQuestOfferGeneratorV01:62
+1485	l	The Thieves' Guild	ArenaGeneratedQuestOfferGeneratorV01:62
+1486	l	Raised	ArenaGenericAutomapTopologyV02:169
+1487	l	ALTERNATE	ArenaGlobalRpgRegistryV01:166
+1488	l	effect compatibility	ArenaGlobalRpgRegistryV01:252
+1489	l	class equipment permission	ArenaGlobalRpgRegistryV01:268
+1490	l	GUARD	ArenaGuardResponseAuthorityV01:150
+1491	l	selected ACD1.07 2000:4E5D-4F04 live copy and isolated RNG	ArenaHumanoidCombatProfileGeneratorV01:294
+1492	l	selected ACD1.07 2000:50DF-5112 initial resources/discarded HP	ArenaHumanoidCombatProfileGeneratorV01:294
+1493	l	Experience	ArenaInGameCharacterSheetFieldRegistryV01:33
+1494	l	RIFF	ArenaInProcessNarrativeRuntimeV01:1055
+1495	l	$arena_source_text	ArenaInProcessNarrativeRuntimeV01:554
+1496	l	TEMPLATE	ArenaInProcessNarrativeRuntimeV01:602
+1497	l	JAGTEMP	ArenaInProcessNarrativeRuntimeV01:603
+1498	l	ARTFACT1	ArenaInProcessNarrativeRuntimeV01:605
+1499	l	ARTFACT2	ArenaInProcessNarrativeRuntimeV01:606
+1500	l	RAW	ArenaInProcessNarrativeRuntimeV01:620
+1501	l	PROMPT	ArenaInProcessNarrativeRuntimeV01:870
+1502	l	ANSWERS	ArenaInProcessNarrativeRuntimeV01:875
+1503	l	CORRECT	ArenaInProcessNarrativeRuntimeV01:882
+1504	l	WRONG	ArenaInProcessNarrativeRuntimeV01:887
+1505	l	Torso	ArenaInProcessRegistryContentProviderV01:209
+1506	l	Legs	ArenaInProcessRegistryContentProviderV01:209
+1507	l	Head	ArenaInProcessRegistryContentProviderV01:209
+1508	l	Feet	ArenaInProcessRegistryContentProviderV01:209
+1509	l	GOLD	ArenaInProcessRegistryContentProviderV01:232
+1510	l	Ruby Key	ArenaInProcessRegistryContentProviderV01:233
+1511	l	PROGRESSION	ArenaInProcessRegistryContentProviderV01:233
+1512	l	exact visual member	ArenaInProcessRegistryContentProviderV01:262
+1513	l	exact family selector at construction	ArenaInProcessRegistryContentProviderV01:288
+1514	l	visual member	ArenaInProcessRegistryContentProviderV01:288
+1515	l	acquisition quest deferred	ArenaInProcessRegistryContentProviderV01:311
+1516	l	0x8D	ArenaInventoryTransactionRuntimeV01:407
+1517	l	PLATE	ArenaItemRpgProjectionV01:147
+1518	l	CHAIN	ArenaItemRpgProjectionV01:160
+1519	l	LEATHER	ArenaItemRpgProjectionV01:161
+1520	l	CONSTANT	ArenaItemRpgProjectionV01:71
+1521	l	supported Arena 1.07 install	ArenaLauncherInstallRuntimeV01:35
+1522	l	Quest directions repair deferred for 	ArenaLegacyQuestBuildingNamesV01:198
+1523	l	Quest giver identity repair deferred for 	ArenaLegacyQuestBuildingNamesV01:42
+1524	l	FLOR	ArenaLevelStructureBuilder:16
+1525	l	MAP1	ArenaLevelStructureBuilder:17
+1526	l	MAP2	ArenaLevelStructureBuilder:18
+1527	l	SKYBOX	ArenaMapEnvironmentContractV01:58
+1528	l	Zero-mod save matches zero-mod runtime.	ArenaModRuntimeHostV01:721
+1529	l	: save=	ArenaModRuntimeHostV01:733
+1530	l	, active=	ArenaModRuntimeHostV01:733
+1531	l	Missing mods required by save: 	ArenaModRuntimeHostV01:743
+1532	l	Mod version mismatch: 	ArenaModRuntimeHostV01:748
+1533	l	Mod content changed since save: 	ArenaModRuntimeHostV01:753
+1534	p	All {0} save mod(s) match active runtime.	ArenaModRuntimeHostV01:758
+1535	l	MapId = 	ArenaNarrativeMapAuthorityV01:21
+1536	l	, TriggerAnchors = 	ArenaNarrativeMapAuthorityV01:23
+1537	l	, DoorIds = 	ArenaNarrativeMapAuthorityV01:25
+1538	l	MISSING	ArenaNativeFileRecoveryV01:17
+1539	l	UNRECOVERABLE	ArenaNativeFileRecoveryV01:19
+1540	l	Door	ArenaNavigationPlanMetadata:13
+1541	l	COMBAT	ArenaOriginalAudioContextRuntimeV01:19
+1542	l	Holiday Notice	ArenaOriginalHolidayRuntimeV01:116
+1543	l	Beer	ArenaOriginalInnDrinkAuthorityV01:22
+1544	l	Ale	ArenaOriginalInnDrinkAuthorityV01:22
+1545	l	Stout	ArenaOriginalInnDrinkAuthorityV01:22
+1546	l	Bock	ArenaOriginalInnDrinkAuthorityV01:22
+1547	l	Bitters	ArenaOriginalInnDrinkAuthorityV01:22
+1548	l	Lager	ArenaOriginalInnDrinkAuthorityV01:22
+1549	l	Pilsner	ArenaOriginalInnDrinkAuthorityV01:22
+1550	l	Red wine	ArenaOriginalInnDrinkAuthorityV01:22
+1551	l	White wine	ArenaOriginalInnDrinkAuthorityV01:22
+1552	l	Grog	ArenaOriginalInnDrinkAuthorityV01:23
+1553	l	Cider	ArenaOriginalInnDrinkAuthorityV01:23
+1554	l	Guttgeist	ArenaOriginalInnDrinkAuthorityV01:23
+1555	l	Sulphurwater	ArenaOriginalInnDrinkAuthorityV01:23
+1556	l	Orcgut	ArenaOriginalInnDrinkAuthorityV01:23
+1557	l	Djinn 'n Tonic	ArenaOriginalInnDrinkAuthorityV01:23
+1558	l	Liquid Lich	ArenaOriginalInnDrinkAuthorityV01:23
+1559	l	High Rock Milk	ArenaOriginalInnDrinkAuthorityV01:23
+1560	l	Morndas	ArenaOriginalJournalRuntimeV01:12
+1561	l	Tirdas	ArenaOriginalJournalRuntimeV01:12
+1562	l	Middas	ArenaOriginalJournalRuntimeV01:12
+1563	l	Turdas	ArenaOriginalJournalRuntimeV01:12
+1564	l	Fredas	ArenaOriginalJournalRuntimeV01:12
+1565	l	Loredas	ArenaOriginalJournalRuntimeV01:12
+1566	l	Sundas	ArenaOriginalJournalRuntimeV01:12
+1567	l	You see a pathetic excuse for a lock...	ArenaOriginalThievingRuntimeV01:100
+1568	l	You laugh at the amateur quality of this lock...	ArenaOriginalThievingRuntimeV01:106
+1569	l	You are amused by this lock...	ArenaOriginalThievingRuntimeV01:112
+1570	l	This lock seems relatively easy...	ArenaOriginalThievingRuntimeV01:118
+1571	l	You think you should be able to pick this lock...	ArenaOriginalThievingRuntimeV01:124
+1572	l	This lock would prove a good challenge...	ArenaOriginalThievingRuntimeV01:130
+1573	l	You would be challenged by this lock...	ArenaOriginalThievingRuntimeV01:136
+1574	l	This lock looks difficult...	ArenaOriginalThievingRuntimeV01:142
+1575	l	You doubt your ability to open this lock...	ArenaOriginalThievingRuntimeV01:148
+1576	l	This lock looks to be beyond your skills...	ArenaOriginalThievingRuntimeV01:154
+1577	l	It'd be a miracle if you picked this lock...	ArenaOriginalThievingRuntimeV01:170
+1578	l	This lock has nothing to fear from you...	ArenaOriginalThievingRuntimeV01:201
+1579	l	This is a magically held lock...	ArenaOriginalThievingRuntimeV01:77
+1580	l	This lock is an insult to your abilities...	ArenaOriginalThievingRuntimeV01:94
+1581	l	at night	ArenaOriginalWorldClockRuntimeV01:114
+1582	l	early morning	ArenaOriginalWorldClockRuntimeV01:118
+1583	l	in the morning	ArenaOriginalWorldClockRuntimeV01:125
+1584	l	in the afternoon	ArenaOriginalWorldClockRuntimeV01:133
+1585	l	in the evening	ArenaOriginalWorldClockRuntimeV01:137
+1586	l	Morning Star	ArenaOriginalWorldClockRuntimeV01:45
+1587	l	Sun's Dawn	ArenaOriginalWorldClockRuntimeV01:45
+1588	l	First Seed	ArenaOriginalWorldClockRuntimeV01:45
+1589	l	Rain's Hand	ArenaOriginalWorldClockRuntimeV01:45
+1590	l	Second Seed	ArenaOriginalWorldClockRuntimeV01:45
+1591	l	Mid Year	ArenaOriginalWorldClockRuntimeV01:45
+1592	l	Sun's Height	ArenaOriginalWorldClockRuntimeV01:45
+1593	l	Last Seed	ArenaOriginalWorldClockRuntimeV01:45
+1594	l	Hearthfire	ArenaOriginalWorldClockRuntimeV01:45
+1595	l	Frostfall	ArenaOriginalWorldClockRuntimeV01:45
+1596	l	Sun's Dusk	ArenaOriginalWorldClockRuntimeV01:46
+1597	l	Evening Star	ArenaOriginalWorldClockRuntimeV01:46
+1598	p	of {0} in the year 3E {1}	ArenaOriginalWorldClockRuntimeV01:86
+1599	l	Ruler	ArenaPalaceRegistryV01:187
+1600	l	,YES,	ArenaPalaceRegistryV01:242
+1601	l	,PASS\n	ArenaPalaceRegistryV01:257
+1602	l	Lord	ArenaPalaceRegistryV01:26
+1603	l	Baron	ArenaPalaceRegistryV01:26
+1604	l	Count	ArenaPalaceRegistryV01:26
+1605	l	Duke	ArenaPalaceRegistryV01:26
+1606	l	Prince	ArenaPalaceRegistryV01:26
+1607	l	King	ArenaPalaceRegistryV01:26
+1608	l	Emperor	ArenaPalaceRegistryV01:26
+1609	l	Lady	ArenaPalaceRegistryV01:26
+1610	l	Baroness	ArenaPalaceRegistryV01:26
+1611	l	Countess	ArenaPalaceRegistryV01:26
+1612	l	Duchess	ArenaPalaceRegistryV01:27
+1613	l	Princess	ArenaPalaceRegistryV01:27
+1614	l	Queen	ArenaPalaceRegistryV01:27
+1615	l	Empress	ArenaPalaceRegistryV01:27
+1616	l	File is shorter than the 8-byte COL header used by original Arena behavior.	ArenaPaletteMetadataReader:104
+1617	l	Payload does not contain exactly 256 RGB triplets.	ArenaPaletteMetadataReader:110
+1618	l	original Arena behavior COLFile-compatible metadata probe	ArenaPaletteMetadataReader:112
+1619	l	original Arena behavior IMG embedded-palette metadata probe	ArenaPaletteMetadataReader:119
+1620	l	IMG	ArenaPaletteMetadataReader:119
+1621	l	original Arena behavior IMGFile-compatible embedded-palette metadata probe	ArenaPaletteMetadataReader:135
+1622	l	Embedded palette flag is set but there are not 768 palette bytes after image data.	ArenaPaletteMetadataReader:153
+1623	l	IMG header does not set the embedded palette flag.	ArenaPaletteMetadataReader:162
+1624	l	File is shorter than the 12-byte IMG header used by original Arena behavior.	ArenaPaletteMetadataReader:167
+1625	l	original Arena behavior COL palette	ArenaPaletteMetadataReader:83
+1626	l	COL	ArenaPaletteMetadataReader:83
+1627	l	creature asset/entity-index mismatch	ArenaPopulationSourceRegistryV02:104
+1628	l	exact MIF entity/flat word joined to referenced INF flat-table entry	ArenaPopulationSourceRegistryV02:13
+1629	l	creature entity index resolved to an unexpected asset	ArenaPopulationSourceRegistryV02:133
+1630	l	Jagar Tharn entity index resolved to an unexpected asset	ArenaPopulationSourceRegistryV02:140
+1631	l	exact INF *ITEM 55..72 to original class ID 0..17 plus verified unpacked ACD class order	ArenaPopulationSourceRegistryV02:15
+1632	l	city exterior NPC index resolved to an unexpected asset	ArenaPopulationSourceRegistryV02:151
+1633	l	exact settlement climate-INF *ITEM 16..31 exterior-populace table joined to its source DFA identity	ArenaPopulationSourceRegistryV02:17
+1634	l	quest captive asset/entity-index mismatch	ArenaPopulationSourceRegistryV02:200
+1635	l	SPELLSWORD	ArenaPopulationSourceRegistryV02:23
+1636	l	BATTLEMAGE	ArenaPopulationSourceRegistryV02:23
+1637	l	SORCEROR	ArenaPopulationSourceRegistryV02:23
+1638	l	HEALER	ArenaPopulationSourceRegistryV02:23
+1639	l	NIGHTBLADE	ArenaPopulationSourceRegistryV02:23
+1640	l	BARD	ArenaPopulationSourceRegistryV02:23
+1641	l	BURGLAR	ArenaPopulationSourceRegistryV02:23
+1642	l	ROGUE	ArenaPopulationSourceRegistryV02:23
+1643	l	ACROBAT	ArenaPopulationSourceRegistryV02:23
+1644	l	THIEF	ArenaPopulationSourceRegistryV02:24
+1645	l	ASSASSIN	ArenaPopulationSourceRegistryV02:24
+1646	l	MONK	ArenaPopulationSourceRegistryV02:24
+1647	l	ARCHER	ArenaPopulationSourceRegistryV02:24
+1648	l	RANGER	ArenaPopulationSourceRegistryV02:24
+1649	l	BARBARIAN	ArenaPopulationSourceRegistryV02:24
+1650	l	WARRIOR	ArenaPopulationSourceRegistryV02:24
+1651	l	KNIGHT	ArenaPopulationSourceRegistryV02:24
+1652	l	unregistered INF entity index	ArenaPopulationSourceRegistryV02:262
+1653	l	exact MIF entity/flat word joined to referenced INF flat-table entry; 	ArenaPopulationSourceRegistryV02:277
+1654	l	Edge	ArenaProductionMapLoaderRuntimeV01:285
+1655	l	yyyyMMdd'T'HHmmssfffffff'Z'	ArenaPublicDirectSourceGateV01:129
+1656	l	ArenaRebuilt090	ArenaPublicDirectSourceGateV01:22
+1657	l	AR	ArenaPublicDirectSourceGateV01:24
+1658	l	Arena Rebuilt Game.x86_64	ArenaPublicDirectSourceGateV01:66
+1659	l	Mines	ArenaQuestDungeonNameRuntimeV01:12
+1660	l	Cavern	ArenaQuestDungeonNameRuntimeV01:12
+1661	l	Labyrinth	ArenaQuestDungeonNameRuntimeV01:12
+1662	l	Catacombs	ArenaQuestDungeonNameRuntimeV01:12
+1663	l	Hole	ArenaQuestDungeonNameRuntimeV01:12
+1664	l	Crypt	ArenaQuestDungeonNameRuntimeV01:12
+1665	l	Fortress	ArenaQuestDungeonNameRuntimeV01:12
+1666	l	's Lair	ArenaQuestDungeonNameRuntimeV01:95
+1667	l	FAILURE	ArenaQuestRuntimeV01:1054
+1668	l	PREFACE	ArenaQuestRuntimeV01:1101
+1669	l	ENDING	ArenaQuestRuntimeV01:1730
+1670	l	RUNTIME	ArenaQuestRuntimeV01:1950
+1671	l	VIEWPORT	ArenaQuestRuntimeV01:2026
+1672	l	Accept	ArenaQuestRuntimeV01:257
+1673	l	Decline	ArenaQuestRuntimeV01:257
+1674	l	Continue	ArenaQuestRuntimeV01:275
+1675	l	DECLINED	ArenaQuestRuntimeV01:302
+1676	l	ACCEPTED	ArenaQuestRuntimeV01:320
+1677	l	DECLINE	ArenaQuestRuntimeV01:357
+1678	l	ACTIVE	ArenaQuestRuntimeV01:408
+1679	l	CAPTURED	ArenaQuestRuntimeV01:674
+1680	l	RESCUED	ArenaQuestRuntimeV01:675
+1681	l	DEFEATED	ArenaQuestRuntimeV01:676
+1682	l	Work for 	ArenaQuestTopicRuntimeV01:54
+1683	l	FUN_317b_04dc	ArenaRandomDungeonArrivalFacingRuntimeV01:17
+1684	l	FUN_317b_0084	ArenaRandomDungeonArrivalFacingRuntimeV01:19
+1685	l	BOUND	ArenaRebindingSchemaV01:183
+1686	l	You have rested until fully healed.	ArenaRestCampSequenceV01:152
+1687	l	You have rested for {0} hour{1}.	ArenaRestCampSequenceV01:152
+1688	l	Rest cancelled.	ArenaRestCampSequenceV01:52
+1689	l	You must secure a room before resting here.	ArenaRestCampSequenceV01:62
+1690	l	You cannot rest while enemies are nearby.	ArenaRestCampSequenceV01:66
+1691	l	Your rest has been interrupted.	ArenaRestCampSequenceV01:93
+1692	l	You cannot rest safely here.	ArenaRestInterfaceV01:11
+1693	l	Choose a rest duration.	ArenaRestInterfaceV01:15
+1694	l	You have rested.	ArenaRestInterfaceV01:18
+1695	l	IHDR	ArenaRgbaPngEncoderV01:36
+1696	l	IDAT	ArenaRgbaPngEncoderV01:37
+1697	l	IEND	ArenaRgbaPngEncoderV01:38
+1698	l	: nullable field 'display_name' must be named in unresolved_fields.	ArenaRpgDataLoader:58
+1699	l	: duplicate row id '	ArenaRpgDataLoader:65
+1700	l	: unresolved_fields contains an empty field name.	ArenaRpgDataLoader:72
+1701	l	: unresolved field '	ArenaRpgDataLoader:76
+1702	l	' is present but not null.	ArenaRpgDataLoader:76
+1703	l	: required field '	ArenaRpgDataLoader:83
+1704	l	' is missing or empty.	ArenaRpgDataLoader:83
+1705	l	DFA	ArenaRuntimeVisualContentProviderV01:1443
+1706	l	.RCI	ArenaRuntimeVisualContentProviderV01:398
+1707	l	.FLC	ArenaRuntimeVisualContentProviderV01:398
+1708	l	.CEL	ArenaRuntimeVisualContentProviderV01:398
+1709	l	BONUS.	ArenaRuntimeVisualContentProviderV01:404
+1710	l	CHARSTAT.	ArenaRuntimeVisualContentProviderV01:404
+1711	l	EQUIP.	ArenaRuntimeVisualContentProviderV01:404
+1712	l	PAGE2.	ArenaRuntimeVisualContentProviderV01:404
+1713	l	SPELLBK.	ArenaRuntimeVisualContentProviderV01:404
+1714	l	BKFACES	ArenaRuntimeVisualContentProviderV01:404
+1715	l	UPDOWN.	ArenaRuntimeVisualContentProviderV01:404
+1716	l	0EQUIP.	ArenaRuntimeVisualContentProviderV01:404
+1717	l	1EQUIP.	ArenaRuntimeVisualContentProviderV01:405
+1718	l	CITYSTATE	ArenaSettlementBuildingNameAuthorityV01:131
+1719	l	Green	ArenaSettlementBuildingNameAuthorityV01:14
+1720	l	Black	ArenaSettlementBuildingNameAuthorityV01:14
+1721	l	Red	ArenaSettlementBuildingNameAuthorityV01:14
+1722	l	Blue	ArenaSettlementBuildingNameAuthorityV01:14
+1723	l	White	ArenaSettlementBuildingNameAuthorityV01:14
+1724	l	Crimson	ArenaSettlementBuildingNameAuthorityV01:14
+1725	l	Dirty	ArenaSettlementBuildingNameAuthorityV01:14
+1726	l	Haunted	ArenaSettlementBuildingNameAuthorityV01:14
+1727	l	Gold	ArenaSettlementBuildingNameAuthorityV01:14
+1728	l	Silver	ArenaSettlementBuildingNameAuthorityV01:14
+1729	l	Flying	ArenaSettlementBuildingNameAuthorityV01:15
+1730	l	Dancing	ArenaSettlementBuildingNameAuthorityV01:15
+1731	l	Laughing	ArenaSettlementBuildingNameAuthorityV01:15
+1732	l	Restless	ArenaSettlementBuildingNameAuthorityV01:15
+1733	l	King's	ArenaSettlementBuildingNameAuthorityV01:15
+1734	l	Queen's	ArenaSettlementBuildingNameAuthorityV01:15
+1735	l	Thirsty	ArenaSettlementBuildingNameAuthorityV01:15
+1736	l	Unfortunate	ArenaSettlementBuildingNameAuthorityV01:15
+1737	l	Lucky	ArenaSettlementBuildingNameAuthorityV01:15
+1738	l	Devil's	ArenaSettlementBuildingNameAuthorityV01:15
+1739	l	Rusty	ArenaSettlementBuildingNameAuthorityV01:16
+1740	l	Howling	ArenaSettlementBuildingNameAuthorityV01:16
+1741	l	Screaming	ArenaSettlementBuildingNameAuthorityV01:16
+1742	l	Griffin	ArenaSettlementBuildingNameAuthorityV01:21
+1743	l	Dragon	ArenaSettlementBuildingNameAuthorityV01:21
+1744	l	Golem	ArenaSettlementBuildingNameAuthorityV01:21
+1745	l	Goblin	ArenaSettlementBuildingNameAuthorityV01:21
+1746	l	Ogre	ArenaSettlementBuildingNameAuthorityV01:21
+1747	l	Giants	ArenaSettlementBuildingNameAuthorityV01:21
+1748	l	Djinn	ArenaSettlementBuildingNameAuthorityV01:21
+1749	l	Wolf	ArenaSettlementBuildingNameAuthorityV01:21
+1750	l	Huntsman	ArenaSettlementBuildingNameAuthorityV01:21
+1751	l	Mug	ArenaSettlementBuildingNameAuthorityV01:21
+1752	l	Sword	ArenaSettlementBuildingNameAuthorityV01:22
+1753	l	Guard	ArenaSettlementBuildingNameAuthorityV01:22
+1754	l	Pit	ArenaSettlementBuildingNameAuthorityV01:22
+1755	l	Helm	ArenaSettlementBuildingNameAuthorityV01:22
+1756	l	Chasm	ArenaSettlementBuildingNameAuthorityV01:22
+1757	l	Castle	ArenaSettlementBuildingNameAuthorityV01:22
+1758	l	Dungeon	ArenaSettlementBuildingNameAuthorityV01:22
+1759	l	Cup	ArenaSettlementBuildingNameAuthorityV01:22
+1760	l	Dagger	ArenaSettlementBuildingNameAuthorityV01:22
+1761	l	Skull	ArenaSettlementBuildingNameAuthorityV01:22
+1762	l	Jug	ArenaSettlementBuildingNameAuthorityV01:23
+1763	l	Eagle	ArenaSettlementBuildingNameAuthorityV01:23
+1764	l	Bird	ArenaSettlementBuildingNameAuthorityV01:23
+1765	l	Sailor's	ArenaSettlementBuildingNameAuthorityV01:28
+1766	l	Ship	ArenaSettlementBuildingNameAuthorityV01:28
+1767	l	Galley	ArenaSettlementBuildingNameAuthorityV01:28
+1768	l	Wharf	ArenaSettlementBuildingNameAuthorityV01:28
+1769	l	Pier	ArenaSettlementBuildingNameAuthorityV01:28
+1770	l	Serpent	ArenaSettlementBuildingNameAuthorityV01:28
+1771	l	Anchor	ArenaSettlementBuildingNameAuthorityV01:28
+1772	l	Crow's Nest	ArenaSettlementBuildingNameAuthorityV01:28
+1773	l	Tide	ArenaSettlementBuildingNameAuthorityV01:28
+1774	l	Cutlass	ArenaSettlementBuildingNameAuthorityV01:29
+1775	l	Saber	ArenaSettlementBuildingNameAuthorityV01:29
+1776	l	Treasure	ArenaSettlementBuildingNameAuthorityV01:29
+1777	l	Locker	ArenaSettlementBuildingNameAuthorityV01:29
+1778	l	Chest	ArenaSettlementBuildingNameAuthorityV01:29
+1779	l	Noose	ArenaSettlementBuildingNameAuthorityV01:29
+1780	l	Port	ArenaSettlementBuildingNameAuthorityV01:29
+1781	l	Gibbet	ArenaSettlementBuildingNameAuthorityV01:30
+1782	l	Gull	ArenaSettlementBuildingNameAuthorityV01:30
+1783	l	Albatross	ArenaSettlementBuildingNameAuthorityV01:30
+1784	l	%ef's	ArenaSettlementBuildingNameAuthorityV01:35
+1785	l	%n's	ArenaSettlementBuildingNameAuthorityV01:35
+1786	l	The %ct	ArenaSettlementBuildingNameAuthorityV01:35
+1787	l	The Essential	ArenaSettlementBuildingNameAuthorityV01:35
+1788	l	The Practical	ArenaSettlementBuildingNameAuthorityV01:35
+1789	l	The Adventurer's	ArenaSettlementBuildingNameAuthorityV01:35
+1790	l	Rare	ArenaSettlementBuildingNameAuthorityV01:35
+1791	l	%ef's Finest	ArenaSettlementBuildingNameAuthorityV01:35
+1792	l	New	ArenaSettlementBuildingNameAuthorityV01:35
+1793	l	Used	ArenaSettlementBuildingNameAuthorityV01:35
+1794	l	Unearthed	ArenaSettlementBuildingNameAuthorityV01:36
+1795	l	Vintage	ArenaSettlementBuildingNameAuthorityV01:36
+1796	l	The Emperor's	ArenaSettlementBuildingNameAuthorityV01:36
+1797	l	Elite	ArenaSettlementBuildingNameAuthorityV01:36
+1798	l	Bargain	ArenaSettlementBuildingNameAuthorityV01:36
+1799	l	%ef's General	ArenaSettlementBuildingNameAuthorityV01:36
+1800	l	The Basic	ArenaSettlementBuildingNameAuthorityV01:36
+1801	l	The Wyrm's	ArenaSettlementBuildingNameAuthorityV01:36
+1802	l	%ef's Professional	ArenaSettlementBuildingNameAuthorityV01:36
+1803	l	%ef's Quality	ArenaSettlementBuildingNameAuthorityV01:36
+1804	l	Supply Store	ArenaSettlementBuildingNameAuthorityV01:39
+1805	l	Gear Store	ArenaSettlementBuildingNameAuthorityV01:39
+1806	l	Sundries	ArenaSettlementBuildingNameAuthorityV01:39
+1807	l	Weaponry Store	ArenaSettlementBuildingNameAuthorityV01:39
+1808	l	Tool Store	ArenaSettlementBuildingNameAuthorityV01:39
+1809	l	Accouterments	ArenaSettlementBuildingNameAuthorityV01:39
+1810	l	Provisions	ArenaSettlementBuildingNameAuthorityV01:39
+1811	l	Merchandise	ArenaSettlementBuildingNameAuthorityV01:39
+1812	l	Armaments	ArenaSettlementBuildingNameAuthorityV01:39
+1813	l	Order of the	ArenaSettlementBuildingNameAuthorityV01:41
+1814	l	Brotherhood of	ArenaSettlementBuildingNameAuthorityV01:41
+1815	l	Conclave of	ArenaSettlementBuildingNameAuthorityV01:41
+1816	l	Red Rose	ArenaSettlementBuildingNameAuthorityV01:45
+1817	l	One Prophet	ArenaSettlementBuildingNameAuthorityV01:45
+1818	l	Golden Tomb	ArenaSettlementBuildingNameAuthorityV01:45
+1819	l	Knights of Hope	ArenaSettlementBuildingNameAuthorityV01:45
+1820	l	Gentle Hand	ArenaSettlementBuildingNameAuthorityV01:45
+1821	l	War	ArenaSettlementBuildingNameAuthorityV01:46
+1822	l	Seth	ArenaSettlementBuildingNameAuthorityV01:46
+1823	l	Gideon	ArenaSettlementBuildingNameAuthorityV01:46
+1824	l	Mercy	ArenaSettlementBuildingNameAuthorityV01:46
+1825	l	Faith	ArenaSettlementBuildingNameAuthorityV01:46
+1826	l	Charity	ArenaSettlementBuildingNameAuthorityV01:46
+1827	l	Justice	ArenaSettlementBuildingNameAuthorityV01:46
+1828	l	Temperance	ArenaSettlementBuildingNameAuthorityV01:46
+1829	l	the One	ArenaSettlementBuildingNameAuthorityV01:46
+1830	l	Truth	ArenaSettlementBuildingNameAuthorityV01:47
+1831	l	Solitude	ArenaSettlementBuildingNameAuthorityV01:47
+1832	l	Baal	ArenaSettlementBuildingNameAuthorityV01:47
+1833	l	Riana	ArenaSettlementBuildingNameAuthorityV01:47
+1834	l	_STAIRS	ArenaSettlementInteriorContentProviderV01:45
+1835	l	of Wizard's Fire	ArenaSourceItemPresentationV01:11
+1836	l	of Shocking	ArenaSourceItemPresentationV01:11
+1837	l	of Curse	ArenaSourceItemPresentationV01:11
+1838	l	of Far Silence	ArenaSourceItemPresentationV01:11
+1839	l	of Poison Dart	ArenaSourceItemPresentationV01:11
+1840	l	of Fireball	ArenaSourceItemPresentationV01:11
+1841	l	of Ice Storm	ArenaSourceItemPresentationV01:11
+1842	l	of Pitfall	ArenaSourceItemPresentationV01:11
+1843	l	of Fire Storm	ArenaSourceItemPresentationV01:11
+1844	l	of Lightning	ArenaSourceItemPresentationV01:11
+1845	l	of Toxic Cloud	ArenaSourceItemPresentationV01:12
+1846	l	of Wildfire	ArenaSourceItemPresentationV01:12
+1847	l	of Free Action	ArenaSourceItemPresentationV01:12
+1848	l	of Life Steal	ArenaSourceItemPresentationV01:12
+1849	l	of Paralyzation	ArenaSourceItemPresentationV01:12
+1850	l	of Stamina	ArenaSourceItemPresentationV01:14
+1851	l	of Sanctuary	ArenaSourceItemPresentationV01:14
+1852	l	of Shielding	ArenaSourceItemPresentationV01:14
+1853	l	of Force Bolt	ArenaSourceItemPresentationV01:14
+1854	l	of Force Wall	ArenaSourceItemPresentationV01:14
+1855	l	of Silence	ArenaSourceItemPresentationV01:14
+1856	l	of Healing	ArenaSourceItemPresentationV01:14
+1857	l	of Passwall	ArenaSourceItemPresentationV01:14
+1858	l	of Levitation	ArenaSourceItemPresentationV01:14
+1859	l	of Light	ArenaSourceItemPresentationV01:15
+1860	l	of Wanderlight	ArenaSourceItemPresentationV01:15
+1861	l	of Wizard Lock	ArenaSourceItemPresentationV01:15
+1862	l	of Opening	ArenaSourceItemPresentationV01:15
+1863	l	of Cure Poison	ArenaSourceItemPresentationV01:15
+1864	l	of Heal True	ArenaSourceItemPresentationV01:15
+1865	l	of Purification	ArenaSourceItemPresentationV01:15
+1866	l	of Strength	ArenaSourceItemPresentationV01:18
+1867	l	of Agility	ArenaSourceItemPresentationV01:18
+1868	l	of Speed	ArenaSourceItemPresentationV01:18
+1869	l	of Endurance	ArenaSourceItemPresentationV01:18
+1870	l	of Luck	ArenaSourceItemPresentationV01:18
+1871	l	of Intelligence	ArenaSourceItemPresentationV01:18
+1872	l	of Willpower	ArenaSourceItemPresentationV01:18
+1873	l	of Personality	ArenaSourceItemPresentationV01:18
+1874	l	of Shock Resistance	ArenaSourceItemPresentationV01:22
+1875	l	of Will	ArenaSourceItemPresentationV01:22
+1876	l	of Fire Resistance	ArenaSourceItemPresentationV01:22
+1877	l	of Frost Resistance	ArenaSourceItemPresentationV01:22
+1878	l	of Firestorm	ArenaSourceItemPresentationV01:23
+1879	l	of Jumping	ArenaSourceItemPresentationV01:28
+1880	l	of Invisibility	ArenaSourceItemPresentationV01:29
+1881	l	of Spell Reflection	ArenaSourceItemPresentationV01:29
+1882	l	of Regeneration	ArenaSourceItemPresentationV01:29
+1883	l	Potion of Stamina	ArenaSourceItemPresentationV01:34
+1884	l	Potion of Strength	ArenaSourceItemPresentationV01:34
+1885	l	Potion of Healing	ArenaSourceItemPresentationV01:34
+1886	l	Potion of Restore Power	ArenaSourceItemPresentationV01:34
+1887	l	Potion of Resist Fire	ArenaSourceItemPresentationV01:34
+1888	l	Potion of Resist Cold	ArenaSourceItemPresentationV01:34
+1889	l	Potion of Resist Shock	ArenaSourceItemPresentationV01:34
+1890	l	Potion of Cure Disease	ArenaSourceItemPresentationV01:34
+1891	l	Potion of Heal True	ArenaSourceItemPresentationV01:34
+1892	l	Potion of Levitation	ArenaSourceItemPresentationV01:34
+1893	l	Potion of Resist Poison	ArenaSourceItemPresentationV01:35
+1894	l	Potion of Free Action	ArenaSourceItemPresentationV01:35
+1895	l	Potion of Cure Poison	ArenaSourceItemPresentationV01:35
+1896	l	Potion of Invisibility	ArenaSourceItemPresentationV01:35
+1897	l	Potion of Purification	ArenaSourceItemPresentationV01:35
+1898	l	Iron	ArenaSourceItemPresentationV01:38
+1899	l	Steel	ArenaSourceItemPresentationV01:38
+1900	l	Elven	ArenaSourceItemPresentationV01:38
+1901	l	Dwarven	ArenaSourceItemPresentationV01:38
+1902	l	Mithril	ArenaSourceItemPresentationV01:38
+1903	l	Adamantium	ArenaSourceItemPresentationV01:38
+1904	l	Ebony	ArenaSourceItemPresentationV01:38
+1905	l	Required Arena source file is missing: 	ArenaSourceSession:110
+1906	l	Required Arena source file is empty: 	ArenaSourceSession:114
+1907	l	REQUIRED\t	ArenaSourceSession:151
+1908	l	Arena source validation failed: 	ArenaSourceValidationException:10
+1909	l	AB	ArenaSpellPresentationAuthorityV01:49
+1910	l	AD	ArenaSpellPresentationAuthorityV01:49
+1911	l	EB	ArenaSpellPresentationAuthorityV01:49
+1912	l	ED	ArenaSpellPresentationAuthorityV01:49
+1913	l	FB	ArenaSpellPresentationAuthorityV01:49
+1914	l	FD	ArenaSpellPresentationAuthorityV01:49
+1915	l	GB	ArenaSpellPresentationAuthorityV01:49
+1916	l	GD	ArenaSpellPresentationAuthorityV01:49
+1917	l	IB	ArenaSpellPresentationAuthorityV01:49
+1918	l	ID	ArenaSpellPresentationAuthorityV01:49
+1919	l	MB	ArenaSpellPresentationAuthorityV01:50
+1920	l	MD	ArenaSpellPresentationAuthorityV01:50
+1921	l	is a projectile	ArenaSpellbookPresentationV01:70
+1922	l	follows the caster	ArenaSpellbookPresentationV01:70
+1923	l	accepted normalized fixed-item package and Ruby Key stable identity	ArenaStartingDungeonInteractableAuthorityV02:19
+1924	l	not present in the accepted normalized fixed-item, container, or actor interaction packages	ArenaStartingDungeonInteractableAuthorityV02:25
+1925	l	Damage	ArenaStatScreenFixedFieldRegistryV01:23
+1926	l	Max Hits	ArenaStatScreenFixedFieldRegistryV01:24
+1927	l	Spc/M Pts	ArenaStatScreenFixedFieldRegistryV01:25
+1928	l	Magic Def	ArenaStatScreenFixedFieldRegistryV01:26
+1929	l	To Hit	ArenaStatScreenFixedFieldRegistryV01:27
+1930	l	To Defend	ArenaStatScreenFixedFieldRegistryV01:28
+1931	l	Health	ArenaStatScreenFixedFieldRegistryV01:29
+1932	l	Heal Mod	ArenaStatScreenFixedFieldRegistryV01:30
+1933	l	Charisma	ArenaStatScreenFixedFieldRegistryV01:31
+1934	l	PRESENT	ArenaTerrainMagicRuntimeV01:21
+1935	l	ABSENT	ArenaTerrainMagicRuntimeV01:23
+1936	l	Floor	ArenaTerrainMagicRuntimeV01:581
+1937	l	None	ArenaTextureMetadataReader:102
+1938	l	original Arena behavior IMGFile-compatible texture metadata probe	ArenaTextureMetadataReader:109
+1939	l	original Arena behavior uses hardcoded dimensions for this raw headerless IMG file.	ArenaTextureMetadataReader:115
+1940	l	original Arena behavior treats 4096-byte IMG files as headerless 64x64 wall textures.	ArenaTextureMetadataReader:120
+1941	l	File is shorter than the 12-byte IMG/MNU header used by original Arena behavior.	ArenaTextureMetadataReader:125
+1942	l	Unrecognized	ArenaTextureMetadataReader:126
+1943	l	Type04	ArenaTextureMetadataReader:138
+1944	l	Type08	ArenaTextureMetadataReader:139
+1945	p	Unrecognized IMG/MNU low flags 0x{0}.	ArenaTextureMetadataReader:148
+1946	l	File is shorter than the IMG/MNU header-declared image payload.	ArenaTextureMetadataReader:152
+1947	l	Texture metadata reader does not yet support .	ArenaTextureMetadataReader:170
+1948	l	unsupported texture metadata probe	ArenaTextureMetadataReader:175
+1949	l	original Arena behavior SETFile-compatible metadata probe	ArenaTextureMetadataReader:86
+1950	l	SET file length is not an exact multiple of a 64x64 paletted texture chunk.	ArenaTextureMetadataReader:99
+1951	l	Missing	ArenaTextureResolutionPlanMetadata:12
+1952	l	Unsupported	ArenaTextureResolutionPlanMetadata:12
+1953	l	MIF start point	ArenaUnitySceneAdapter:51
+1954	l	Transform	ArenaUnitySceneAdapter:51
+1955	l	Transition	ArenaUnitySceneAdapter:58
+1956	l	INF item marker	ArenaUnitySceneAdapter:63
+1957	l	INITIAL	ArenaUniversalInteractionStateV01:9
+1958	l	Magicka	ArenaVitalChannelRegistryV03:13
+1959	l	SPELL CASTING	ArenaVitalChannelRegistryV03:13
+1960	l	PREFAB	ArenaWildernessInteriorProductRuntimeV01:151
+1961	l	 — wilderness interior	ArenaWildernessInteriorProductRuntimeV01:261
+1962	l	Wilderness dungeon	ArenaWildernessInteriorProductRuntimeV01:329
+1963	l	TREASRE	ArenaWildernessInteriorProductRuntimeV01:369
+1964	l	CHEST	ArenaWildernessInteriorProductRuntimeV01:369
+1965	l	Arena Wilderness — 	ArenaWildernessProductRuntimeV01:189
+1966	l	Empty	ArenaWildernessProductRuntimeV01:328
+1967	l	You cannot travel from here.	ArenaWorldMapAccessRuntimeV02:23
+1968	l	You cannot travel when monsters are near...	ArenaWorldMapAccessRuntimeV02:27
+1969	l	You cannot travel from a boat...	ArenaWorldMapAccessRuntimeV02:35
+1970	l	UNOPENED	ArenaWorldSoakRuntimeV01:139
+1971	l	AVAILABLE	ArenaWorldSoakRuntimeV01:143
+1972	l	REGISTERED	ArenaWorldSoakRuntimeV01:147
+1973	l	true,	CombatEventRecord:103
+1974	l	false,	CombatEventRecord:103
+1975	l	').Append(	CombatEventRecord:111
+1976	l	).Append(value.Value.ToString(	CombatEventRecord:111
+1977	l	').Append(key).Append(	CombatEventRecord:74
+1978	l	minimum=1;maximum=8	CombatScenarioState:106
+1979	l	hit=false	CombatScenarioState:110
+1980	l	COMBAT-SCENARIO-V01 RNG consumption contract	CombatScenarioState:110
+1981	l	effective_ac=15;application=hit_threshold_only;damage_reduction=0;applications=1	CombatScenarioState:113
+1982	l	damage=	CombatScenarioState:123
+1983	l	;mutations=	CombatScenarioState:123
+1984	l	health_after=	CombatScenarioState:136
+1985	l	DIED	CombatScenarioState:136
+1986	l	COMBAT-SCENARIO-V01 death boundary	CombatScenarioState:136
+1987	l	dead=	CombatScenarioState:149
+1988	l	;already_removed=	CombatScenarioState:149
+1989	l	REMOVED	CombatScenarioState:149
+1990	l	COMBAT-SCENARIO-V01 actor lifecycle	CombatScenarioState:149
+1991	l	restore=actors,health,positions,facing,weapon,armor,rng,sequence,trace,death,removal	CombatScenarioState:176
+1992	l	INITIALIZE	CombatScenarioState:46
+1993	l	seed=0x	CombatScenarioState:46
+1994	l	weapon=	CombatScenarioState:59
+1995	l	REQUESTED	CombatScenarioState:59
+1996	l	range=[0,256)	CombatScenarioState:74
+1997	l	chance1=	CombatScenarioState:94
+1998	l	;chance2=	CombatScenarioState:94
+1999	l	;threshold=	CombatScenarioState:94
+2000	l	;hit=	CombatScenarioState:94
+2001	l	Staff	CombatScenarioV01Fixture:36
+2002	l	Bounded effective leather AC 15	CombatScenarioV01Fixture:44
+2003	l	Exact frozen actor/health/position/facing/weapon/armor/RNG/sequence/trace/death/removal state	CombatScenarioV01Fixture:55
+2004	l	Fixed effective AC 15 replaces unresolved attack-location and equipment-slot selection.	CombatScenarioV01Fixture:56
+2005	l	Rat health 12 is the accepted bounded Unity chamber fixture, not a promoted canonical original HP claim.	CombatScenarioV01Fixture:56
+2006	l	No shield, equipment aggregation, artifact, race, critical, or class modifier behavior is claimed.	CombatScenarioV01Fixture:56
+2007	l	Full P2.8 armor parity remains open.	CombatScenarioV01Fixture:56
+2008	l	GROUP	DevRoomAssetFamilyRegistry:13
+2009	l	LEAF	DevRoomAssetFamilyRegistry:15

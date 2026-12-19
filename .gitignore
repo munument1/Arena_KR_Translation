@@ -1,0 +1,16 @@
+# Decompiled game code and original game data: never commit (Arena Rebuilt licence).
+decomp/
+extract/ref/
+
+# Build outputs
+out/
+src/**/bin/
+src/**/obj/
+package/ArenaKR.dll
+
+# Fonts are downloaded separately (see README)
+fonts/
+
+*.user
+.vs/
+__pycache__/

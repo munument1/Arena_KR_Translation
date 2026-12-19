@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>ArenaKR</AssemblyName>
+    <RootNamespace>ArenaKR</RootNamespace>
+    <Version>0.1.0</Version>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <GameManaged>C:\Users\seung\Desktop\Arena-Rebuilt-1.0\Arena Rebuilt Game_Data\Managed</GameManaged>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Compile-time only; Harmony is embedded and loaded from bytes at runtime. -->
+    <PackageReference Include="Lib.Harmony" Version="2.3.6" PrivateAssets="all" GeneratePathProperty="true" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="TesArenaRemake.Foundation"><HintPath>$(GameManaged)\TesArenaRemake.Foundation.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="TesArenaRemake.UnityPrototype.GameStart"><HintPath>$(GameManaged)\TesArenaRemake.UnityPrototype.GameStart.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GameManaged)\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ImageConversionModule"><HintPath>$(GameManaged)\UnityEngine.ImageConversionModule.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="hangul.krfn" LogicalName="ArenaKR.hangul.krfn" />
+    <EmbeddedResource Include="$(PkgLib_Harmony)\lib\net48\0Harmony.dll" LogicalName="ArenaKR.0Harmony.dll" />
+  </ItemGroup>
+</Project>
