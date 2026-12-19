@@ -122,6 +122,22 @@ namespace ArenaKR
             {
                 ModEntry.Log("DecodePreparedMenuFrame not found; prepared menu images stay English");
             }
+            // Wrapped text advances font.LineHeight (Height + 1) per line, which is no taller than the Hangul
+            // cell: with the drop shadow the lines touch. Korean text gets its own line step.
+            Type canvasType = typeof(ArenaClassicLogicalCanvasV01);
+            foreach (string wrapped in new[] { "DrawWrappedCentered", "DrawWrapped" })
+            {
+                MethodInfo m = AccessTools.Method(canvasType, wrapped);
+                if (m != null)
+                {
+                    harmony.Patch(m, prefix: new HarmonyMethod(typeof(KoreanPatches), nameof(WrappedPrefix)) { priority = Priority.Low });
+                }
+            }
+            MethodInfo descPages = AccessTools.Method(renderer, "SourceDescriptiveTextPages");
+            if (descPages != null)
+            {
+                harmony.Patch(descPages, prefix: new HarmonyMethod(typeof(KoreanPatches), nameof(DescriptivePagesPrefix)));
+            }
             // Cinematic subtitles (Ria's vision, quest scenes, death text) are paged 60 characters x 3 lines from
             // the whole speech; page the Korean text by pixel width instead.
             MethodInfo pages = AccessTools.Method(renderer, "SourceCinematicSubtitlePages");
@@ -231,6 +247,84 @@ namespace ArenaKR
             {
                 png = bytes;
             }
+        }
+
+        /// <summary>Line step for Korean text: the Hangul cell plus the shadow row plus one blank row.</summary>
+        internal static int KoreanLineStep(ArenaClassicBitmapFontV01 font, bool shadow)
+        {
+            int step = font.LineHeight;
+            if (hangul != null && hangul.TryGet(font.Height, '\uAC00', out HangulFont.Tier t, out _))
+            {
+                step = Math.Max(step, t.CellHeight + (shadow ? 2 : 1));
+            }
+            return step;
+        }
+
+        private static bool WrappedPrefix(ArenaClassicLogicalCanvasV01 __instance, MethodBase __originalMethod,
+                                          ArenaClassicBitmapFontV01 font, string text, RectInt bounds, Color32 color, bool shadow)
+        {
+            if (string.IsNullOrEmpty(text) || !HasHangul(text))
+            {
+                return true;
+            }
+            int step = KoreanLineStep(font, shadow);
+            if (step <= font.LineHeight)
+            {
+                return true;
+            }
+            if (!ArenaClassicLogicalCanvasV01.IsRenderEvent)
+            {
+                return false;
+            }
+            bool centered = __originalMethod.Name == "DrawWrappedCentered";
+            int y = bounds.y;
+            foreach (string line in __instance.WrappedLines(font, text, bounds.width))
+            {
+                if (centered)
+                {
+                    __instance.DrawCenteredText(font, line, bounds.x + bounds.width / 2, y, color, shadow);
+                }
+                else
+                {
+                    __instance.DrawText(font, line, bounds.x, y, color, shadow);
+                }
+                y += step;
+                if (y + font.Height > bounds.yMax)
+                {
+                    break;
+                }
+            }
+            return false;
+        }
+
+        /// <summary>Dungeon descriptions are paged by the box height; page Korean with the wider line step.</summary>
+        private static bool DescriptivePagesPrefix(ArenaClassicGameStartRendererV01 __instance, ref string text,
+                                                   ref IReadOnlyList<string> __result)
+        {
+            if (string.IsNullOrWhiteSpace(text))
+            {
+                return true;
+            }
+            string ko = Translate(text);
+            if (!HasHangul(ko))
+            {
+                return true;
+            }
+            ArenaClassicBitmapFontV01 font = __instance.Compositor.Font("TEENYFNT");
+            RectInt box = ArenaClassicGameStartRendererV01.DescriptiveViewportTextRectangle;
+            IReadOnlyList<string> lines = __instance.Compositor.Canvas.WrappedLines(font, ko, box.width);
+            int perPage = Math.Max(1, (box.height - font.Height) / KoreanLineStep(font, true) + 1);
+            var list = new List<string>();
+            for (int i = 0; i < lines.Count; i += perPage)
+            {
+                list.Add(string.Join("\n", lines.Skip(i).Take(perPage)));
+            }
+            if (list.Count == 0)
+            {
+                list.Add("");
+            }
+            __result = list;
+            return false;
         }
 
         private static bool SubtitlePagesPrefix(ArenaClassicGameStartRendererV01 __instance, ref string text,
