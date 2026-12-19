@@ -64,7 +64,8 @@ static class Checker
             var compose = prov.GetMethod("ComposeRgba", Any);
             var transp = prov.GetMethod("TransparencyCandidates", Any);
             var frameIx = prov.GetMethod("ResolveFrameIndex", Any);
-            byte[] Read(string m) => bsa.TryRead(m, out var b) ? b.Bytes : File.Exists(Path.Combine(arena, m)) ? File.ReadAllBytes(Path.Combine(arena, m)) : null;
+            // Loose files in the ARENA folder win over GLOBAL.BSA (TAMRIEL.MNU, STARTGAM.MNU, SCROLL03.IMG, TITLE.IMG).
+            byte[] Read(string m) => File.Exists(Path.Combine(arena, m)) ? File.ReadAllBytes(Path.Combine(arena, m)) : bsa.TryRead(m, out var b) ? b.Bytes : null;
             using var doc = JsonDocument.Parse(File.ReadAllBytes(index));
             int okImg = 0, bad = 0;
             foreach (var a in doc.RootElement.GetProperty("assets").EnumerateObject())
@@ -75,6 +76,9 @@ static class Checker
                 var members = a.Value.GetProperty("source_members").EnumerateArray().Select(x => x.GetString().Split('#').Last()).ToList();
                 if (members.Count != 1) continue;
                 string member = members[0];
+                // An .IMG route may be served by a loose .MNU twin (same picture with its own palette).
+                string twinMnu = Path.ChangeExtension(member, ".MNU");
+                if (member.EndsWith(".IMG", StringComparison.OrdinalIgnoreCase) && File.Exists(Path.Combine(arena, twinMnu))) member = twinMnu;
                 byte[] bytes = Read(member);
                 if (bytes == null) continue;
                 var m2 = Regex.Match(a.Value.GetProperty("normalization_rules")[0].GetString(), @"(\d+)x(\d+)");
@@ -99,6 +103,17 @@ static class Checker
                         byte[] cp = TesArenaRemake.Foundation.ArenaRuntimeVisualCodecsV01.DecodeColPalette(Read(col));
                         pals.Add(cp);
                         pals.Add((byte[])expand.Invoke(null, new object[] { cp }));
+                    }
+                    foreach (string col in new[] { "DAYTIME.COL", "DREARY.COL" })
+                    {
+                        if (Read(col) is byte[] extra) pals.Add(TesArenaRemake.Foundation.ArenaRuntimeVisualCodecsV01.DecodeColPalette(extra));
+                    }
+                    // Some menus ship a loose .MNU twin of the BSA image (TAMRIEL.MNU) whose embedded palette is the real one.
+                    string twin = Path.ChangeExtension(member, ".MNU");
+                    if (File.Exists(Path.Combine(arena, twin)))
+                    {
+                        var tf = TesArenaRemake.Foundation.ArenaRuntimeVisualCodecsV01.Decode(twin, File.ReadAllBytes(Path.Combine(arena, twin))).Frames[0];
+                        if (tf.PaletteRgb?.Length == 768) pals.Add(tf.PaletteRgb);
                     }
                     byte[] found = null;
                     foreach (var pal in pals)

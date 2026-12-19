@@ -38,7 +38,32 @@ def grey_text(p):  # OUTPROV: grey letters with an olive shadow (the whole image
     return p[3] > 0
 
 
-TESTS = {"gold": gold, "dark": dark, "all": grey_text}
+def red(p):       # red province names on the Tamriel map (and their dark-red edge)
+    r, g, b = p[:3]
+    return r > 90 and r - g > 45 and r - b > 40
+
+
+def mint(p):      # light green EXIT letters on the green map button
+    r, g, b = p[:3]
+    return g > 150 and g - r > 50
+
+
+TESTS = {"gold": gold, "dark": dark, "all": grey_text, "red": red, "mint": mint}
+
+
+def make_test(name, im, box):
+    """'ink' = the darkest ink in the box (map labels and banners use one dark palette colour each)."""
+    if name != "ink":
+        return TESTS[name]
+    px = im.load()
+    x0, y0, x1, y1 = box
+    lum = [sum(px[x, y][:3]) for y in range(y0, y1) for x in range(x0, x1)]
+    limit = min(lum) + 75
+
+    def ink(p):
+        return sum(p[:3]) <= limit
+    ink.dark = True
+    return ink
 
 
 # ---- edits --------------------------------------------------------------------------------------------------
@@ -84,8 +109,8 @@ def sample_colour(im, box, test):
     if not hits:
         return (255, 255, 255)
     hits.sort(key=lambda c: sum(c))
-    if test is dark:
-        return hits[len(hits) // 4]  # dark ink: take a dark member, not the anti-aliased edge
+    if test is dark or getattr(test, "dark", False):
+        return hits[len(hits) // 10]  # dark ink: take a dark member, not the anti-aliased edge
     return hits[len(hits) * 2 // 3]  # a bright-ish member: the letter face, not its shadow
 
 
@@ -102,6 +127,8 @@ def draw(im, fonts, text, at, font="g11b", colour=(255, 255, 255), shadow=None, 
     x, y = at
     x = x - w // 2 if anchor == "c" else x - w if anchor == "r" else x
     y = y - h // 2 if valign == "c" else y - h if valign == "b" else y
+    x = max(0, min(x, im.width - w))   # labels at the picture edge stay whole
+    y = max(0, min(y, im.height - h))
     layer = Image.new("L", im.size, 0)
     ImageDraw.Draw(layer).text((x - l, y - t), text, font=f, fill=255)
     lp = layer.load()
@@ -175,6 +202,50 @@ IMAGES = {
 for name in ("COLOSSUS", "CRYPT", "DAGOTHUR", "FANGLAIR", "GROVE", "LABRINTH", "MIRKWOOD", "TOWER"):
     IMAGES[name] = DUNGEON_EXIT
 
+# ---- maps -----------------------------------------------------------------------------------------------------
+P = {"HIGH ROCK": "하이 락", "HAMMERFELL": "해머펠", "SKYRIM": "스카이림", "MORROWIND": "모로윈드",
+     "IMPERIAL PROVINCE": "제국 지방", "ELSWEYR": "엘스웨어", "VALENWOOD": "발렌우드", "BLACK MARSH": "블랙마쉬"}
+
+
+def label(box, en, test="ink", font="g9"):
+    """Map label: erase the English inside box (x0, y0, x1, y1 inclusive) and centre the Korean on it."""
+    x0, y0, x1, y1 = box
+    return ((max(0, x0 - 1), max(0, y0 - 1), min(320, x1 + 2), min(200, y1 + 2)), test, P.get(en, en),
+            ((x0 + x1 + 1) // 2, (y0 + y1 + 1) // 2), "c", font)
+
+
+MAP_EXIT = ((74, 167, 90, 196), "mint", "나|가|기", (81, 181), "c", "g7")
+IMAGES.update({
+    "TAMRIEL": [
+        ((48, 1, 128, 20), "ink", "탐리엘", (89, 10), "c", "g11b"),
+        ((200, 1, 264, 18), "ink", "제국", (232, 9), "c", "g11b"),
+        label((55, 52, 93, 59), "HIGH ROCK", "red"),
+        label((74, 76, 118, 83), "HAMMERFELL", "red"),
+        label((144, 45, 173, 53), "SKYRIM", "red"),
+        label((225, 86, 270, 92), "MORROWIND", "red"),
+        label((135, 107, 213, 114), "IMPERIAL PROVINCE", "red"),
+        label((150, 129, 182, 136), "ELSWEYR", "red"),
+        label((109, 149, 152, 156), "VALENWOOD", "red"),
+        label((218, 145, 268, 152), "BLACK MARSH", "red"),
+        ((40, 150, 86, 167), "red", "서머셋\n아일즈", (63, 158), "c", "g9"),
+        ((280, 189, 316, 198), "ink", "나가기", (298, 193), "c", "g7"),
+    ],
+    "HAMERFEL": [label((110, 9, 148, 15), "HIGH ROCK"), label((281, 6, 309, 12), "SKYRIM"),
+                 label((240, 177, 317, 185), "IMPERIAL PROVINCE"), MAP_EXIT],
+    "HIGHROCK": [label((287, 56, 315, 62), "SKYRIM"), label((196, 148, 240, 156), "HAMMERFELL"), MAP_EXIT],
+    "IMPERIAL": [label((20, 20, 64, 28), "HAMMERFELL"), label((206, 1, 234, 7), "SKYRIM"),
+                 label((272, 15, 317, 21), "MORROWIND"), label((53, 147, 95, 155), "VALENWOOD"),
+                 label((149, 163, 180, 169), "ELSWEYR"), label((268, 180, 317, 188), "BLACK MARSH"), MAP_EXIT],
+    "SKYRIM": [label((0, 30, 38, 36), "HIGH ROCK"), label((273, 30, 318, 38), "MORROWIND"),
+               label((16, 154, 60, 162), "HAMMERFELL"), label((185, 188, 262, 196), "IMPERIAL PROVINCE"), MAP_EXIT],
+    "MOROWIND": [label((3, 88, 31, 94), "SKYRIM"), label((2, 151, 79, 158), "IMPERIAL PROVINCE"),
+                 label((180, 192, 229, 199), "BLACK MARSH"), MAP_EXIT],
+    "ELSWEYR": [label((229, 10, 306, 18), "IMPERIAL PROVINCE"), label((19, 120, 61, 128), "VALENWOOD"), MAP_EXIT],
+    "VALNWOOD": [label((60, 7, 137, 15), "IMPERIAL PROVINCE"), label((269, 40, 300, 46), "ELSWEYR"), MAP_EXIT],
+    "BLAKMRSH": [label((120, 3, 165, 9), "MORROWIND"), label((6, 35, 83, 43), "IMPERIAL PROVINCE"), MAP_EXIT],
+    "SUMERSET": [MAP_EXIT],
+})
+
 # Province name plates on the world map: the whole image is the text (grey face, olive shadow down-left).
 PROVINCES = ["하이 락", "해머펠", "스카이림", "모로윈드", "서머셋\n아일즈", "발렌우드", "엘스웨어", "블랙마쉬", "제국 지방"]
 
@@ -191,12 +262,26 @@ def build(src, fonts, out):
         rng = random.Random(name)
         plan = []
         for box, test, ko, at, anchor, font in edits:
-            plan.append((sample_colour(im, box, TESTS[test]), box, test, ko, at, anchor, font))
-            erase(im, box, TESTS[test], rng=rng)
+            fn = make_test(test, im, box)
+            plan.append((sample_colour(im, box, fn), box, test, ko, at, anchor, font))
+            erase(im, box, fn, rng=rng)
         for colour, box, test, ko, at, anchor, font in plan:
-            # The small 7px labels have no shadow in the original; the bigger button text has a dark one.
-            shadow = tuple(max(0, int(c * 0.45)) for c in colour) if test == "gold" and font != "g7" else None
-            draw(im, fonts, ko, at, font=font, colour=colour, shadow=shadow, anchor=anchor)
+            # The small 7px labels have no shadow in the original; the bigger button text and the red
+            # Tamriel names have a dark one.
+            shadow = (tuple(max(0, int(c * 0.45)) for c in colour)
+                      if test in ("gold", "red") and font != "g7" else None)
+            if "|" in ko:  # vertical text, one syllable per line (map EXIT button)
+                chars = ko.split("|")
+                step = 8
+                top = at[1] - step * len(chars) // 2
+                for k, ch in enumerate(chars):
+                    draw(im, fonts, ch, (at[0], top + k * step), font=font, colour=colour, anchor="c", valign="t")
+                continue
+            lines = ko.split("\n")
+            step = text_size(fonts[font], "가")[1] + 2
+            for k, ln in enumerate(lines):
+                y = at[1] + (k - (len(lines) - 1) / 2) * step
+                draw(im, fonts, ln, (at[0], int(round(y))), font=font, colour=colour, shadow=shadow, anchor=anchor)
         im.save(os.path.join(out, name + ".png"))
         made.append(name)
     for i, ko in enumerate(PROVINCES):
