@@ -22,7 +22,7 @@ def main(worklist, tr_dir, out):
     table = OrderedDict()
     missing = 0
     for fn in sorted(glob.glob(os.path.join(tr_dir, "*.tsv"))):
-        if os.path.basename(fn) == "patterns.tsv":
+        if os.path.basename(fn) == "patterns.tsv" or os.path.basename(fn).startswith("src_"):
             continue
         for n, line in enumerate(open(fn, encoding="utf-8"), 1):
             line = line.rstrip("\n")
@@ -39,6 +39,37 @@ def main(worklist, tr_dir, out):
                 table["kofmt:" + en.replace("{NAME}", "{0}")] = ko.replace("{NAME}", "{0}")
             else:
                 table[("kofmt:" if (kind == "p" or re.search(r"\{\d+\}", en)) else "ko:") + en] = ko
+    # Original Arena data text: extract/src_<name>.tsv (id, en) + tr/src_<name>.tsv (id, ko).
+    # Source tokens (%cn, %0 ...) become pattern holes; '%%' is a literal percent sign.
+    src_dir = os.path.dirname(worklist)
+    for fn in sorted(glob.glob(os.path.join(src_dir, "src_*.tsv"))):
+        name = os.path.basename(fn)
+        trf = os.path.join(tr_dir, name)
+        if not os.path.exists(trf):
+            continue
+        tok = re.compile(r"%%|%[0-9a-f]" if name == "src_spellmkr.tsv" else r"%%|%[a-z]+\d?")
+        en_by_id = dict(l.rstrip("\n").split("\t", 1) for l in open(fn, encoding="utf-8") if "\t" in l)
+        for n, line in enumerate(open(trf, encoding="utf-8"), 1):
+            line = line.rstrip("\n")
+            if not line or line.startswith("#"):
+                continue
+            i, ko = line.split("\t", 1)
+            if i not in en_by_id:
+                missing += 1; print(f"{trf}:{n}: unknown id {i}"); continue
+            en, ko = unesc(en_by_id[i]), unesc(ko)
+            holes = {}
+            def to_hole(m):
+                t = m.group(0)
+                if t == "%%":
+                    return "%"
+                holes.setdefault(t, len(holes))
+                return "{%d}" % holes[t]
+            en2 = tok.sub(to_hole, en)
+            if holes:
+                ko2 = tok.sub(lambda m: "%" if m.group(0) == "%%" else ("{%d}" % holes[m.group(0)] if m.group(0) in holes else m.group(0)), ko)
+                table["kofmt:" + en2] = ko2
+            else:
+                table["ko:" + en2] = ko2 if False else ko
     pfile = os.path.join(tr_dir, "patterns.tsv")
     if os.path.exists(pfile):
         for line in open(pfile, encoding="utf-8"):
