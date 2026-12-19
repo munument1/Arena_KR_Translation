@@ -34,12 +34,13 @@
 
 ```powershell
 py -3 -I -X utf8 tools/apply_tr.py extract/worklist.txt tools/tr package/ui/ko_ui.json
-.\build.ps1 -Install          # -Bake: 글리프 다시 굽기 (fonts/Galmuri-v2.40.4 필요)
+.\build.ps1 -Install          # -Bake: 글리프 다시 굽기 (fonts/Galmuri-v2.40.4 필요; 이미지 생성은 fonts/DOSMyungjo/DOSMyungjo.ttf도 필요)
 ```
 
 ## 라이선스
 - 이 저장소의 코드와 한국어 번역: [MIT](LICENSE).
 - 갈무리 폰트: SIL Open Font License 1.1 (Lee Minseo) — `package/LICENSE-Galmuri-OFL.txt`.
+- DOS명조(DOSMyungjo): MIT (이담허, https://github.com/hurss/fonts) — 인트로·메인 메뉴 이미지의 한글. `package/LICENSE-DOSMyungjo-MIT.txt`.
 - Harmony: MIT.
 - Arena Rebuilt 및 The Elder Scrolls: Arena 의 저작권은 각 권리자에게 있습니다. 이 저장소는 게임 파일이나 디컴파일 코드를 포함하지 않습니다.
 - 용어 표기는 [Skyrim_Translator_v6 기본용어집](https://github.com/servaltullius/Skyrim_Translator_v6)을 참고했습니다.

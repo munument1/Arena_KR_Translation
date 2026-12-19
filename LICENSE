@@ -24,6 +24,8 @@ SOFTWARE.
 Third-party parts keep their own licences:
 - Galmuri fonts and the glyphs baked from them (src/ArenaKR/hangul.krfn):
   SIL Open Font License 1.1, see package/LICENSE-Galmuri-OFL.txt.
+- DOSMyungjo font (Korean text in the intro and main-menu images): MIT, Copyright (c) 2016-2022
+  Damheo Lee, see package/LICENSE-DOSMyungjo-MIT.txt.
 - Harmony (embedded in the built DLL): MIT, Copyright (c) 2017 Andreas Pardeike.
 - English source strings in extract/ and the keys of package/ui/*.json belong to
   their respective rights holders (Arena Rebuilt, The Elder Scrolls: Arena) and

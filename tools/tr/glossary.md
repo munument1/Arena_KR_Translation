@@ -27,7 +27,7 @@
 | 영어 | 한국어 |
 |---|---|
 | Uriel Septim | 유리엘 셉팀 |
-| Jagar Tharn | 야가 탄 |
+| Jagar Tharn | 제거 탄 |
 | Ria Silmane | 리아 실메인 |
 | Akatosh, Arkay, Dibella, Julianos, Kynareth, Mara, Stendarr, Zenithar | 아카토쉬, 아케이, 디벨라, 줄리아노스, 키나레스, 마라, 스텐다르, 제니타르 |
 

@@ -250,6 +250,172 @@ IMAGES.update({
 PROVINCES = ["하이 락", "해머펠", "스카이림", "모로윈드", "서머셋\n아일즈", "발렌우드", "엘스웨어", "블랙마쉬", "제국 지방"]
 
 
+# ---- story screens: main menu, quote, intro captions, backstory scrolls --------------------------------------
+# The originals use a calligraphic face; DOSMyungjo (MIT) is the closest Korean bitmap serif. It is 16px wide per
+# syllable, so the long scrolls use Galmuri11 instead.
+INK = (48, 12, 12)
+
+
+def parchment(p):   # dark-brown story text on parchment (the parchment itself is 165..174 red)
+    return sum(p[:3]) < 285
+
+
+def on_black(p):    # white / grey quote text on black
+    return sum(p[:3]) > 30
+
+
+def menu_ink(p):    # black menu text and its red first letter
+    r, g, b = p[:3]
+    return r + g + b < 240 or (r > 120 and r - g > 70)
+
+
+def red_initial(p):  # red illuminated capital and its dark-red edge
+    r, g, b = p[:3]
+    return r > 100 and r - g > 60
+
+
+STORY_TESTS = {"parchment": parchment, "on_black": on_black, "menu": menu_ink, "red": red_initial}
+
+
+def B(box, text, font="dm", align="l", pitch=16, colour=INK, shadow=None, indent=None, first=None):
+    """A text block. text: '\n' forces a break, lines are also word-wrapped to the box width.
+    indent: {line index: (x0, x1)} for lines that must avoid something (the illuminated capital).
+    first: colour of the first syllable (the menu's red capital)."""
+    return dict(box=box, text=text, font=font, align=align, pitch=pitch, colour=colour, shadow=shadow,
+                indent=indent or {}, first=first)
+
+
+STORY = {
+    "INTRO01": dict(erase=[(14, 24, 150, 108)], test="parchment",
+                    blocks=[B((16, 26, 150, 108), "탐리엘의 황제\n우리엘 셉팀\n7세가 근위대장\n탈린과 함께\n서 있다.")]),
+    "INTRO02": dict(erase=[(25, 52, 200, 122)], test="parchment",
+                    blocks=[B((28, 56, 198, 122), "제국의 전투 마법사\n제거 탄이 반역의\n소문이 있다며\n그들을 불러들였다...")]),
+    "INTRO03": dict(erase=[(22, 22, 130, 42), (22, 40, 92, 58)], test="parchment",
+                    blocks=[B((24, 24, 130, 58), "황제는\n배신당하고...")]),
+    "INTRO04": dict(erase=[(158, 28, 290, 78)], test="parchment",
+                    blocks=[B((160, 30, 300, 78), "탄이 고른\n다른 차원으로\n끌려간다...")]),
+    "INTRO05": dict(erase=[(14, 20, 276, 35), (14, 35, 232, 52)], test="parchment",
+                    blocks=[B((16, 22, 234, 52), "몇 달의 준비 끝에 제거 탄이\n옥좌를 차지한다...")]),
+    "INTRO06": dict(erase=[(18, 23, 142, 37), (18, 37, 154, 54), (18, 54, 137, 71), (18, 73, 80, 88),
+                           (98, 130, 319, 170)], test="parchment",
+                    blocks=[B((20, 24, 165, 88), "한때 탄의 제자였던\n리아 실메인은\n전투 마법사의\n반역을",
+                              indent={0: (20, 165), 1: (20, 160), 2: (20, 135), 3: (20, 100)}),
+                            B((100, 134, 316, 170), "원로회에 알리기도 전에\n붙잡히고 만다...", align="r")]),
+    "INTRO07": dict(erase=[(20, 22, 234, 38), (20, 40, 184, 55), (20, 57, 150, 70), (20, 72, 110, 86),
+                           (20, 88, 104, 104)], test="parchment",
+                    blocks=[B((20, 23, 234, 104), "마법의 정수를 조종하며\n탄은 진짜 황제의 자리를\n빼앗아 알려진\n땅을 다스릴\n준비한다...")]),
+    "INTRO08": dict(erase=[(16, 22, 162, 36), (16, 38, 145, 52), (16, 54, 115, 66), (16, 70, 85, 82)],
+                    test="parchment",
+                    blocks=[B((18, 24, 164, 82), "제국 마법사는\n곧바로 하수인들을\n불러 모은다...")]),
+    "INTRO09": dict(erase=[(22, 22, 170, 72)], test="parchment",
+                    blocks=[B((24, 24, 172, 74), "그들을 뒤틀린\n황제 근위대로\n바꾸어 놓는다...")]),
+    "SCROLL01": dict(erase=[(76, 24, 319, 75), (14, 74, 319, 182)], test="parchment",
+                     initial=((27, 26, 74, 72), "수"),
+                     blocks=[B((18, 27, 312, 182),
+                               "세기 동안 여러 세력이 사소한 전쟁과 국경 분쟁으로 다투었으나, 2시대 896년 "
+                               "타이버 셉팀이 맞서는 이들을 모두 짓밟고 권력을 쥐어 스스로 황제임을 선포했다. "
+                               "그러나 오랜 전쟁의 상처는 백성에게 고스란히 남았다. 엘프어로 '새벽의 "
+                               "아름다움'을 뜻하는 탐리엘이라는 이름은 고통에 찬 입술에서 좀처럼 나오지 않았고 "
+                               "이내 잊혔다. 삶과 죽음이",
+                               font="g11", pitch=15, indent={0: (80, 312), 1: (80, 312), 2: (80, 312)})]),
+    "SCROLL02": dict(erase=[(14, 20, 319, 182)], test="parchment",
+                     blocks=[B((20, 24, 312, 182),
+                               "날마다 던져지는 한 동전의 양면과도 같은 곳에서, 알려진 세계의 사람들은 슬픔의 "
+                               "땅을 아레나라 부르기 시작했다...\n"
+                               "  타이버 셉팀이 권력을 잡고 평화를 지킨 지 492년, 아레나 땅에 새로운 위협이 "
+                               "닥쳤다. 황제 우리엘 셉팀 7세는 마흔세 번째 생일을 맞았다. 그러나 시기하는 "
+                               "마음들이 옥좌를 탐내며 그의 몰락을 꾀하고 있다.",
+                               font="g11", pitch=15)]),
+    "SCROLL03": dict(erase=[(14, 20, 312, 76)], test="parchment",
+                     blocks=[B((24, 24, 308, 76),
+                               "희망은 죽음의 날개를 타고 날아온다고 한다. 그러니 준비하라. 엘더 스크롤이 "
+                               "예언했듯, 그대의 모험은 바로 여기서 시작되리라...", font="g11", pitch=15)]),
+    "MENU": dict(erase=[(94, 49, 241, 66), (94, 104, 241, 120), (146, 149, 188, 165)], test="menu",
+                 blocks=[B((70, 50, 250, 66), "게임 불러오기", align="c", first=(174, 24, 16)),
+                         B((70, 105, 250, 121), "새 게임 시작", align="c", first=(174, 24, 16)),
+                         B((70, 150, 250, 166), "나가기", align="c", first=(174, 24, 16))]),
+    "QUOTE": dict(erase=[(0, 30, 320, 170)], test="on_black",
+                  blocks=[B((0, 42, 320, 80), "최고의 기술은\n살아남은 자들이 전한다...", align="c", pitch=18,
+                            colour=(238, 238, 238), shadow=(72, 72, 72)),
+                          B((0, 117, 320, 160), "- 검술의 대가, 가이덴 신지\n1시대 947년", align="c", pitch=20,
+                            colour=(238, 238, 238), shadow=(72, 72, 72))]),
+}
+
+
+def wrap(font, text, width_of):
+    """Word-wrap text; width_of(i) gives the usable width of line i."""
+    out = []
+    for para in text.split("\n"):
+        line = ""
+        for word in para.split(" "):
+            cand = word if not line else line + " " + word
+            if line and font.getlength(cand) > width_of(len(out)):
+                out.append(line)
+                line = word
+            else:
+                cand_ok = cand
+                line = cand_ok
+        out.append(line)
+    return out
+
+
+def put_text(im, font, text, x, y, colour, shadow=None):
+    """Draw one line with its em box top at y (so every line of a block sits on the same grid)."""
+    layer = Image.new("L", im.size, 0)
+    ImageDraw.Draw(layer, "L").text((x, y), text, font=font, fill=255)
+    lp, px = layer.load(), im.load()
+    cells = [(cx, cy) for cy in range(max(0, y - 2), min(im.height, y + 40))
+             for cx in range(im.width) if lp[cx, cy] >= 128]
+    if shadow:
+        for cx, cy in cells:
+            if cx + 1 < im.width and cy + 1 < im.height and lp[cx + 1, cy + 1] < 128:
+                px[cx + 1, cy + 1] = shadow + (255,)
+    for cx, cy in cells:
+        px[cx, cy] = colour + (255,)
+
+
+def build_story(src, fonts, out):
+    made = []
+    for name, spec in STORY.items():
+        im = load(src, name)
+        rng = random.Random(name)
+        test = STORY_TESTS[spec["test"]]
+        for box in spec["erase"]:
+            erase(im, box, test, rng=rng)
+        if "initial" in spec:
+            box, ch = spec["initial"]
+            erase(im, box, red_initial, rng=rng)
+            f = fonts["dm32"]
+            w = f.getlength(ch)
+            put_text(im, f, ch, (box[0] + box[2]) // 2 - int(w) // 2, (box[1] + box[3]) // 2 - 16,
+                     (174, 24, 16), shadow=(72, 12, 8))
+        for b in spec["blocks"]:
+            f = fonts[b["font"]]
+            x0, y0, x1, y1 = b["box"]
+
+            def span(i, b=b, x0=x0, x1=x1):
+                return b["indent"].get(i, (x0, x1))
+            lines = wrap(f, b["text"], lambda i: span(i)[1] - span(i)[0])
+            if y0 + len(lines) * b["pitch"] > y1 + 4:
+                print("WARNING %s: %d lines do not fit in %s" % (name, len(lines), b["box"]))
+            for i, ln in enumerate(lines):
+                lx0, lx1 = span(i)
+                w = int(f.getlength(ln))
+                if w > lx1 - lx0:
+                    print("WARNING %s: line too wide (%d > %d): %s" % (name, w, lx1 - lx0, ln))
+                x = lx0 if b["align"] == "l" else lx1 - w if b["align"] == "r" else (lx0 + lx1 - w) // 2
+                y = y0 + i * b["pitch"]
+                if b["first"]:
+                    head = ln[0]
+                    put_text(im, f, head, x, y, b["first"])
+                    put_text(im, f, ln[1:], x + int(f.getlength(head)), y, b["colour"], b["shadow"])
+                else:
+                    put_text(im, f, ln, x, y, b["colour"], b["shadow"])
+        im.save(os.path.join(out, name + ".png"))
+        made.append(name)
+    return made
+
+
 def load(src, name):
     w, h = map(int, open(os.path.join(src, name + ".txt")).read().split())
     return Image.frombytes("RGBA", (w, h), open(os.path.join(src, name + ".rgba"), "rb").read())
@@ -315,7 +481,12 @@ def main():
     fonts = {k: ImageFont.truetype(os.path.join(galmuri, v), FONT_SIZES[k]) for k, v in FONT_FILES.items()}
     for f in fonts.values():
         f.fontmode = "1"  # pixel-exact, no anti-aliasing
-    made = build(src, fonts, out)
+    dos = os.path.join(os.path.dirname(os.path.abspath(galmuri)), "DOSMyungjo", "DOSMyungjo.ttf")
+    fonts["dm"] = ImageFont.truetype(dos, 16)
+    fonts["dm32"] = ImageFont.truetype(dos, 32)
+    for k in ("dm", "dm32"):
+        fonts[k].fontmode = "1"
+    made = build(src, fonts, out) + build_story(src, fonts, out)
     print(len(made), "images ->", out)
     if "--preview" in sys.argv:
         prev = sys.argv[sys.argv.index("--preview") + 1]

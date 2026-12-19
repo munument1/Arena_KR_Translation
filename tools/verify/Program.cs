@@ -74,8 +74,8 @@ static class Checker
                 string name = OverrideName(a.Name);
                 if (only.Count > 0 && !only.Contains(name) && !only.Contains(name.Split('_')[0])) continue;
                 var members = a.Value.GetProperty("source_members").EnumerateArray().Select(x => x.GetString().Split('#').Last()).ToList();
-                if (members.Count != 1) continue;
-                string member = members[0];
+                // SCROLL03 lists the BSA copy and the loose override; the loose one is what the game shows.
+                string member = members.FirstOrDefault(m => File.Exists(Path.Combine(arena, m))) ?? members[0];
                 // An .IMG route may be served by a loose .MNU twin (same picture with its own palette).
                 string twinMnu = Path.ChangeExtension(member, ".MNU");
                 if (member.EndsWith(".IMG", StringComparison.OrdinalIgnoreCase) && File.Exists(Path.Combine(arena, twinMnu))) member = twinMnu;
