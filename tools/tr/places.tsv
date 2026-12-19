@@ -1,0 +1,282 @@
+# Fixed world location names (location registry source_name) -> Korean transliteration.
+# Well-known names follow the Korean Skyrim/ESO conventions (솔리튜드, 화이트런, 대거폴 ...).
+# HIGH ROCK
+North Point	노스 포인트
+Daggerfall	대거폴
+Camlorn	캄로른
+Shornhelm	쇼른헬름
+Wayrest	웨이레스트
+Evermore	에버모어
+Farrun	파룬
+Jehanna	제하나
+Old Gate	올드 게이트
+Meir Darguard	메이르 다가드
+Kings Guard	킹스 가드
+Ilessen Hills	일레센 힐스
+Portdun Creek	포트던 크릭
+Vermeir Wastes	버메이르 웨이스츠
+Raven Spring	레이븐 스프링
+Cloud Spring	클라우드 스프링
+Reich Gradkeep	라이히 그라드킵
+Glenpoint	글렌포인트
+Ebon Wastes	에본 웨이스츠
+Moonguard	문가드
+Eagle Brook	이글 브룩
+Meir Thorvale	메이르 소르베일
+White Haven	화이트 헤이븐
+Normar Heights	노르마 하이츠
+Thorkan Park	소르칸 파크
+Markwasten Moor	마크웨이스턴 무어
+Norvulk Hills	노르벌크 힐스
+Wind Keep	윈드 킵
+Black Wastes	블랙 웨이스츠
+Dunkarn Haven	던카른 헤이븐
+Karthgran Vale	카스그란 베일
+Dunlain Falls	던레인 폴스
+# HAMMERFELL
+Sentinel	센티넬
+Hegathe	헤가테
+Gilane	길레인
+Taneth	타네스
+Rihad	리하드
+Dragonstar	드래곤스타
+Elinhir	엘린히르
+Skaven	스카벤
+Sunkeep	선킵
+Lainebon Place	레인본 플레이스
+Vulnim Gate	벌님 게이트
+Heldorn Mount	헬돈 마운트
+Riverpoint	리버포인트
+Roseguard	로즈가드
+North Hall	노스 홀
+Belkarth Guard	벨카스 가드
+Dragon Grove	드래곤 그로브
+Chasetown	체이스타운
+Shadymarch	셰이디마치
+Lainlyn	레인린
+Riverview	리버뷰
+Thorstad Place	소르스타드 플레이스
+Verkarth City	버카스 시티
+Karnver Falls	카른버 폴스
+Corten Mont	코르텐 몬트
+Chaseguard	체이스가드
+Stonemoor	스톤무어
+Vulkneu Town	벌크노이 타운
+Stonedale	스톤데일
+Nimbel Moor	님벨 무어
+Dragon Gate	드래곤 게이트
+Cliff Keep	클리프 킵
+# SKYRIM
+Solitude	솔리튜드
+Dawnstar	던스타
+Winterhold	윈터홀드
+Snowhawk	스노호크
+Riften	리프튼
+Falcrenth	팔크렌스
+Whiterun	화이트런
+Windhelm	윈드헬름
+Karthwasten Hall	카스웨이스턴 홀
+Dragon Bridge	드래곤 브릿지
+Granitehall	그래나이트홀
+Oakwood	오크우드
+Stonehills	스톤힐스
+Amol	아몰
+Sunguard	선가드
+Vernim Wood	버님 우드
+Amber Guard	앰버 가드
+Markarth Side	마카스 사이드
+Lainalten	레인알텐
+North Keep	노스 킵
+Dunstad Grove	던스타드 그로브
+Neugrad Watch	노이그라드 워치
+Black Moor	블랙 무어
+Greenwall	그린월
+Dunpar Wall	던파 월
+Riverwood	리버우드
+Helarchen Creek	헬라르첸 크릭
+Nimalten City	님알텐 시티
+Laintar Dale	레인타 데일
+Pargran Village	파그란 빌리지
+Reich Corigate	라이히 코리게이트
+Dragon Wood	드래곤 우드
+# MORROWIND
+Ebonheart	에본하트
+Narsis	나르시스
+Blacklight	블랙라이트
+Firewatch	파이어워치
+Necrom	네크롬
+Mournhold	모운홀드
+Tear	티어
+Kragenmoor	크라겐무어
+Silgrad Tower	실그라드 타워
+Stoneforest	스톤포레스트
+Karththor Dale	카스소르 데일
+Oaktown	오크타운
+Eagle Moor	이글 무어
+Silnim Dale	실님 데일
+Dragon Glade	드래곤 글레이드
+Glen Haven	글렌 헤이븐
+Cormar View	코르마 뷰
+Reich Parkeep	라이히 파킵
+Markgran Forest	마크그란 포레스트
+Verarchen Hall	베라르첸 홀
+Riverbridge	리버브릿지
+Stonefalls	스톤폴스
+Old Run	올드 런
+Old Keep	올드 킵
+Heimlyn Keep	하임린 킵
+Darnim Watch	다님 워치
+Corkarth Run	코르카스 런
+Amber Forest	앰버 포레스트
+Sailen Vulgate	세일렌 벌게이트
+Greenheights	그린하이츠
+Helnim Wall	헬님 월
+Karththor Heights	카스소르 하이츠
+# SUMMURSET ISLE
+Dusk	더스크
+Sunhold	선홀드
+Alinor	알리노르
+Shimmerene	시머린
+Lillandril	릴란드릴
+Firsthold	퍼스트홀드
+Skywatch	스카이워치
+Cloudrest	클라우드레스트
+Sea Keep	시 킵
+Corgrad Wastes	코르그라드 웨이스츠
+Riverfield	리버필드
+Marnor Keep	마노르 킵
+Archen Grangrove	아르첸 그랜그로브
+Vulkhel Guard	벌크헬 가드
+Belport Run	벨포트 런
+West Guard	웨스트 가드
+Karnwasten Moor	카른웨이스턴 무어
+Wasten Coridale	웨이스턴 코리데일
+White Guard	화이트 가드
+Marbruk Brook	마브룩 브룩
+Graddun Spring	그라드던 스프링
+Ebon Stadmont	에본 스타드몬트
+Glenview	글렌뷰
+Holly Falls	홀리 폴스
+Rosefield	로즈필드
+Old Falls	올드 폴스
+Kings Haven	킹스 헤이븐
+Karndar Watch	카른다 워치
+Thorheim Guard	소르하임 가드
+Silsailen Point	실세일렌 포인트
+Silver Wood	실버 우드
+Riverwatch	리버워치
+# VALENWOOD
+Eldenroot	엘든루트
+Silvenar	실베나르
+Woodhearth	우드허스
+Falinesti	팔리네스티
+Greenheart	그린하트
+Arenthia	아렌시아
+Haven	헤이븐
+Southpoint	사우스포인트
+Thormar Keep	소르마 킵
+Vulkwasten Wood	벌크웨이스턴 우드
+Emperors Run	엠퍼러스 런
+Longvale	롱베일
+Longhaven	롱헤이븐
+Karthdar Square	카스다 스퀘어
+Wasten Brukbrook	웨이스턴 브룩브룩
+Eagle Vale	이글 베일
+Vullain Haven	벌레인 헤이븐
+Cori Silmoor	코리 실무어
+Marbruk Field	마브룩 필드
+Black Park	블랙 파크
+Meadow Run	메도 런
+Tarlain Heights	탈레인 하이츠
+Archen Cormount	아르첸 코르마운트
+Moonmont	문몬트
+Stone Fell	스톤 펠
+Ebon Ro	에본 로
+Lynpar March	린파 마치
+Stonesquare	스톤스퀘어
+Green Hall	그린 홀
+Heimdar City	하임다 시티
+Cormeir Spring	코르메이르 스프링
+# ELSWEYR
+Corinth	코린스
+Alabaster	앨러배스터
+Senchal	센찰
+Rimmen	림멘
+Torval	토르발
+Dune	듄
+Orcrest	오크레스트
+Riverhold	리버홀드
+Seaplace	시플레이스
+Meir Lynmount	메이르 린마운트
+Ein Meirvale	아인 메이르베일
+Greenhall	그린홀
+Brukreich Bridge	브룩라이히 브릿지
+Portneu View	포트노이 뷰
+Tenmar Forest	텐마 포레스트
+Darvulk Haven	다벌크 헤이븐
+Verkarth Hills	버카스 힐스
+Cori Darglade	코리 다글레이드
+Tardorn Wood	타돈 우드
+Kings Walk	킹스 워크
+Chasemoor	체이스무어
+Neumar Walk	노이마 워크
+Heimthor Mount	하임소르 마운트
+Helkarn Land	헬카른 랜드
+River Keep	리버 킵
+Valley Guard	밸리 가드
+Darkarn Place	다카른 플레이스
+Duncori Walk	던코리 워크
+Chasegrove	체이스그로브
+Black Heights	블랙 하이츠
+Markgran Brook	마크그란 브룩
+South Guard	사우스 가드
+# BLACK MARSH
+Stormhold	스톰홀드
+Thorn	손
+Helstrom	헬스트롬
+Gideon	기디언
+Soulrest	소울레스트
+Blackrose	블랙로즈
+Lilmoth	릴모스
+Archon	아콘
+Riverwalk	리버워크
+Tenmar Wall	텐마 월
+Greenglade	그린글레이드
+Greenspring	그린스프링
+Rockgrove	록그로브
+Moonmarch	문마치
+Seaspring	시스프링
+Rockpark	록파크
+Chasecreek	체이스크릭
+Alten Corimont	알텐 코리몬트
+Branchmont	브랜치몬트
+Rockguard	록가드
+Rockpoint	록포인트
+Alten Markmont	알텐 마크몬트
+Glenbridge	글렌브릿지
+Stonewastes	스톤웨이스츠
+Rockspring	록스프링
+Portdun Mont	포트던 몬트
+Branchgrove	브랜치그로브
+Seafalls	시폴스
+Longmont	롱몬트
+Alten Meirhall	알텐 메이르홀
+Chasepoint	체이스포인트
+# Fixed dungeons and special places (TEMPLATE translations use the same names)
+Crypt of Hearts	심장의 묘실
+Mines of Khuras	쿠라스 광산
+Fang Lair	송곳니 소굴
+Stonekeep	스톤킵
+Labyrinthian	래버린시안
+Fortress of Ice	얼음 요새
+Dagoth-Ur	다고스-우르
+Black Gate	검은 문
+Crystal Tower	수정 탑
+Temple of Mad God	광기의 신의 신전
+Elden Grove	엘든 숲
+Selene's Web	셀렌의 거미줄
+Halls of Colossus	거상의 전당
+Temple of Agamanus	아가마누스 신전
+Murkwood	머크우드
+Vaults of Gemin	제민의 금고
+Imperial Dungeons	제국 지하 감옥

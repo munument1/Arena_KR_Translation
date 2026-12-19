@@ -55,6 +55,9 @@ TEMPLE = {
 }
 
 
+DUNGEON_KIND = {"Mines": "광산", "Dungeon": "던전", "Cavern": "동굴", "Labyrinth": "미궁",
+                "Catacombs": "지하 묘지", "Hole": "굴", "Crypt": "묘실", "Fortress": "요새"}
+
 SHARED_WITH_ITEMS = {("Silver", "Dagger"), ("Silver", "Saber")}
 
 
@@ -73,6 +76,20 @@ def main(out):
     for p_en, (fmt, sufs) in TEMPLE.items():
         for s_en, s_ko in sufs.items():
             table["ko:%s %s" % (p_en, s_en)] = fmt.format(s_ko)
+    # Fixed world locations (cities, towns, villages, named dungeons): tools/tr/places.tsv.
+    import os
+    places = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tr", "places.tsv")
+    for line in open(places, encoding="utf-8"):
+        line = line.rstrip("\n")
+        if line and not line.startswith("#"):
+            en, ko = line.split("\t")
+            table["ko:" + en] = ko
+    # Procedural quest dungeons (ArenaQuestDungeonNameRuntimeV01): "<Kind> of <Name>", "<Name>'s <Kind>",
+    # "<Creature>'s Lair". The random name stays as generated.
+    for k_en, k_ko in DUNGEON_KIND.items():
+        table["kofmt:%s of {0}" % k_en] = "{0} %s" % k_ko
+        table["kofmt:{0}'s %s" % k_en] = "{0}의 %s" % k_ko
+    table["kofmt:{0}'s Lair"] = "{0}의 소굴"
     # Settlement-class words the game also draws on their own.
     table.update({"ko:City": "도시", "ko:Town": "마을", "ko:Village": "촌락", "ko:Settlement": "정착지"})
     with open(out, "w", encoding="utf-8") as f:

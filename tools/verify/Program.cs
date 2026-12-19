@@ -172,7 +172,9 @@ static class Checker
         {
             names++;
             string ko = matcher.Translate(en);
-            if (ko == null || Regex.IsMatch(ko, "[A-Za-z]{3,}") && !Regex.IsMatch(en, "^[A-Z][a-z]+'s "))
+            // Random proper names (shop owners, procedural dungeons) stay as generated; only the words around them must change.
+            bool randomName = kind == "dungeon" || Regex.IsMatch(en, "^[A-Z][a-z]+'s ");
+            if (ko == null || ko == en || (!randomName && Regex.IsMatch(ko, "[A-Za-z]{3,}")))
             {
                 namesBad++;
                 report.Add($"NAME_UNTRANSLATED\t{kind}\t{en}\t{ko}");
@@ -230,6 +232,20 @@ static class Checker
                 catch (TargetInvocationException) { continue; }
                 CheckName(family, (string)res.Invoke(null, new object[] { tpl, "Hadrach Belen", "city" }));
             }
+        }
+        if (args.Contains("--places"))
+        {
+            // One source_name per line (location registry dump); plus procedural quest dungeon shapes.
+            foreach (string pl in File.ReadAllLines(args[Array.IndexOf(args, "--places") + 1]).Where(l => l.Trim().Length > 0))
+            {
+                CheckName("place", pl.Trim());
+            }
+            foreach (string kind in new[] { "Mines", "Dungeon", "Cavern", "Labyrinth", "Catacombs", "Hole", "Crypt", "Fortress" })
+            {
+                CheckName("dungeon", kind + " of Vulkhar");
+                CheckName("dungeon", "Vulkhar's " + kind);
+            }
+            CheckName("dungeon", "Grimgor's Lair");
         }
         Console.WriteLine($"[3] composed names {names}: untranslated {namesBad}");
         if (reportPath != null)
