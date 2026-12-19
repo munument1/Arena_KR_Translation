@@ -8,3 +8,11 @@ for fn in sys.argv[1:]:
     if n != s:
         open(fn, "w", encoding="utf-8", newline="\n").write(n)
         print(fn, sum(1 for _ in rx.finditer(s)))
+# copula after a token: %n이라고 -> %n(이)라고, %n이오 -> %n(이)오 ...
+cop = re.compile(r"(?!%di)(%[a-z]+\d?)이(라고|라는|라|야|에요|오|로군|군요|군|지|었|란|나)")
+for fn in sys.argv[1:]:
+    s = open(fn, encoding="utf-8").read()
+    n = cop.sub(lambda m: m.group(1) + "(이)" + m.group(2), s)
+    if n != s:
+        open(fn, "w", encoding="utf-8", newline="\n").write(n)
+        print(fn, "copula", len(cop.findall(s)))
