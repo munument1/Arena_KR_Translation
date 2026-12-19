@@ -44,12 +44,12 @@ def main(worklist, tr_dir, out):
     src_dir = os.path.dirname(worklist)
     for fn in sorted(glob.glob(os.path.join(src_dir, "src_*.tsv"))):
         name = os.path.basename(fn)
-        trf = os.path.join(tr_dir, name)
-        if not os.path.exists(trf):
+        trfs = sorted(set(glob.glob(os.path.join(tr_dir, name)) + glob.glob(os.path.join(tr_dir, name[:-4] + "_*.tsv"))))
+        if not trfs:
             continue
         tok = re.compile(r"%%|%[0-9a-f]" if name == "src_spellmkr.tsv" else r"%%|%[a-z]+\d?")
         en_by_id = dict(l.rstrip("\n").split("\t", 1) for l in open(fn, encoding="utf-8") if "\t" in l)
-        for n, line in enumerate(open(trf, encoding="utf-8"), 1):
+        for trf, n, line in ((t, n, l) for t in trfs for n, l in enumerate(open(t, encoding="utf-8"), 1)):
             line = line.rstrip("\n")
             if not line or line.startswith("#"):
                 continue
