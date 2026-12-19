@@ -33,3 +33,68 @@ Work for {0}	{0}의 일
 {0}'s Lair	{0}의 소굴
 Terrain changed. {0} selection(s) remain.	지형이 바뀌었다. 남은 선택: {0}
 of {0} in the year 3E {1}	제3시대 {1}년 {0}
+# Item, combat and inspection messages assembled in code
+{0} taken.	{0}을(를) 집었다.
+{0} equipped.	{0}을(를) 장비했다.
+{0} unequipped.	{0}의 장비를 풀었다.
+{0} dropped.	{0}을(를) 버렸다.
+{0} used.	{0}을(를) 사용했다.
+{0} is exhausted.	{0}은(는) 다 떨어졌다.
+{0} strikes you.	{0}이(가) 그대를 공격했다.
+You gain {0} experience.	경험치 {0}을(를) 얻었다.
+You see a {0}...	{0}이(가) 보인다...
+You see an {0}...	{0}이(가) 보인다...
+You see {0}.	{0}이(가) 보인다.
+You see water...	물이 보인다...
+Your {0} does not need any repairing.	그대의 {0}은(는) 수리할 필요가 없다.
+{0} added to favorites.	{0}을(를) 즐겨찾기에 추가했다.
+{0} removed from favorites.	{0}을(를) 즐겨찾기에서 뺐다.
+Condition: {0}	상태: {0}
+Damage: {0} - {1}	피해: {0} - {1}
+Weight: {0}	무게: {0}
+-{0} to AR	방어 -{0}
+Damage: {0} - {1}   Weight: {2}	피해: {0} - {1}   무게: {2}
+-{0} to AR   Weight: {1}	방어 -{0}   무게: {1}
+{0} charge(s) left	{0}회 남음
+1 use left	1회 남음
+Delete spell\n{0}\nfrom your spellbook?	주문서에서\n{0}\n주문을 지울까?
+{0} is already assigned. Choose how to resolve it.	{0}은(는) 이미 지정되어 있습니다. 처리 방법을 고르세요.
+Broken	망가짐
+Useless	쓸모없음
+Battered	너덜너덜함
+Worn	낡음
+Slightly Used	약간 사용함
+New/perfect	새것
+Rat	쥐
+Goblin	고블린
+Lizard Man	리자드맨
+Lizard man	리자드맨
+Wolf	늑대
+Snow Wolf	눈늑대
+Snow wolf	눈늑대
+Orc	오크
+Skeleton	스켈레톤
+Minotaur	미노타우로스
+Spider	거미
+Ghoul	구울
+Hell Hound	헬하운드
+Hell hound	헬하운드
+Ghost	유령
+Zombie	좀비
+Troll	트롤
+Wraith	레이스
+Homonculus	호문쿨루스
+Ice Golem	얼음 골렘
+Ice golem	얼음 골렘
+Stone Golem	돌 골렘
+Stone golem	돌 골렘
+Iron Golem	철 골렘
+Iron golem	철 골렘
+Fire Daemon	화염 데이드라
+Fire daemon	화염 데이드라
+Medusa	메두사
+Vampire	뱀파이어
+Lich	리치
+Jagar Tharn	제거 탄
+Jagar tharn	제거 탄
+Your foe	그대의 적

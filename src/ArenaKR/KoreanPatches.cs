@@ -110,6 +110,18 @@ namespace ArenaKR
                 harmony.Patch(m, prefix: translate);
                 count++;
             }
+            // Menus prepared in advance (inventory / equipment, spellbook, paper doll) decode their PNG bytes
+            // here instead of going through LoadPngLocked.
+            Type uiResources = AccessTools.TypeByName("TesArenaRemake.UnityPrototype.GameStart.ArenaClassicUiResourcesV01");
+            MethodInfo prepared = uiResources == null ? null : AccessTools.Method(uiResources, "DecodePreparedMenuFrame");
+            if (prepared != null)
+            {
+                harmony.Patch(prepared, prefix: new HarmonyMethod(typeof(KoreanPatches), nameof(PreparedMenuPrefix)));
+            }
+            else
+            {
+                ModEntry.Log("DecodePreparedMenuFrame not found; prepared menu images stay English");
+            }
             // Cinematic subtitles (Ria's vision, quest scenes, death text) are paged 60 characters x 3 lines from
             // the whole speech; page the Korean text by pixel width instead.
             MethodInfo pages = AccessTools.Method(renderer, "SourceCinematicSubtitlePages");
@@ -157,6 +169,31 @@ namespace ArenaKR
                 return cached;
             }
             string result = Patterns.Matcher != null ? Patterns.Matcher.Translate(text) : LookupLiteral(text);
+            if (result == null && text.IndexOf('\n') >= 0)
+            {
+                // Message logs and status boxes stack several messages, one per line: translate line by line.
+                string[] parts = text.Split('\n');
+                bool any = false;
+                for (int i = 0; i < parts.Length; i++)
+                {
+                    string line = parts[i].TrimEnd('\r');
+                    string t = line.Length == 0 ? null
+                        : Patterns.Matcher != null ? Patterns.Matcher.Translate(line) : LookupLiteral(line);
+                    if (t != null)
+                    {
+                        parts[i] = t;
+                        any = true;
+                    }
+                    else if (line.Length > 0 && !HasHangul(line) && !producedTranslations.Contains(line))
+                    {
+                        Untranslated.Record(line);
+                    }
+                }
+                if (any)
+                {
+                    result = string.Join("\n", parts);
+                }
+            }
             if (result == null)
             {
                 result = text;
@@ -181,6 +218,19 @@ namespace ArenaKR
         {
             string ko = ArenaModRuntimeHostV01.Active.GetUiString(TranslationPrefix + text, null);
             return string.IsNullOrEmpty(ko) ? null : ko;
+        }
+
+        private static void PreparedMenuPrefix(string source, int index, ref byte[] png)
+        {
+            string name = index == 0 ? source.ToUpperInvariant() : source.ToUpperInvariant() + "_" + index.ToString("000");
+            if (loggedImages.Add("menu:" + name))
+            {
+                ModEntry.Log($"menu image {name}");
+            }
+            if (ArenaModRuntimeHostV01.Active.TryGetAssetOverrideBytes(ArenaModDomainV01.Textures, name, out byte[] bytes, out _))
+            {
+                png = bytes;
+            }
         }
 
         private static bool SubtitlePagesPrefix(ArenaClassicGameStartRendererV01 __instance, ref string text,

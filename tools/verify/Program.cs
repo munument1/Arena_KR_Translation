@@ -48,6 +48,44 @@ static class Checker
             Console.WriteLine($"unpacked {module.Length} bytes -> {args[2]}");
             return 0;
         }
+        if (args[0] == "--inf")
+        {
+            // Dump the text records of every dungeon .INF (GLOBAL.BSA + loose files) with the game's own parser.
+            // Output: file \t label \t kind \t field \t text (\n escaped). Local scratch only.
+            string arena = args[1], outFile = args[2];
+            var bsa = TesArenaRemake.Foundation.BsaArchive.Load(Path.Combine(arena, "GLOBAL.BSA"));
+            Type rt = typeof(TesArenaRemake.Foundation.BsaArchive).Assembly.GetType("TesArenaRemake.Foundation.GameStart.ArenaInProcessNarrativeRuntimeV01", true);
+            var parse = rt.GetMethod("ParseInf", Any);
+            var infNames = bsa.EnumerateEntries().Select(e => e.Name).Where(n => n.EndsWith(".INF", StringComparison.OrdinalIgnoreCase))
+                .Concat(Directory.GetFiles(arena, "*.INF").Select(Path.GetFileName)).Distinct(StringComparer.OrdinalIgnoreCase).OrderBy(n => n).ToList();
+            var lines = new List<string>();
+            int files = 0, infFailed = 0;
+            foreach (string n in infNames)
+            {
+                byte[] bytes = File.Exists(Path.Combine(arena, n)) ? File.ReadAllBytes(Path.Combine(arena, n)) : bsa.TryRead(n, out var b) ? b.Bytes : null;
+                if (bytes == null) { infFailed++; continue; }
+                System.Collections.IEnumerable recs;
+                try { recs = (System.Collections.IEnumerable)parse.Invoke(null, new object[] { bytes, n }); }
+                catch (Exception ex) { infFailed++; Console.WriteLine("fail " + n + ": " + (ex.InnerException ?? ex).Message); continue; }
+                files++;
+                foreach (object r in recs)
+                {
+                    Type t = r.GetType();
+                    string Get(string f) => t.GetProperty(f)?.GetValue(r) as string ?? "";
+                    string label = t.GetProperty("Label").GetValue(r).ToString(), kind = Get("TriggerKind");
+                    foreach (string f in new[] { "Text", "CorrectResponse", "WrongResponse" })
+                    {
+                        string v = Get(f);
+                        if (v.Length > 0) lines.Add(string.Join("\t", n, label, kind, f, v.Replace("\r", "").Replace("\n", "\\n")));
+                    }
+                    if (t.GetProperty("AcceptedAnswers")?.GetValue(r) is IEnumerable<string> ans && ans.Any())
+                        lines.Add(string.Join("\t", n, label, kind, "AcceptedAnswers", string.Join("|", ans)));
+                }
+            }
+            File.WriteAllLines(outFile, lines);
+            Console.WriteLine($"inf files {files}, infFailed {infFailed}, records {lines.Count}");
+            return 0;
+        }
         if (args[0] == "--ui-exact")
         {
             // Reproduce the game's own UI PNGs (same palette and transparency choice, checked against the routing
