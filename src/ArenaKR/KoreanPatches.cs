@@ -31,7 +31,7 @@ namespace ArenaKR
             textArgIndex.Clear();
             imageCache.Clear();
             producedTranslations.Clear();
-            Patterns.Load();
+            Patterns.Load(LookupLiteral);
             Untranslated.Open();
 
             harmony = new Harmony(HarmonyId);
@@ -112,7 +112,7 @@ namespace ArenaKR
             {
                 return cached;
             }
-            string result = LookupLiteral(text) ?? Patterns.TryTranslate(text, s => LookupLiteral(s) ?? s);
+            string result = Patterns.Matcher != null ? Patterns.Matcher.Translate(text) : LookupLiteral(text);
             if (result == null)
             {
                 result = text;

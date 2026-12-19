@@ -1,0 +1,16 @@
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\bin\Release\net8.0\Verify.exe
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\bin\Release\net8.0\Verify.deps.json
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\bin\Release\net8.0\Verify.runtimeconfig.json
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\bin\Release\net8.0\Verify.dll
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\bin\Release\net8.0\Verify.pdb
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\obj\Release\net8.0\Verify.csproj.AssemblyReference.cache
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\obj\Release\net8.0\Verify.GeneratedMSBuildEditorConfig.editorconfig
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\obj\Release\net8.0\Verify.AssemblyInfoInputs.cache
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\obj\Release\net8.0\Verify.AssemblyInfo.cs
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\obj\Release\net8.0\Verify.csproj.CoreCompileInputs.cache
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\obj\Release\net8.0\Verify.sourcelink.json
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\obj\Release\net8.0\Verify.dll
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\obj\Release\net8.0\refint\Verify.dll
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\obj\Release\net8.0\Verify.pdb
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\obj\Release\net8.0\Verify.genruntimeconfig.cache
+D:\Codex_Trans\game\ArenaRebuilt-KR\tools\verify\obj\Release\net8.0\ref\Verify.dll

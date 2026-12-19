@@ -15,14 +15,11 @@ namespace ArenaKR
     /// </summary>
     internal static class Patterns
     {
-        private const string Prefix = "kofmt:";
-        private static readonly List<(Regex Match, string Template)> entries = new List<(Regex, string)>();
+        public static TextMatcher Matcher { get; private set; }
 
-        public static int Count => entries.Count;
-
-        public static void Load()
+        public static void Load(Func<string, string> literalLookup)
         {
-            entries.Clear();
+            Matcher = new TextMatcher(literalLookup);
             // The host exposes lookups only by key; read its override table to enumerate pattern keys.
             var table = AccessTools.Field(typeof(ArenaModRuntimeHostV01), "uiStringOverrides")
                 ?.GetValue(ArenaModRuntimeHostV01.Active) as IDictionary<string, string>;
@@ -31,56 +28,8 @@ namespace ArenaKR
                 ModEntry.Log("pattern table unavailable (uiStringOverrides not found)");
                 return;
             }
-            foreach (KeyValuePair<string, string> kv in table)
-            {
-                if (!kv.Key.StartsWith(Prefix, StringComparison.Ordinal) || string.IsNullOrEmpty(kv.Value))
-                {
-                    continue;
-                }
-                try
-                {
-                    entries.Add((Compile(kv.Key.Substring(Prefix.Length)), kv.Value));
-                }
-                catch (Exception ex)
-                {
-                    ModEntry.Log($"bad pattern '{kv.Key}': {ex.Message}");
-                }
-            }
-            // Longer (more specific) templates first.
-            entries.Sort((a, b) => b.Match.ToString().Length.CompareTo(a.Match.ToString().Length));
-            ModEntry.Log($"loaded {entries.Count} text patterns");
-        }
-
-        private static Regex Compile(string template)
-        {
-            var sb = new StringBuilder("^");
-            int i = 0;
-            foreach (Match hole in Regex.Matches(template, @"\{(\d+)\}"))
-            {
-                sb.Append(Regex.Escape(template.Substring(i, hole.Index - i)));
-                sb.Append("(?<h").Append(hole.Groups[1].Value).Append(">.+?)");
-                i = hole.Index + hole.Length;
-            }
-            sb.Append(Regex.Escape(template.Substring(i))).Append('$');
-            return new Regex(sb.ToString(), RegexOptions.Singleline | RegexOptions.CultureInvariant);
-        }
-
-        public static string TryTranslate(string text, Func<string, string> translateHole)
-        {
-            foreach ((Regex match, string template) in entries)
-            {
-                Match m = match.Match(text);
-                if (!m.Success)
-                {
-                    continue;
-                }
-                return Regex.Replace(template, @"\{(\d+)\}", h =>
-                {
-                    Group g = m.Groups["h" + h.Groups[1].Value];
-                    return g.Success ? translateHole(g.Value) : h.Value;
-                });
-            }
-            return null;
+            Matcher.AddPatterns(table, ModEntry.Log);
+            ModEntry.Log($"loaded {Matcher.PatternCount} text patterns");
         }
     }
 

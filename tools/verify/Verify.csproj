@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Offline translation checker: runs the game's own TEMPLATE parsers and dialogue resolver, then the
+       mod's TextMatcher, and reports text that would stay English. Needs the game installed (not shipped). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GameManaged>C:\Users\seung\Desktop\Arena-Rebuilt-1.0\Arena Rebuilt Game_Data\Managed</GameManaged>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\ArenaKR\TextMatcher.cs" Link="TextMatcher.cs" />
+    <Reference Include="TesArenaRemake.Foundation"><HintPath>$(GameManaged)\TesArenaRemake.Foundation.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
