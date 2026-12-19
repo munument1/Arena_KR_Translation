@@ -133,6 +133,20 @@ namespace ArenaKR
                     harmony.Patch(m, prefix: new HarmonyMethod(typeof(KoreanPatches), nameof(WrappedPrefix)) { priority = Priority.Low });
                 }
             }
+            // Inventory / loot lines: "*" or " " + item name + " x2" + " 581/600" + " Ch 3". Translate the name only.
+            Type shell = AccessTools.TypeByName("TesArenaRemake.UnityPrototype.GameStart.ArenaGameStartShellV01");
+            foreach (string lineMethod in new[] { "CanonicalItemLine", "SourceLootItemLine" })
+            {
+                MethodInfo m = shell == null ? null : AccessTools.Method(shell, lineMethod);
+                if (m != null)
+                {
+                    harmony.Patch(m, postfix: new HarmonyMethod(typeof(KoreanPatches), nameof(ItemLinePostfix)));
+                }
+                else
+                {
+                    ModEntry.Log(lineMethod + " not found; inventory lines stay English");
+                }
+            }
             MethodInfo descPages = AccessTools.Method(renderer, "SourceDescriptiveTextPages");
             if (descPages != null)
             {
@@ -247,6 +261,32 @@ namespace ArenaKR
             {
                 png = bytes;
             }
+        }
+
+        private static readonly System.Text.RegularExpressions.Regex ItemLineParts =
+            new System.Text.RegularExpressions.Regex(@"^([* ]?)(.+?)((?: x\d+)?(?: \d+/\d+)?(?: Ch \d+)?(?: \(\d+\))?)$",
+                System.Text.RegularExpressions.RegexOptions.CultureInvariant);
+
+        private static void ItemLinePostfix(ref string __result)
+        {
+            if (string.IsNullOrEmpty(__result) || HasHangul(__result))
+            {
+                return;
+            }
+            var m = ItemLineParts.Match(__result);
+            if (!m.Success)
+            {
+                return;
+            }
+            string name = m.Groups[2].Value;
+            string ko = Translate(name);
+            if (ko == name)
+            {
+                return;
+            }
+            string tail = m.Groups[3].Value.Replace(" Ch ", " 충전 ");
+            __result = m.Groups[1].Value + ko + tail;
+            producedTranslations.Add(__result);
         }
 
         /// <summary>Line step for Korean text: the Hangul cell plus the shadow row plus one blank row.</summary>
