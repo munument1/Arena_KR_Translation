@@ -38,7 +38,7 @@ py -3 -I -X utf8 tools/apply_tr.py extract/worklist.txt tools/tr package/ui/ko_u
 ```
 
 ## 라이선스
-- 이 저장소의 코드와 번역: 저장소 소유자에게 문의.
+- 이 저장소의 코드와 한국어 번역: [MIT](LICENSE).
 - 갈무리 폰트: SIL Open Font License 1.1 (Lee Minseo) — `package/LICENSE-Galmuri-OFL.txt`.
 - Harmony: MIT.
 - Arena Rebuilt 및 The Elder Scrolls: Arena 의 저작권은 각 권리자에게 있습니다. 이 저장소는 게임 파일이나 디컴파일 코드를 포함하지 않습니다.
