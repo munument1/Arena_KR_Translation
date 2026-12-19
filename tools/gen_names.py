@@ -55,10 +55,15 @@ TEMPLE = {
 }
 
 
+SHARED_WITH_ITEMS = {("Silver", "Dagger"), ("Silver", "Saber")}
+
+
 def main(out):
     table = {}
     for p_en, p_ko in TAVERN_PREFIX.items():
         for s_en, s_ko in {**TAVERN_LAND, **TAVERN_SEA}.items():
+            if (p_en, s_en) in SHARED_WITH_ITEMS:
+                continue  # same English as an item name; the item translation (ko_items.json) is used
             table["ko:%s %s" % (p_en, s_en)] = "%s %s" % (p_ko, s_ko)
     for p_en, p_ko in EQUIP_PREFIX.items():
         for s_en, s_ko in EQUIP_SUFFIX.items():

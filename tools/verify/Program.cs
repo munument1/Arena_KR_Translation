@@ -39,6 +39,16 @@ static class Checker
             Console.WriteLine($"unpacked {module.Length} bytes -> {args[2]}");
             return 0;
         }
+        if (args[0] == "--items")
+        {
+            // Item definition registry exactly as the game builds it from the unpacked ACD module.
+            byte[] module = File.ReadAllBytes(args[1]);
+            Type t = typeof(ArenaCitizenDialogueResolverV01).Assembly.GetType("TesArenaRemake.Foundation.GameStart.ArenaInProcessRegistryContentProviderV01", true);
+            var bytes = (byte[])t.GetMethod("BuildItemDefinitionRegistry", Any).Invoke(null, new object[] { module });
+            File.WriteAllBytes(args[2], bytes);
+            Console.WriteLine($"item registry {bytes.Length} bytes -> {args[2]}");
+            return 0;
+        }
         string dataDir = args[0];
         var jsons = args.Skip(1).TakeWhile(a => !a.StartsWith("--")).ToList();
         int ri = Array.IndexOf(args, "--report");
@@ -156,16 +166,82 @@ static class Checker
         }
         Console.WriteLine($"[2] resolved {total} templated paragraphs: ok {ok}, stays English {english}, matched another paragraph's pattern {wrong}, resolver failed {failed}");
         Console.WriteLine($"    english fragments left inside Korean: {report.Count(r => r.StartsWith("ENGLISH_INSIDE"))}");
+        // [3] Composed names, built from the game's own word lists.
+        int names = 0, namesBad = 0;
+        void CheckName(string kind, string en)
+        {
+            names++;
+            string ko = matcher.Translate(en);
+            if (ko == null || Regex.IsMatch(ko, "[A-Za-z]{3,}") && !Regex.IsMatch(en, "^[A-Z][a-z]+'s "))
+            {
+                namesBad++;
+                report.Add($"NAME_UNTRANSLATED\t{kind}\t{en}\t{ko}");
+            }
+        }
+        Type pres = foundation.GetType("TesArenaRemake.Foundation.ItemRuntime.ArenaSourceItemPresentationV01", true);
+        string[] F(Type t, string n) => (string[])t.GetField(n, Any).GetValue(null);
+        var materials = F(pres, "MaterialNames");
+        var suffixes = ((string[][])pres.GetField("ChargedEffectSuffixes", Any).GetValue(null)).SelectMany(x => x)
+            .Concat(F(pres, "ConstantEffectSuffixes")).Concat(F(pres, "WeaponEffectSuffixes")).Concat(F(pres, "AlternateEffectSuffixes")).Distinct().ToList();
+        var bases = new List<(string Name, int Category, bool Artifact)>();
+        if (args.Contains("--items-json"))
+        {
+            using var doc = JsonDocument.Parse(File.ReadAllText(args[Array.IndexOf(args, "--items-json") + 1]));
+            foreach (var r in doc.RootElement.GetProperty("records").EnumerateArray())
+            {
+                var q = r.GetProperty("magical_quality_reference");
+                bases.Add((r.GetProperty("source_name").GetString(), r.GetProperty("original_category").GetInt32(),
+                    q.ValueKind == JsonValueKind.String && q.GetString() == "ARENA_ARTIFACT_REGISTRY_V01"));
+            }
+        }
+        foreach (var (b, cat, artifact) in bases.Distinct())
+        {
+            CheckName("item", b);
+            bool equipment = cat == 0 || cat == 1;        // armor, weapons: material quality applies
+            bool enchantable = equipment || (cat == 2 && !artifact);
+            if (equipment)
+            {
+                foreach (string m in materials)
+                {
+                    CheckName("item", m + " " + b);
+                    CheckName("item", m + " " + b + " " + suffixes[(m.Length + b.Length) % suffixes.Count]);
+                }
+            }
+            if (enchantable)
+            {
+                foreach (string sfx in suffixes)
+                {
+                    CheckName("item", b + " " + sfx);
+                }
+            }
+        }
+        Type bn = foundation.GetType("TesArenaRemake.Foundation.ArenaSettlementBuildingNameAuthorityV01", true);
+        var fmt = bn.GetMethod("FormatTemplate", Any);
+        var res = bn.GetMethod("ResolveDisplayName", Any);
+        foreach (var (family, n1, n2) in new[] { ("TAVERN", 23, 23), ("EQUIP", 20, 10), ("TEMPLE", 3, 10) })
+        {
+            foreach (int sel in new[] { 0, 3 }) // maritime / land location selectors
+            foreach (string cls in new[] { "CITYSTATE", "TOWN", "VILLAGE" })
+            for (int a = 0; a < n1; a++)
+            for (int b = 0; b < n2; b++)
+            {
+                string tpl;
+                try { tpl = (string)fmt.Invoke(null, new object[] { family, a, b, sel, cls }); }
+                catch (TargetInvocationException) { continue; }
+                CheckName(family, (string)res.Invoke(null, new object[] { tpl, "Hadrach Belen", "city" }));
+            }
+        }
+        Console.WriteLine($"[3] composed names {names}: untranslated {namesBad}");
         if (reportPath != null)
         {
             File.WriteAllLines(reportPath, report);
             Console.WriteLine($"report -> {reportPath}");
         }
-        foreach (string r in report.Where(r => !r.StartsWith("ENGLISH_INSIDE")).Take(25))
+        foreach (string r in report.Where(r => !r.StartsWith("ENGLISH_INSIDE")).Take(40))
         {
             Console.WriteLine("  " + (r.Length > 240 ? r.Substring(0, 240) + "…" : r));
         }
-        return english + wrong + keyMissing + failed == 0 ? 0 : 1;
+        return english + wrong + keyMissing + failed + namesBad == 0 ? 0 : 1;
     }
 
     static string Id(string sec, int i) => $"t{sec}_{i:D2}";
