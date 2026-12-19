@@ -103,7 +103,7 @@ namespace ArenaKR
             foreach (Match hole in Regex.Matches(template, @"\{(\d+)\}"))
             {
                 sb.Append(Regex.Escape(template.Substring(i, hole.Index - i)));
-                sb.Append("(?<h").Append(hole.Groups[1].Value).Append(">.+?)");
+                sb.Append("(?<h").Append(hole.Groups[1].Value).Append(">[^\\n]+?)");
                 i = hole.Index + hole.Length;
             }
             sb.Append(Regex.Escape(template.Substring(i))).Append('$');
