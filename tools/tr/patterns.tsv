@@ -101,3 +101,32 @@ Your foe	그대의 적
 # Remake's placeholder title for the starting dungeon (the original's Imperial Dungeons)
 Arena Starting Dungeon	제국 지하 감옥
 Arena Starting Dungeon - Runtime V01	제국 지하 감옥
+# Rest, save slots
+{0} hours passed...	{0}시간이 지났다...
+{0}. Empty	{0}. 비어 있음
+# "You see a ..." inspection names (title-cased semantic ids)
+Container	상자
+Chest	궤짝
+Citizen	시민
+Person	사람
+Creature	생물
+Item	물건
+Quest Item	퀘스트 물건
+Object	물체
+Passage	통로
+Building	건물
+House	집
+Noble House	귀족의 저택
+Palace	궁전
+Tavern	선술집
+Temple	신전
+Equipment Store	장비 상점
+Mages Guild	마법사 길드
+Innkeeper	여관 주인
+Priest	사제
+Smith	대장장이
+Mage	마법사
+Lock	자물쇠
+Switch	스위치
+Trap	함정
+Hazard	위험물

@@ -53,6 +53,10 @@ def main(out):
     for m_en, m_ko in MATERIAL.items():
         for en, ko in bases.items():
             table["ko:%s %s" % (m_en, en)] = "%s %s" % (m_ko, ko)
+    for m_en, m_ko in MATERIAL.items():  # jewelry also carries a material: "Elven Torc"
+        for en, ko in OTHER.items():
+            if en not in ("Gold", "Ruby Key", "Mark", "Crystal"):
+                table["ko:%s %s" % (m_en, en)] = "%s %s" % (m_ko, ko)
     for e_en, e_ko in EFFECT.items():
         table["kofmt:{0} of %s" % e_en] = "%s의 {0}" % e_ko
     with open(out, "w", encoding="utf-8") as f:

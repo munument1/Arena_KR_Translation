@@ -147,6 +147,13 @@ namespace ArenaKR
                     ModEntry.Log(lineMethod + " not found; inventory lines stay English");
                 }
             }
+            // Loading captions get animated dots appended before drawing; translate the caption first.
+            Type loading = AccessTools.TypeByName("TesArenaRemake.UnityPrototype.GameStart.ArenaLoadingPresentationV01");
+            MethodInfo loadingDraw = loading == null ? null : AccessTools.Method(loading, "Draw", new[] { typeof(string) });
+            if (loadingDraw != null)
+            {
+                harmony.Patch(loadingDraw, prefix: new HarmonyMethod(typeof(KoreanPatches), nameof(CaptionPrefix)));
+            }
             MethodInfo descPages = AccessTools.Method(renderer, "SourceDescriptiveTextPages");
             if (descPages != null)
             {
@@ -266,6 +273,14 @@ namespace ArenaKR
         private static readonly System.Text.RegularExpressions.Regex ItemLineParts =
             new System.Text.RegularExpressions.Regex(@"^([* ]?)(.+?)((?: x\d+)?(?: \d+/\d+)?(?: Ch \d+)?(?: \(\d+\))?)$",
                 System.Text.RegularExpressions.RegexOptions.CultureInvariant);
+
+        private static void CaptionPrefix(ref string caption)
+        {
+            if (!string.IsNullOrEmpty(caption) && !HasHangul(caption))
+            {
+                caption = Translate(caption);
+            }
+        }
 
         private static void ItemLinePostfix(ref string __result)
         {
