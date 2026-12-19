@@ -28,6 +28,15 @@ static class Checker
     static readonly Regex InlineRecord = new Regex(@"^#[0-9]{4}[a-z]?\s+", RegexOptions.IgnoreCase);
     static readonly Regex Hangul = new Regex(@"[\uAC00-\uD7A3]");
 
+    /// <summary>Override name of a classic UI route key: MENU, OUTPROV_002 (frame), ... Same rule as the mod.</summary>
+    static string OverrideName(string key)
+    {
+        string leaf = Path.GetFileNameWithoutExtension(key);
+        string name = leaf.Split(new[] { "__" }, StringSplitOptions.None)[0];
+        var fm = Regex.Match(leaf, @"__frame_(\d+)$");
+        return fm.Success ? name + "_" + fm.Groups[1].Value : name;
+    }
+
     public static int Run(string[] args)
     {
         if (args[0] == "--unpack-acd")
@@ -37,6 +46,122 @@ static class Checker
             byte[] module = TesArenaRemake.Foundation.PkliteExecutableUnpacker.Unpack(packed).DecompressedBytes.ToArray();
             File.WriteAllBytes(args[2], module);
             Console.WriteLine($"unpacked {module.Length} bytes -> {args[2]}");
+            return 0;
+        }
+        if (args[0] == "--ui-exact")
+        {
+            // Reproduce the game's own UI PNGs (same palette and transparency choice, checked against the routing
+            // index's normalized RGBA hash). Writes <OverrideName>.rgba + .txt (w h) to a local scratch folder; the
+            // Korean image script edits these. Never commit or ship the extracted originals.
+            string arena = args[1], index = args[2], outDir = args[3];
+            var only = new HashSet<string>(args.Skip(4), StringComparer.OrdinalIgnoreCase);
+            Directory.CreateDirectory(outDir);
+            var bsa = TesArenaRemake.Foundation.BsaArchive.Load(Path.Combine(arena, "GLOBAL.BSA"));
+            Type prov = typeof(TesArenaRemake.Foundation.ArenaRuntimeVisualCodecsV01).Assembly.GetType("TesArenaRemake.Foundation.ArenaRuntimeVisualContentProviderV01", true);
+            var shared = (IReadOnlyDictionary<string, string>)prov.GetField("SharedEmbeddedPalettes", Any).GetValue(null);
+            var charPrefixes = (string[])prov.GetField("CharacterPalettePrefixes", Any).GetValue(null);
+            var expand = prov.GetMethod("ExpandLegacyVgaDacPalette", Any);
+            var compose = prov.GetMethod("ComposeRgba", Any);
+            var transp = prov.GetMethod("TransparencyCandidates", Any);
+            var frameIx = prov.GetMethod("ResolveFrameIndex", Any);
+            byte[] Read(string m) => bsa.TryRead(m, out var b) ? b.Bytes : File.Exists(Path.Combine(arena, m)) ? File.ReadAllBytes(Path.Combine(arena, m)) : null;
+            using var doc = JsonDocument.Parse(File.ReadAllBytes(index));
+            int okImg = 0, bad = 0;
+            foreach (var a in doc.RootElement.GetProperty("assets").EnumerateObject())
+            {
+                if (!a.Name.Contains("ArenaClassicUI/") || !a.Name.EndsWith(".png")) continue;
+                string name = OverrideName(a.Name);
+                if (only.Count > 0 && !only.Contains(name) && !only.Contains(name.Split('_')[0])) continue;
+                var members = a.Value.GetProperty("source_members").EnumerateArray().Select(x => x.GetString().Split('#').Last()).ToList();
+                if (members.Count != 1) continue;
+                string member = members[0];
+                byte[] bytes = Read(member);
+                if (bytes == null) continue;
+                var m2 = Regex.Match(a.Value.GetProperty("normalization_rules")[0].GetString(), @"(\d+)x(\d+)");
+                if (!m2.Success) continue;
+                int w = int.Parse(m2.Groups[1].Value), h = int.Parse(m2.Groups[2].Value);
+                string want = a.Value.GetProperty("normalized_hashes")[0].GetString();
+                try
+                {
+                    var src = TesArenaRemake.Foundation.ArenaRuntimeVisualCodecsV01.Decode(member, bytes);
+                    int fi = (int)frameIx.Invoke(null, new object[] { a.Name, src.Format, src.Frames.Count });
+                    var fr = src.Frames[fi];
+                    var pals = new List<byte[]>();
+                    if (fr.PaletteRgb != null && fr.PaletteRgb.Length == 768) pals.Add(fr.PaletteRgb);
+                    if (shared.TryGetValue(src.SourceMember, out string sp) && Read(sp) is byte[] spb)
+                    {
+                        var p = TesArenaRemake.Foundation.ArenaRuntimeVisualCodecsV01.Decode(sp, spb).Frames.FirstOrDefault(f => f.PaletteRgb?.Length == 768)?.PaletteRgb;
+                        if (p != null) pals.Add(p);
+                    }
+                    bool charFirst = charPrefixes.Any(pr => src.SourceMember.StartsWith(pr, StringComparison.OrdinalIgnoreCase));
+                    foreach (string col in charFirst ? new[] { "CHARSHT.COL", "PAL.COL" } : new[] { "PAL.COL", "CHARSHT.COL" })
+                    {
+                        byte[] cp = TesArenaRemake.Foundation.ArenaRuntimeVisualCodecsV01.DecodeColPalette(Read(col));
+                        pals.Add(cp);
+                        pals.Add((byte[])expand.Invoke(null, new object[] { cp }));
+                    }
+                    byte[] found = null;
+                    foreach (var pal in pals)
+                    foreach (bool t in (IEnumerable<bool>)transp.Invoke(null, new object[] { a.Name, fr.DefaultIndexZeroTransparent }))
+                    {
+                        if (found != null) break;
+                        var rgba = (byte[])compose.Invoke(null, new object[] { fr, pal, w, h, a.Name, t });
+                        if (TesArenaRemake.Foundation.ArenaRuntimeVisualContentProviderV01.ComputeNormalizedRgbaHash(w, h, rgba) == want) found = rgba;
+                    }
+                    if (found == null) { bad++; Console.WriteLine("hash mismatch " + name); continue; }
+                    File.WriteAllBytes(Path.Combine(outDir, name + ".rgba"), found);
+                    File.WriteAllText(Path.Combine(outDir, name + ".txt"), $"{w} {h}");
+                    okImg++;
+                }
+                catch (Exception e) { bad++; Console.WriteLine($"fail {name}: {e.GetBaseException().Message}"); }
+            }
+            Console.WriteLine($"exact UI images {okImg}, failed {bad} -> {outDir}");
+            return bad == 0 ? 0 : 1;
+        }
+        if (args[0] == "--ui-images")
+        {
+            // Render the original UI images (GLOBAL.BSA) with the game's own decoder, to find text that needs a
+            // Korean image. Output stays local (scratch); never ship or commit these files.
+            string arena = args[1], index = args[2], outDir = args[3];
+            Directory.CreateDirectory(outDir);
+            var bsa = TesArenaRemake.Foundation.BsaArchive.Load(Path.Combine(arena, "GLOBAL.BSA"));
+            byte[] defaultPal = TesArenaRemake.Foundation.ArenaRuntimeVisualCodecsV01.DecodeColPalette(File.ReadAllBytes(Path.Combine(arena, "PAL.COL")));
+            byte[] charPal = TesArenaRemake.Foundation.ArenaRuntimeVisualCodecsV01.DecodeColPalette(File.ReadAllBytes(Path.Combine(arena, "CHARSHT.COL")));
+            // INTRO01-09 and SCROLL01-02 borrow SCROLL03's embedded palette (ArenaRuntimeVisualContentProviderV01).
+            var scrollPal = new Lazy<byte[]>(() => bsa.TryRead("SCROLL03.IMG", out var sb)
+                ? TesArenaRemake.Foundation.ArenaRuntimeVisualCodecsV01.Decode("SCROLL03.IMG", sb.Bytes).Frames[0].PaletteRgb : null);
+            using var doc = JsonDocument.Parse(File.ReadAllBytes(index));
+            var done = new HashSet<string>();
+            foreach (var a in doc.RootElement.GetProperty("assets").EnumerateObject())
+            {
+                if (!a.Name.Contains("ArenaClassicUI/") || !a.Name.EndsWith(".png")) continue;
+                foreach (var m in a.Value.GetProperty("source_members").EnumerateArray())
+                {
+                    string member = m.GetString().Split('#').Last();
+                    if (!done.Add(member)) continue;
+                    try
+                    {
+                        byte[] bytes;
+                        if (bsa.TryRead(member, out var blob)) bytes = blob.Bytes;
+                        else if (File.Exists(Path.Combine(arena, member))) bytes = File.ReadAllBytes(Path.Combine(arena, member));
+                        else { Console.WriteLine("missing " + member); continue; }
+                        var src = TesArenaRemake.Foundation.ArenaRuntimeVisualCodecsV01.Decode(member, bytes);
+                        for (int fi = 0; fi < Math.Min(src.Frames.Count, 4); fi++)
+                        {
+                            var fr = src.Frames[fi];
+                            byte[] pal = fr.PaletteRgb
+                                ?? (member.StartsWith("INTRO0") || member.StartsWith("SCROLL0") ? scrollPal.Value : null)
+                                ?? (member.StartsWith("CHAR") || member.StartsWith("FACES") ? charPal : defaultPal);
+                            using var f = File.Create(Path.Combine(outDir, $"{member}_{fi}.ppm"));
+                            byte[] head = System.Text.Encoding.ASCII.GetBytes($"P6\n{fr.Width} {fr.Height}\n255\n");
+                            f.Write(head);
+                            foreach (byte ix in fr.Indices) { f.WriteByte(pal[ix * 3]); f.WriteByte(pal[ix * 3 + 1]); f.WriteByte(pal[ix * 3 + 2]); }
+                        }
+                    }
+                    catch (Exception e) { Console.WriteLine($"fail {member}: {e.GetBaseException().Message}"); }
+                }
+            }
+            Console.WriteLine($"rendered {done.Count} source members -> {outDir}");
             return 0;
         }
         if (args[0] == "--items")

@@ -50,6 +50,20 @@ namespace ArenaKR
 
             harmony.Patch(AccessTools.Method(typeof(ArenaHydratedGameStartAssetsV01), "LoadPngLocked"),
                 prefix: new HarmonyMethod(typeof(KoreanPatches), nameof(LoadPngPrefix)));
+            // In the on-demand store a PNG's file name is its content hash. Remember which route key each
+            // artifact came from, so overrides can use the original image name (MENU, OUTPROV_002 ...).
+            Type request = AccessTools.TypeByName("TesArenaRemake.Foundation.GameStart.ArenaDirectContentRequestV01");
+            Type exact = AccessTools.TypeByName("TesArenaRemake.Foundation.GameStart.ArenaExactVisualContentProviderV01");
+            if (request != null)
+            {
+                harmony.Patch(AccessTools.Method(request, "RequireAsset", new[] { typeof(string) }),
+                    postfix: new HarmonyMethod(typeof(KoreanPatches), nameof(RequireAssetPostfix)));
+            }
+            if (exact != null)
+            {
+                harmony.Patch(AccessTools.Method(exact, "RequireUiSourceFrameWindow"),
+                    postfix: new HarmonyMethod(typeof(KoreanPatches), nameof(RequireFrameWindowPostfix)));
+            }
 
             // Translate every public canvas text entry point and the font measure helpers,
             // so layout code that measures before drawing sees the Korean width.
@@ -212,9 +226,61 @@ namespace ArenaKR
         /// from the mod package (host keeps any texture key, not only HUD_PORTRAIT) and log each name once
         /// so translators know which images exist.
         /// </summary>
+        private static readonly Dictionary<string, string> artifactKeys = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+
+        private static void Remember(object result)
+        {
+            if (result == null)
+            {
+                return;
+            }
+            string key = Traverse.Create(result).Property("RequestKey").GetValue<string>();
+            string artifact = Traverse.Create(result).Property("ArtifactPath").GetValue<string>();
+            if (!string.IsNullOrEmpty(key) && !string.IsNullOrEmpty(artifact))
+            {
+                lock (artifactKeys)
+                {
+                    artifactKeys[artifact] = key;
+                }
+            }
+        }
+
+        private static void RequireAssetPostfix(object __result) => Remember(__result);
+
+        private static void RequireFrameWindowPostfix(System.Collections.IEnumerable __result)
+        {
+            if (__result == null)
+            {
+                return;
+            }
+            foreach (object item in __result)
+            {
+                Remember(item);
+            }
+        }
+
+        /// <summary>MENU__texture-v2-3b37.. -> MENU; OUTPROV__texture-..__frame_002 -> OUTPROV_002.</summary>
+        internal static string OverrideName(string keyOrPath)
+        {
+            string leaf = System.IO.Path.GetFileNameWithoutExtension(keyOrPath);
+            int cut = leaf.IndexOf("__", StringComparison.Ordinal);
+            if (cut < 0)
+            {
+                return leaf;
+            }
+            string name = leaf.Substring(0, cut);
+            int frame = leaf.LastIndexOf("__frame_", StringComparison.Ordinal);
+            return frame >= 0 ? name + "_" + leaf.Substring(frame + 8) : name;
+        }
+
         private static bool LoadPngPrefix(string path, ref Texture2D __result)
         {
-            string name = System.IO.Path.GetFileNameWithoutExtension(path);
+            string key;
+            lock (artifactKeys)
+            {
+                artifactKeys.TryGetValue(path, out key);
+            }
+            string name = OverrideName(key ?? path);
             if (loggedImages.Add(name))
             {
                 ModEntry.Log($"ui image {name} <- {path}");
